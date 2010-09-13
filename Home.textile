@@ -1,1 +1,2 @@
-Welcome to the browsercms wiki!
+h1. BrowserCMS Contributions
+To report a bug, you can "file a ticket here":https://browsermedia.lighthouseapp.com/projects/28481-browsercms-30/overview.
