@@ -1,3 +1,13 @@
+BrowserCMS is a general purpose, open source Web Content Management System (CMS), written in Ruby on Rails. It is designed to support three distinct groups of people:
+
+# Non-technical web editors who want a humane system to manage their site, without needing to understand what HTML or even Rails is. 
+# Designers who want to create large and elegantly designed websites with no artificial constraints by the CMS.
+# Developers who want create CMS driven websites for their clients, or add a CMS to their Rails applications.
+
+h1. Table of Contents
+# [[Installation]]
+# [[Upgrading]]
+
 h1. Contributing to the Project
 
 To report a bug, you can "file a ticket here":https://browsermedia.lighthouseapp.com/projects/28481-browsercms-30/overview. If there is a feature you would like, please discuss it in the "mailing list here":http://groups.google.com/group/browsercms.
