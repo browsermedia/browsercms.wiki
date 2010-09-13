@@ -12,6 +12,7 @@ h2. Documentation
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
 # "Reference Guides":http://www.browsercms.org/doc/guides/html/ - The core guides that are packaged with the CMS, available here online.
 # "API Docs":http://www.browsercms.org/doc/app/ - Online version of the source code documentation.
+# [[Proposals]] - A landing page for proposals that would be significant changes or improvements to either the Core CMS or modules.
 
 h2. Contributing to the Project
 
