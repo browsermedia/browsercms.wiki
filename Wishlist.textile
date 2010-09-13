@@ -1,3 +1,9 @@
+Real Multi Language Support!
+* Setup/define locales
+* Have one content element in different langs [en, fr, de, it] ...
+* Easy routing like /en/home
+* Have translated routes
+
 h2. Patrick
 
 Basically a hit list of code changes to make:
