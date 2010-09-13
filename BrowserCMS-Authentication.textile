@@ -1,0 +1,22 @@
+BrowserCMS has a built in Authentication system that is similar in functionality to projects like Restful_Authentication. It models Users and Groups, where each User can be part of many groups, and each group can have multiple permissions. It also handles the modeling of whether users can view or edit specific sections (and the pages within).
+
+h2. How it currently works
+
+Each controller within the CMS, that needs security will include the following module.
+
+bc. include Cms::Authentication::Controller
+
+This adds several important methods and filters to the controller, including:
+
+@login_required@ - A filter that asserts that the user must be logged in to access this controller.
+@current_user@ - This returns the currently logged in user (usually an instance of @User@) or a @GuestUser@ if there no currently logged in user.
+
+In addition, another important controller, used by most of the 'back-end' admin controllers is: @Cms::ApplicationController@ 
+
+This adds several filters that can be used for securing controllers based specifically on CMS permissions, including:
+
+@cms_access_required@ - A filter that asserts that the user must have management permissions (either Edit/Publish Content, or Administer the CMS).
+
+h2. Protecting Content
+
+All content is served to users via the @Cms::ContentController@. When a user tries to access a page or file, the ContentController will check that the current user can view pages/files in that section. If it does not, it will raise a @Cms::Errors::AccessDenied@ error. For public users, the CMS will handle this error by rendering the 'Access Denied' page. The Access Denied page is an editable page within the CMS, where you can put a helpful error message and potentially add a @LoginPortlet@ so the user can login and get to the page they wanted to in the first place.
