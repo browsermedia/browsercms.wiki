@@ -34,3 +34,11 @@ In addition to the above, you will want to setup redirects for your site, as men
 
 </code>
 </pre>
+
+If you are working with nested resources then consider this rewrite rule, for example you get /widgets/1/parts/1.
+<pre><code>
+#PAGE CACHING
+    RewriteCond %{DOCUMENT_ROOT}/cache/%{REQUEST_FILENAME}.html -s
+    RewriteRule ^([^.]+)$ /cache/$1.html [QSA]
+</code></pre>
+Assumes public/cache for cache store. -s is files with size.
