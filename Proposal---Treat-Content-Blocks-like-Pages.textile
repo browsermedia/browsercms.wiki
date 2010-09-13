@@ -1,6 +1,7 @@
 The basic idea is to allow individual blocks to be represented as pages with the CMS. This would more closely resemble the mental model that users will expect. For example, when they add 'a new Event' they immediately want to see the 'Event page'. Under the current CMS architecture, this would involve creating a Page and adding a portlet to look up the event by id. This proposal would simplify the workflow associated with this process.
 
 h2. UI for editing
+
 There could be two ways to edit individual blocks/pages under this model.
 
 # Traditional 'Form' view - This is how you currently edit blocks
