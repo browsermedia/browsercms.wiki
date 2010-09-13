@@ -1,0 +1,5 @@
+h2. Patrick
+
+Basically a hit list of code changes to make:
+* Remove the need for a separate group_type table? 
+* Improve the DSL for creating new instances of groups
