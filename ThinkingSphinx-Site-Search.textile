@@ -17,7 +17,7 @@ class SphinxPage < Page
 end
 </pre>
 
-This file is in my lib directory, and I require it in my environment.rb .
+This file is in my lib directory, and I require it in my environment.rb . From here on in, I only have to 'rake ts:rebuild' (to get the sphinx configuration set up) and 'rake ts:in' to reindex new data.
 
 Everything is straightforward usage for ThinkingSphinx. I set up a search controller at the front:
 
