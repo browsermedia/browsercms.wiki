@@ -1,3 +1,4 @@
 Use this page as a link to dump of pages that contain complete proposals/specs for new features or modules. For less defined 'wants' or shorter ideas, use the [[Wishlist]] to document them.
 
 * [[Proposal - Treat Content Blocks like Pages]]
+* [[Proposal - include referential integrity in models and behaviors]]
