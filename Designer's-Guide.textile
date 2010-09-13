@@ -1,0 +1,7 @@
+This is a working copy of what will eventually become the 'Designers Guide':http://www.browsercms.org/doc/guides/html/designer_guide.html which is part of the Reference Guides hosted at http://browsercms.org.
+
+h2. Page Templates
+
+Useful methods available while working in templates, along with what 'scopes' they are available in.
+
+* @current_page@ - [page_template, portlet] Returns the Page object which represents the current page.
