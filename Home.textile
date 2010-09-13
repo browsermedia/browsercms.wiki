@@ -1,5 +1,5 @@
 h1. Documentation
-* [Developer Guide] - Work in Progress
+* [[Developer Guide]] - A work in progress
 
 h1. Contributing to the Project
 
