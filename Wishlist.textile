@@ -1,10 +1,12 @@
-Real Multi Language Support!
+A place for simple ideas/wishlist items. Use [[Proposals]] if you have a more complex or detailed idea.
+
+h2. Real Multi Language Support!
 * Setup/define locales
 * Have one content element in different langs [en, fr, de, it] ...
 * Easy routing like /en/home
 * Have translated routes
 
-h2. Patrick
+h2. Improve DSL for creating content types.
 
 Basically a hit list of code changes to make:
 * Remove the need for a separate group_type table? 
