@@ -1,0 +1,30 @@
+Some brief notes on setting up Thinking Sphinx site search in a BCMS implementation. 
+
+First, install sphinx and the thinking sphinx plugin following these instructions: http://freelancing-god.github.com/ts/en/ .
+
+The hooks between TS and BCMS models can be created very easily by subclassing whatever you want to index in your search.
+
+<pre>
+class SphinxPage < Page
+  define_index do
+    indexes name
+    indexes title
+    indexes keywords
+    indexes connector.connectible
+
+    has published
+  end
+end
+</pre>
+
+This file is in my lib directory, and I require it in my environment.rb .
+
+Everything is straightforward usage for ThinkingSphinx. I set up a search controller at the front:
+
+<pre>
+  map.connect "/search", :controller => "search", :action => "search" 
+  map.namespace('cms') do |cms| 
+    cms.resources :datasets, :only => [:show, :index], :member => {:hide => :get, :publish => :get}, 
+                    :has_many => :annotations
+  end
+</pre>
