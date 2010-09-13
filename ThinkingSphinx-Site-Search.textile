@@ -1,6 +1,6 @@
 Some brief notes on setting up Thinking Sphinx site search in a BCMS implementation. 
 
-First, install sphinx and the thinking sphinx plugin following these instructions: http://freelancing-god.github.com/ts/en/ .
+First, learn about and install "thinking sphinx": http://freelancing-god.github.com/ts/en/ .
 
 The hooks between TS and BCMS models can be created very easily by subclassing whatever you want to index in your search.
 
@@ -28,3 +28,5 @@ Everything is straightforward usage for ThinkingSphinx. I set up a search contro
                     :has_many => :annotations
   end
 </pre>
+
+It my go without saying, but in addition I hang a search form on the default cms template (in my case app/views/layouts/templates/default.html.ren) as well as the application layout. The search form posts to the search controllers, which renders on a results action and template. This is bog standard search stuff which doesn't have to be explained here.
