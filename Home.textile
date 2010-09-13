@@ -4,17 +4,26 @@ BrowserCMS is a general purpose, open source Web Content Management System (CMS)
 # Designers who want to create large and elegantly designed websites with no artificial constraints by the CMS.
 # Developers who want create CMS driven websites for their clients, or add a CMS to their Rails applications.
 
-h1. Table of Contents
-# [[Installation]]
-# [[Upgrading]]
+h2. Documentation
 
-h1. Contributing to the Project
+In addition to this wiki, there are two other potentially useful sources of documentation,
+* "Reference Guides":http://www.browsercms.org/doc/guides/html/
+* "API Docs":http://www.browsercms.org/doc/app/
+
+h2. Helpful links
+
+# "Installation":http://www.browsercms.org/doc/guides/html/getting_started.html - How to get the CMS and get it running.
+# [[Upgrading]]
+# [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
+# [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
+
+h2. Contributing to the Project
 
 To report a bug, you can "file a ticket here":https://browsermedia.lighthouseapp.com/projects/28481-browsercms-30/overview. If there is a feature you would like, please discuss it in the "mailing list here":http://groups.google.com/group/browsercms.
 
 h2. Discussion
 
 If you have questions, you can also find us in a few places.
-# In IRC at irc.freenode.net #browsercms
 # Our "google group/mailing list":http://groups.google.com/group/browsercms.
 # On Twitter at @browsercms.
+# In IRC at irc.freenode.net #browsercms
