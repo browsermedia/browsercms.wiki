@@ -1,12 +1,18 @@
 A place for simple ideas/wishlist items. Use [[Proposals]] if you have a more complex or detailed idea.
 
-h2. Most commonly request items
+h2. Major Features
 
-From the mailing list:
-* Use Paperclip instead of the core Attachment's code
-* Use Engines 
+A quick list of ideas for features in future versions.
+* Update the UI to allow for more modular expansion (It should be easier for devs to add new elements/menus)
+* Treat Blocks and Pages like Pages 
+* Allow Template Assets (CSS, JS, Images) to be managed via the CMS (with WebDav)
+* Use Paperclip for file management (Must handle versioning of uploaded files that core attachments does)
+* Database Backup & Restore
+* File Caching - Allow publically accessable files to be written out to page cache (to be served by Web Server
+* Upgrading to Rails 3 (Making Modules into Engines)
 * Use standard Authentication tools (We are using an implementation of Restful_Authentication)
-* Use CKEditor (in progress)
+* Create/build module for CKEditor to allow linking to pages
+* Provide a UI to allow modules to be configured
 
 h2. Cache Unsafe Portlets
 
