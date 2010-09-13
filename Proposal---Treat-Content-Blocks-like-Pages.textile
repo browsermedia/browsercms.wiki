@@ -7,3 +7,11 @@ There could be two ways to edit individual blocks/pages under this model.
 # Direct Page editing - Both the output and editablity of fields of a block would be defined in the template, and users could directly click on those areas of the page to edit them. This would be simplier to how containers work, but would handle editing only one field at time.
 
 Each content type would have a default page layout for it, potentially with 'preselected' blocks to make adding a new 'Event' page require less work. 
+
+h3. Details
+
+# Each block would have the common attributes of pages, like URLs, cachablity, and templates, etc.
+# Blocks would be addressable, and would be place-able in any section.
+# Portlets can still query for blocks, generate a list, but would have 'built in' URLs to link to. 
+# No developer would ever need to build another 'View Block' portlet.
+# Navigation menus could iterate over blocks in a section. This would make navigation to 'product catalogs' easy to do without custom programming, because we could use @render_menu@.
