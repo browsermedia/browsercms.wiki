@@ -13,7 +13,7 @@ In addition to this wiki, there are two other potentially useful sources of docu
 h2. Helpful links
 
 # "Installation":http://www.browsercms.org/doc/guides/html/getting_started.html - How to get the CMS and get it running.
-# [[Upgrading]]
+# [[Upgrading a BrowserCMS Project]]
 # [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
 
