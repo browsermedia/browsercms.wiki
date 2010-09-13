@@ -10,7 +10,7 @@ From the mailing list:
 
 h2. Cache Unsafe Portlets
 
-It is possible to write portlets that are not safe to use with the page caching mechanism (i.e. personalization). You can place these portlets, but you have to manually remember to turn off the page caching. Should add a flag to portlets that marks them as 'do not cache'. This portlet flag would allow the containing page to automatically turn off its caching behavior when it holds a portlet that is marked this way.
+It is possible to write portlets that are not safe to use with the page caching mechanism (i.e. personalization). You can place these portlets, but you have to manually remember to turn off the page caching. Should add a flag to portlets that can be used to mark them as 'do not cache'. This portlet flag would allow the containing page to automatically turn off its caching behavior when it holds a portlet that is marked this way.
 
 This would likely lead to less frustrating for developers trying to use portlets from other modules, where they don't quite know the details of how they work.
 
