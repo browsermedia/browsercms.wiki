@@ -1,6 +1,6 @@
 Here is the list of modules that are available, and a brief description of their purpose.
 
 # "News (bcms_news)":http://github.com/browsermedia/bcms_news - Allows staff to create News articles, which can listed on home pages or in archives.
-# "Blog (bcms_blog)" http://github.com/browsermedia/bcms_blog - A simple blog module, allows for one or more blogs with posts.
+# "Blog (bcms_blog)":http://github.com/browsermedia/bcms_blog - A simple blog module, allows for one or more blogs with posts.
 
-See http://github.com/browsermedia for a list of other modules created by BrowserMedia.
+See the "BrowserMedia Github":http://github.com/browsermedia for a list of other modules created by BrowserMedia.
