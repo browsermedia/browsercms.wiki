@@ -18,4 +18,5 @@ h3. Details
 # Navigation menus could iterate over blocks in a section. This would make navigation to 'product catalogs' easy to do without custom programming, because we could use @render_menu@.
 
 h2. Mental Model Organization
+
 Focus on semantic types (Homepage, Subpage) rather than mechanical types (Page, Section). Templates could be a primary selection rather than a second thought. Users may think of 'subpages' or 'events' rather than just a page with a subpage template.
