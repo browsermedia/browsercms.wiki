@@ -4,7 +4,7 @@ h2. Major Features
 
 A quick list of ideas for features in future versions.
 * Update the UI to allow for more modular expansion (It should be easier for devs to add new elements/menus)
-* Treat Blocks and Pages like Pages 
+* Treat Blocks like Pages (allow blocks to have paths and templates without needing to be manually embedded into pages)
 * Allow Template Assets (css, js, images) to be managed via the CMS (with WebDav)
 * Use Paperclip for file management (Must handle versioning of uploaded files that core attachments does)
 * Asset packaging - Allow html, css, images and js to be served out of gems. Optional: Allow them to be placed in web server cache for better performance)
