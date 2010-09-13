@@ -8,15 +8,15 @@ bc. include Cms::Authentication::Controller
 
 This adds several important methods and filters to the controller, including:
 
-* @login_required@ - A filter that asserts that the user must be logged in to access this controller.0
-* @current_user@ - This returns the currently logged in user (usually an instance of @User@) or a @GuestUser@ if there no currently logged in user.
-* @logged_in?@ - Returns whether or not a user is currently logged in. (Guest users are not considered to be logged in)
+* @login_required@ - (Filter) Asserts that the user must be logged in to access this controller.
+* @current_user@ - (Method) Returns the currently logged in user (usually an instance of @User@) or a @GuestUser@ if there no currently logged in user.
+* @logged_in?@ - (Method) Returns whether or not a user is currently logged in. (Guest users are not considered to be logged in)
 
 h3. Cms::ApplicationController
 
 @Cms::ApplicationController@ is used by most of the 'back-end' admin controllers, which adds several filters that can be used for securing controllers based specifically on CMS permissions, including:
 
-* @cms_access_required@ - A filter that asserts that the user must have management permissions (either Edit/Publish Content, or Administer the CMS).
+* @cms_access_required@ - (Filter) Asserts that the user must have management permissions (either Edit/Publish Content, or Administer the CMS).
 
 h2. Protecting Content
 
