@@ -7,7 +7,7 @@ BrowserCMS is a general purpose, open source Web Content Management System (CMS)
 h2. Documentation
 
 # "Installation":http://www.browsercms.org/doc/guides/html/getting_started.html - How to get the CMS and get it running.
-# [[Upgrading a BrowserCMS Project]]
+# [[Upgrading a BrowserCMS Project]] - How to upgrade your project to a newer version of BrowserCMS.
 # [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
 # "Reference Guides":http://www.browsercms.org/doc/guides/html/ - The core guides that are packaged with the CMS, available here online.
