@@ -33,3 +33,6 @@ group = Group.create!(:name=>"Marketing", :can_view=>:all) # or :none
 h2. Skeleton Key/Central Admin Database
 
 WordPress has a plugin for allowing staff to login as a particular user (http://wordpress.org/extend/plugins/skeleton-key/). This concept might be useful to allow a web developer who is supporting multiple client installations. This might be a central authentication system which would allow the developer to log in with a single user account, rather than having to explicitly create multiple accounts in each CMS installation.
+
+h2. URL Shorteners
+A CMS might usefully provide some automatic way to support integration with URL shorteners. See issues outlined here: http://joshua.schachter.org/2009/04/on-url-shorteners.html.%3C/p
