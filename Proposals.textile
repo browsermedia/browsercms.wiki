@@ -2,3 +2,4 @@ Use this page as a link to dump of pages that contain complete proposals/specs f
 
 * [[Proposal - Treat Content Blocks like Pages]]
 * [[Proposal - include referential integrity in models and behaviors]]
+* Include HAML as a content handler
