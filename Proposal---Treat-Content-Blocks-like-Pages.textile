@@ -20,3 +20,11 @@ h3. Details
 h2. Mental Model Organization
 
 Focus on semantic types (Homepage, Subpage) rather than mechanical types (Page, Section). Templates could be a primary selection rather than a second thought. Users may think of 'subpages' or 'events' rather than just a page with a subpage template.
+
+h2. Comments
+
+Buzzware says: "A lot of thought would have to be put in to integrate this into the bcms core without confusing the existing workflow. Some ideas :
+
+# a custom controller could automagically wrap textblocks in a template and render them under a given url root, including the text block name. Not sure how to associate textblocks with this controller.
+# In the admin GUI, a new kind of site map section node "Block Section" could be created that has an attached standard page, with an empty content marker. Block Section would then contain a visible heirarchy of text blocks, that live at urls combining the section url with their names, and they are rendered inside the Block Section's page. Block Section would also have the name of the content marker to fill as an editable property.
+"
