@@ -1,3 +1,4 @@
 This page should be used to list new articles/pages.
 
 [[ThinkingSphinx Site Search]]
+[[Custom Front End Controllers]]
