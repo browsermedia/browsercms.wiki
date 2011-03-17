@@ -13,7 +13,7 @@ Here's what steps are generally required to upgrade to Rails 3/Bcms 3.3
 
 Ensure your project clean working directory (since reverting may be needed). Make sure your data is backed up. Doing this is in a branch is advised as well. RVM is helpful for this as well, since you need to have both Rails 2.x and Rails 3.x and be able to switch between them. Using RVM gemsets will be helpful.
 
-This process will work best if the project is stored in Git, as the removing of files will be both safer and not require svn rm commands to remove files.
+This document currently assumes an SVN project with regard to commands to revert files, etc.
 
 ### Upgrade custom code
 
@@ -49,8 +49,14 @@ end
 * Switch to your rails 3 gemset (rvm @rails3)
 * From inside the project, run `rails new . -f` to force generate a skeleton rails 3 application on top of your existing app.
 * Revert the following files:
-** config/database.yml
-** config/routes.rb
+```
+svn revert config/database.yml
+svn revert config/routes.rb
+```
+
 * Delete the following files:
-** public/index.html
+```
+rm public/index.html
+```
+
 * Run `bcms-upgrade project`. This will remove all BrowserCMS 3.1.x specific files from the project.
