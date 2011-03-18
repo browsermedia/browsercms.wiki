@@ -2,24 +2,26 @@ This page covers how to upgrade from BrowserCMS 3.1.x to 3.3.x, which also invol
 
 ## Overview
 
-Here's what steps are generally required to upgrade to Rails 3/Bcms 3.3
+Upgrading to v3.3 involves two main tasks.
 
-* Getting Ready
-* Detect and fix any custom code that's not Rails 3 ready (using rails-upgrade)
-* Run the `bcms-upgrade project` tool
-* Test 
+* Upgrading your project's code to Rails 3.
+* Removing BrowserCMS public files from the project, since they are now served from gems. [Ticket #382](https://browsermedia.lighthouseapp.com/projects/28481/tickets/382-assets-should-be-served-from-browsercms-gem)
+
+Ruby 1.9.2 is also required, so you will need that installed as well.
 
 ### Getting Ready
 
 Ensure your project clean working directory (since reverting may be needed). Make sure your data is backed up. Doing this is in a branch is advised as well. RVM is helpful for this as well, since you need to have both Rails 2.x and Rails 3.x and be able to switch between them. Using RVM gemsets will be helpful.
 
-This document currently assumes an SVN project with regard to commands to revert files, etc.
+This document currently tacitly assumes an SVN project with regard to commands to revert files, etc. 
 
 ### Upgrade custom code
 
 In your Rails 2 gemset, install the rails-upgrade plugin.  See [[http://omgbloglol.com/post/364624593/rails-upgrade-is-now-an-official-plugin]] for more details. Run `rake rails:upgrade:check` to see what you might need to change. The difficultly will depending on how many custom code you have. 
 
 #### Steps:
+
+* Generate the new Gemfile using the rails upgrade gem.
 
 ```
 rake rails:upgrade:gems >> Gemfile
