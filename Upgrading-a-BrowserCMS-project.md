@@ -61,4 +61,19 @@ svn revert config/routes.rb
 rm public/index.html
 ```
 
-* Run `bcms-upgrade project`. This will remove all BrowserCMS 3.1.x specific files from the project.
+#### Removing BrowserCMS public files
+
+Pre 3.3, BrowserCMS would copy any files that it needed to render the UI into the public/ directory of the project. As of 3.3, this is no longer needed, and these files should be removed, or they will 'mask' files from the core CMS. If you have made alterations to these files, you can keep them, but you may need to merge the changes. Here's the basic list of files that can be removed:
+
+* public/bcms/ckeditor
+* public/images/cms
+* public/stylesheets/cms
+* public/javascripts/cms
+* public/javascript/jquery* - JQuery has been update, so older files should be removed.
+
+You may also wish to remove the prototype/scriptacolous files from the project, unless you are using those as part of your project.
+
+##### Steps
+
+* Run `bcms-upgrade cleanup_public`. This will remove all BrowserCMS 3.1.x specific files from the project.
+* Depending on your VCS, you may need to also explicitly delete these files.
