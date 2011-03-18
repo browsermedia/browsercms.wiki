@@ -75,5 +75,5 @@ You may also wish to remove the prototype/scriptacolous files from the project, 
 
 ##### Steps
 
-* Run `bcms-upgrade cleanup_public`. This will remove all BrowserCMS 3.1.x specific files from the project.
+* Run `bcms-upgrade project`. This will remove all BrowserCMS 3.1.x specific files from the project, and copy migrations into your project.
 * Depending on your VCS, you may need to also explicitly delete these files.
