@@ -5,7 +5,7 @@ Upgrading to v3.3 involves two main tasks.
 * Upgrading your project's code to Rails 3.
 * Removing BrowserCMS public files from the project, since they are now served from gems. [Ticket #382](https://browsermedia.lighthouseapp.com/projects/28481/tickets/382-assets-should-be-served-from-browsercms-gem)
 
-Ruby 1.9.2 is also required, so you will need that installed as well.
+Ruby 1.9.2 is also required, so you will need that installed as well. If you are upgrading from a 3.0.x project to 3.3.x, we recommend completing [[Upgrading to 3.1.x]] before starting this one.
 
 ## A. Getting Ready
 
