@@ -3,7 +3,7 @@ This page covers how to upgrade from BrowserCMS 3.1.x to 3.3.x, which also invol
 Upgrading to v3.3 involves two main tasks.
 
 * Upgrading your project's code to Rails 3.
-* Removing BrowserCMS public files from the project, since they are now served from gems. [Ticket #382](https://browsermedia.lighthouseapp.com/projects/28481/tickets/382-assets-should-be-served-from-browsercms-gem)
+* 
 
 Ruby 1.9.2 is also required, so you will need that installed as well. If you are upgrading from a 3.0.x project to 3.3.x, we recommend completing [[Upgrading to 3.1.x]] before starting this one.
 
@@ -63,6 +63,11 @@ At this point, you should have all the Rails 3 specific upgrade complete. So che
 
 ### C. Upgrading the CMS
 
+Aside from the changes due to Rails 3, there are two main changes specific to BrowserCMS 3.3. 
+1. Removing BrowserCMS public files from the project, since they are now served from gems. [Ticket #382](https://browsermedia.lighthouseapp.com/projects/28481/tickets/382-assets-should-be-served-from-browsercms-gem)
+2. Getting the new migrations
+
+#### C.1. Removing public assets
 Pre 3.3, BrowserCMS would copy any files that it needed to render the UI into the public/ directory of the project. As of 3.3, this is no longer needed, and these files should be removed, or they will 'mask' files from the core CMS. If you have made alterations to these files, you can keep them, but you may need to merge the changes. Here's the basic list of files that can be removed:
 
 * public/bcms/ckeditor
@@ -73,7 +78,8 @@ Pre 3.3, BrowserCMS would copy any files that it needed to render the UI into th
 
 You may also wish to remove the prototype/scriptacolous files from the project, unless you are using those as part of your project.
 
-### C.1. Steps
+### C.2. Upgrading
 
 * Run `bcms-upgrade v3_3_0`. This will remove all BrowserCMS 3.1.x specific files from the project, and copy migrations into your project.
 * Depending on your VCS, you may need to also explicitly delete these files.
+* Run `rake db:migrate` then start your tests.
