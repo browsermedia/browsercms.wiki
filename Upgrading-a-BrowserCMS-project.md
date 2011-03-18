@@ -61,7 +61,9 @@ svn revert config/routes.rb
 rm public/index.html
 ```
 
-#### Removing BrowserCMS public files
+At this point, you should have all the Rails 3 specific upgrade complete. So check your changes in. Next, we will handle the actual CMS upgrade itself.
+
+#### Upgrading the CMS
 
 Pre 3.3, BrowserCMS would copy any files that it needed to render the UI into the public/ directory of the project. As of 3.3, this is no longer needed, and these files should be removed, or they will 'mask' files from the core CMS. If you have made alterations to these files, you can keep them, but you may need to merge the changes. Here's the basic list of files that can be removed:
 
@@ -75,5 +77,5 @@ You may also wish to remove the prototype/scriptacolous files from the project, 
 
 ##### Steps
 
-* Run `bcms-upgrade project`. This will remove all BrowserCMS 3.1.x specific files from the project, and copy migrations into your project.
+* Run `bcms-upgrade v3_3_0`. This will remove all BrowserCMS 3.1.x specific files from the project, and copy migrations into your project.
 * Depending on your VCS, you may need to also explicitly delete these files.
