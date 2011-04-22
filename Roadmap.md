@@ -8,6 +8,7 @@ Planning for the next steps (3.3 and 3.4)
 1. * Allowing for bcms to be used as a drop in CMS would probably be more approachable and relevant to more Rails programmers.
 1. * Make creating new modules much easier. It should be as easy to create a module as it is to customize the CMS.
 1. * Do necessary steps to allow for a public demo. (Liquid templates, disabling portlets)
+1. * Make it easier to host on shared hosting (subdomain) and/or Heroku.
 1. Put together more clear project intent about what the project should do (Make commits easier)
 
 
