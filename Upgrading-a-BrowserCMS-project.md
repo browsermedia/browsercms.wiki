@@ -83,3 +83,8 @@ You may also wish to remove the prototype/scriptacolous files from the project, 
 * Run `bcms-upgrade v3_3_0`. This will remove all BrowserCMS 3.1.x specific files from the project, and copy migrations into your project.
 * Depending on your VCS, you may need to also explicitly delete these files.
 * Run `rake db:migrate` then start your tests.
+* Since [Rails 3 no longer automatically adds](http://chrisblunt.com/2011/04/07/rails-3-how-to-autoload-and-autorequire-your-custom-library-code/) files in /lib directory to your project, you may need to add the following to your config/application.rb
+
+```
+config.autoload_paths += %W(#{config.root}/lib)
+```
