@@ -1,4 +1,3 @@
-
 h2. What to Expect
 
 This guide covers how to use BrowserCMS to build and manage websites. After reading it, you should understand how to:
@@ -15,7 +14,7 @@ This guide is for BrowserCMS *3.1*. Some code shown here may not work with older
 
 h2. What not to expect
 
-This document assumes that users have a working copy of BrowserCMS to play with, either on their local machine, or on a demo site. We don't cover how to install CMS here, so see the "Getting Started":getting_started.html Guide in order to get up and running. 
+This document assumes that users have a working copy of BrowserCMS to play with, either on their local machine, or on a demo site. We don't cover how to install CMS here, so see the [[Getting Started]] Guide in order to get up and running. 
 
 In addition, an installation of BrowserCMS will have several templates already installed. The 'theme' might be the default BrowserCMS theme, or a custom theme designed for a specific client. This document does not cover how to design and create new themes/templates, but focuses on the day to day work that content managers will need to do.
 
@@ -89,19 +88,19 @@ h3. Adding images and files to pages
 
 When creating content for pages, its a common task to add images or link to files (like PDFs) in the body of the text. There are two steps to adding an image or file to a page. First you need to upload the image/file to the content library. The second is to link to or place the image within a Text block. It is possible to directly place an image or file block into a container (via the 'Add New Content' option we talked about earlier) but this gives you less control over formating and placement.
 
-h5. Uploading files
+h4. Uploading files
 
 To add an image or file to the content library, click the 'Content Library' tab, and then click the 'Image' or 'File' menu items on the left hand side. (These content types are under the 'Core' module, so you may need to click 'Core' to show all the content types) Next click 'Add New Content' on the main menu. From here, you can fill in all the details on your image/file, including the file on your local hard drive that you want to upload. One of the choices about creating Image and Files is which section they should be stored in. It's a good idea to create one or more image/file galleries to keep your files organized.
 
 After the file is uploaded, you can then place it on a page using a Text block.
 
-h5. Placing an image
+h4. Placing an image
 
 To place an image, first find the text block that you want to edit (or add). Using the 'Rich Text' editor, click the 'Insert/Edit Image' button. Next click 'Browse Server', which will allow you to browse through all the images in your content library. This will popup a window which gives you a sitemap view of your site. You can drill down through the sections, finding which the one where you placed your image. Once you locate the image, click the image name to select it. This will add the path to the image to the 'Image Properties', and allow you to preview the image alongside the text. You can alter the image attributes (size and alignment) or just click 'Ok' to place the image. 
 
 At this point, the Rich Text editor should display the image embedded in the text. You can then save the Text block, and see how it looks on your page.
 
-h5. Placing a link to a file
+h4. Placing a link to a file
 
 Placing a file is very similar to placing an image. Select the Text block to edit, and click the 'Insert Link' button. On the 'Link' popup window, click the 'Browse Server' button. Using the Site Map browser, choose the file you want to link to, and then select it. This will paste the path to the file into the 'Link' window. Click 'Ok' to add the link to the Text block. 
 
@@ -109,11 +108,11 @@ h3. Finding a page to edit
 
 BrowserCMS features two ways to locate pages to make changes to. The first one is just browsing around the site, using the same navigation that your site users would. The second is the by using the Sitemap.
 
-h5. Navigating to find pages
+h4. Navigating to find pages
 
 When an editor is logged in, they can browse around the site using the same menus and links that a guest would. Each page will appear with a toolbar, which only editors see, which allows you to make changes to pages and their properties. 
 
-h5. Using the Sitemap to find pages
+h4. Using the Sitemap to find pages
 
 The Site Map allows editors to see a more conventional 'file and folder' metaphor to browse through the structure of the site. Clicking the 'Sitemap' tab will take editors to this view. Once on the sitemap, editors can expand/collapse sections by clicking on the +/- buttons. They can drill down into each section, to locate the page they want to make changes to. Once the page is located, either select the page and click 'Edit Page' on the toolbar, or just double click the page name. Both take users to the 'Edit Page' view, which allows them to modify the page content.
 
@@ -125,7 +124,7 @@ To see what an older version looked like, select a version, and click 'View' on 
 
 From the 'List Versions' page, you can revert by selecting the version, then clicking 'Revert'. If you are viewing an older version, you can revert by clicking the 'Revert to This Version'. In both cases, it will restore the page to what it looked like in that version, and will mark the page as 'Draft'. Once the editor has reviewed the changes, they can publish it.
 
-h5. Reverting Gotchas
+h4. Reverting Gotchas
 
 Reverting can be a bit tricky to understand. The basic challenge comes from the fact that both pages and block have their own versions, and blocks can be shared across pages. Consider the example of two pages, Page A and Page B, which both share a Text Block 'C'. Every change to 'C' will also create a new version of 'A' and 'B'. Reverting page 'A' will also likely revert page 'B'. Since reverting a page puts it into Draft, you now have two pages in draft mode. You need to publish both of them to make their changes live. This might be manageable for two pages, but imagine you had a Text called 'footer' which was shared across 20 pages. 
 
@@ -135,11 +134,11 @@ h3. Reorganize a site's navigation
 
 There are two ways that BrowserCMS supports navigation. The first is that navigation is manually added as HTML to templates. This is suitable for 'Fixed Space' navigation, which might need to be exactly 400 pixels wide and contain exactly 4 menu items, potentially using images for buttons. The second is using dynamic navigation, which can easily grow as the site architecture does. This is more suitable for sub-sections of the site. BrowserCMS allows editors to dynamically render menus based off pages in the sitemap. 
 
-h5. Understanding how dynamic navigation works
+h4. Understanding how dynamic navigation works
 
 When developers create templates, they can set up menus so that they dynamically link to pages in the sitemap. Menus will show both pages and sections, and can show go one or more levels deep, which reflects how users are 'drilling down' into the site architecture. By default, when an editor adds a page or section to the sitemap, under a specific section, a link to that page will automatically be added to the dynamic navigation. For both pages and sections, you can have the option to 'Hide from menus', which you can do by editing the properties of either pages or sections. Hiding a page from a menu means its still accessible to the public (if the user knows the URL), but just doesn't appear in the menus.
 
-h5. Moving pages/sections in the sitemap
+h4. Moving pages/sections in the sitemap
 
 When pages and sections are created, they are added last in their parent section. They can be reordered though from the Sitemap, by dragging and dropping. To move a page or section, click-hold and drag the page/section where you want it to be. This allows editors to both reorder pages within a specific menu, or move it to another area of the site entirely.
 
@@ -149,11 +148,11 @@ h3. Setting up restricted sections
 
 It's a common task to want to restrict specific users from being able to see certain pages. This might include creating a 'members' section, where only registered and approved users can see the content. BrowserCMS allows editors/admins to restrict user access based on sections. Individual pages get their security from their immediate parent. For example, if there is a section called 'Member Only', which a 'Guest' cannot see, all pages in that section will be block, and guests (unregistered users) that try to access those URLs will be sent to the 'Access Denied' page.
 
-h5. Creating the groups
+h4. Creating the groups
 
 The first step to secure a section is to set up the groups who are allowed to see it. An administrator can create a new group by clicking the 'Administration' tab, then selecting the 'Groups' item from the left menu. Click the 'Add Group' button, give the group a name ('Members'), and choose 'Registered Public User' as the group type. By default, this group will able to view all sections within the site. After saving the group, you can alter which sections a user can see, by clicking the name of the group. In this case, the new 'Member' group's permissions are fine.
 
-h5. Adding users
+h4. Adding users
 
 The next step is to create a user in the 'Member' group. On the 'Administration' tab, click the 'Users' menu item on the left menu, and click 'Add User' on the toolbar. Fill in the basic user information (name, username, email and password) and check the newly added 'Members' group (but no others)
 
@@ -177,7 +176,7 @@ This section covers how to create a simple workflow, that covers two kinds of gr
 * Contributors: These people should be able to edit pages and content, but should not be able to publish them.
 * Publishers: These people should be able to edit pages/content, and can publish them.
 
-h5. Basic Contributor and Editor workflow
+h4. Basic Contributor and Editor workflow
 
 The first step is to create two new groups, both of which should be of type `CMS User'. One should be called 'Contributor', and should only have the `Edit Content' permission. The second group should be called `Publisher', and should have `Edit Content' and `Publish Content' permissions. Next create two users, and assign one of them to each group.
 
@@ -189,11 +188,11 @@ h3. Using My Dashboard
 
 The dashboard is the landing page for editors when they log in. It has two main areas, one shows all pages currently in draft. The other shows open tasks assigned to the current users.
 
-h5. Bulk publishing
+h4. Bulk publishing
 
 Some operations in the CMS can put multiple pages into Draft mode as a side effect. This includes making an edit to a block which is shared across multiple pages, as well as reverting a page with shared blocks on it. The 'Page Drafts' panel shows all pages in the CMS which are currently in draft mode. An editor can choose to review each page to make sure it looks right, by clicking on the name of the page. Or they can just select all pages they want to publish via the checkbox, and then click `Publish Selected'. 
 
-h5. Tasks
+h4. Tasks
 
 All of the open tasks that are assigned to a user will appear on that user's dashboard, in the 'Tasks' panel. Users can click on the name of the page to review it, and either complete the task, or assign it someone else. 
 
@@ -203,13 +202,13 @@ For most sites, the majority of the content will be placed directly on pages usi
 
 Portlets are one of the primary extension points of BrowserCMS, which allows programmers to create new dynamic behavior and allow it to be placed on pages alongside static content. Each portlet will have several attributes which allow users to configure the portlet. These attributes might include a name, max # of results to display, and a template to allow users to change how the portlet displays. This section assumes the News Module has been installed, and walks through the placing and configuring of a portlet.
 
-h5. Placing and configuring portlet on a page
+h4. Placing and configuring portlet on a page
 
 Start by creating a new page. Select the 'Add New Content' icon in the container you would like to add the portlet to. On the 'Select Content Screen', choose the 'Portlet' type. Then choose which type of portlet you would like to add (Choose the News Archive portlet). Give the portlet a name, leave the categories empty and use the default template.
 
 The News Archive portlet is designed to show a list of New Article blocks. So by default, there probably aren't any News Articles in the database, so the Archive won't be displaying anything. Let's add some News, so we can see how it looks.
 
-h5. Adding content via the Content Library
+h4. Adding content via the Content Library
 
 Choose the content library tab, and open the 'News' module, by clicking the 'News' link on the left. The 'News Article' content type should be selected. Click the 'Add New Content' to create a News Article. On the form, fill in a suitable name, summary, set the release date to today and body, and then click save. 
 
