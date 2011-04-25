@@ -32,9 +32,10 @@ h4. Creating a Demo Website
 Run the following from your terminal window.
 
 <pre><code>
-$ browsercms project_name -m demo
+$ bcms demo project_name
 $ cd project_name
-$ script/server
+$ rake db:install
+$ rails server
 </code></pre>
 
 This will create a BrowserCMS project which used SQLite as the data storage. You need to have the sqlite3-ruby gem installed for this to work.
@@ -54,9 +55,10 @@ we will specify the -d flag, which will use MySQL as the database.
 Run the following:
 
 <pre><code>
-$ browsercms project_name -d mysql
+$ browsercms new project_name -d mysql
 $ cd project_name
-$ script/server
+$ rake db:install
+$ rails server
 </code></pre>
 
 You need to have the mysql gem installed for this to work. This is going to create the development and testing copies of
@@ -64,13 +66,13 @@ the database, migrate the db, populate it with the bare minimum content it needs
 from the gem into the rails project. Open your browser to "http://localhost:3000/cms":http://localhost:3000/cms to log in,
 using cmsadmin/cmsadmin as the username/password.
 
-h3. The short command
+h3. The longer command
 
-There is a shorter version of the command line script, which works identically to the longer form detailed above.
+There is a longer version of the command line script, which works identically to the longer form detailed above.
 
-<pre><code>$ bcms project_name -d mysql</code></pre>
+<pre><code>$ browsercms new project_name -d mysql</code></pre>
 
-No difference in functionality, just less to type.
+No difference in functionality, just slighly more to type.
 
 h3. Getting Command line Help
 
@@ -87,11 +89,8 @@ This section covers some potential problems you might run into when trying to cr
 
 h3. Creation fails to create MySQL Database
 
-BrowserCMS will attempt to create and populate the database. When running against mysql, Rails will assume you have a username called +root+ with an empty password. The database create/migrations will fail if you don't have that username/password set. If this occurs, you can update the config/database.yml with correct username/password and rerun the +bcms+ command which will regenerate the entire project.
-
-Choose 'n' (No) when it prompts you to overwrite the config/database.yml and then 'a' (Overwrite all) for all files after that. This should complete the project generation using the new username/password.
+BrowserCMS will attempt to create and populate the database when you invoke @rake db:install@. When running against mysql, Rails will assume you have a username called +root+ with an empty password. The database create/migrations will fail if you don't have that username/password set. If this occurs, you can update the config/database.yml with correct username/password before your run @rake db:install@
 
 h2. Deploying to production
 
-Once you get ready to start deploying your application into production environments, be sure to review the "Deployment Guide":deployment_guide.html.
-There are several 'gotchas' to be aware of that may differ from deploying other Rails applications. 
+Once you get ready to start deploying your application into production environments, be sure to review the "Deployment Guide":deployment_guide.html. There are several 'gotchas' to be aware of that may differ from deploying other Rails applications. 
