@@ -6,7 +6,7 @@ This guide covers how to download and install a module for BrowserCMS. With Brow
 
 Once you have done the above steps, you should have access to the Content blocks and portlets that each module provides, and you can add them to your pages.
 
-This guide is for BrowserCMS *3.3*. Code shown here may not work with older versions of BrowserCMS.
+This guide is for BrowserCMS *3.3*. 
 
 h2. Overview
 
