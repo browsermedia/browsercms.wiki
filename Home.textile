@@ -13,6 +13,7 @@ h2. Documentation
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
 # "API Docs":http://www.browsercms.org/doc/app/ - Online version of the source code documentation.
 # [[Proposals]] - A landing page for proposals that would be significant changes or improvements to either the Core CMS or modules.
+
 h3. Extending BrowserCMS
 
 # [[Content Blocks]] - How to defining new content types for your site.
