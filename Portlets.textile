@@ -1,4 +1,4 @@
-This guide covers how to use the Portlets extend the functionality of your BrowserCMS site.  The target audience for this guide is developers who are familiar with Rails. You should also read the "Building a Site with BrowserCMS":user_guide.html guide first as well, so you know how to create pages and put content on pages.  This guide will cover:
+This guide covers how to use the Portlets extend the functionality of your BrowserCMS site.  The target audience for this guide is developers who are familiar with Rails. You should also read the [[User's Manual]] as well, so you know how to create pages and put content on pages.  This guide will cover:
 
 * How to create custom portlets
 * Allowing portlets views to be editable via the UI.
@@ -10,10 +10,7 @@ h2. Creating A Portlet
 Once you have created the product content block and created a few products in the content library, you need a way to
 display them on a page.  To do that, you will want to create a portlet.
 
-A portlet is a type of content block used to display dynamic data on a page (usually other content blocks). A portlet will typically perform
-some kind of database query in the render method and then render it's view.  One difference between a portlet and
-typical content block is that each instance of a portlet can have a view template that is editable via the CMS admin interface.
-Let's generate a portlet to display the most recently created products:
+A portlet is a type of content block used to display dynamic data on a page (usually other content blocks). A portlet will typically perform some kind of database query in the render method and then render it's view.  One difference between a portlet and typical content block is that each instance of a portlet can have a view template that is editable via the CMS admin interface. Let's generate a portlet to display the most recently created products:
 
 <pre><code>
 $ script/generate portlet recent_products limit:integer
@@ -25,9 +22,7 @@ What you will see created is:
 * A form partial at <tt>app/views/portlets/recent_products/_form.html.erb</tt>
 * A render template at <tt>app/views/portlets/recent_products/render.html.erb</tt>
 
-What you don't see created is a migration.  Portlets use the "DynamicAttributes":/doc/app/classes/Cms/Behaviors/DynamicAttributes.html
-behavior in order to store associated values in the database without having to create custom database tables.  What
-this means is that you can set and then store a value for any attribute for a portlet.
+What you don't see created is a migration.  Portlets use the "DynamicAttributes":/doc/app/classes/Cms/Behaviors/DynamicAttributes.html behavior in order to store associated values in the database without having to create custom database tables.  What this means is that you can set and then store a value for any attribute for a portlet.
 
 So if you look at the form partial that was generate for this portlet, you will see this:
 
@@ -37,8 +32,7 @@ So if you look at the form partial that was generate for this portlet, you will 
 <%= f.cms_template_editor :template %>
 </code></pre>
 
-Every portlet instance has to have a name and that is stored in the main <tt>portlets</tt> table, but <tt>limit</tt> is stored in the <tt>portlet_attributes</tt> table.
-You could add anything to this form, such as <tt><%= f.cms_text_field :foobar %></tt>, and whatever the user enters for <tt>foobar</tt> would get saved with the portlet.
+Every portlet instance has to have a name and that is stored in the main <tt>portlets</tt> table, but <tt>limit</tt> is stored in the <tt>portlet_attributes</tt> table. You could add anything to this form, such as <tt><%= f.cms_text_field :foobar %></tt>, and whatever the user enters for <tt>foobar</tt> would get saved with the portlet.
 
 If you look at the code for the portlet, you will see:
 
@@ -95,8 +89,7 @@ If you look back at the form partial that was generated, you'll see:
 <%= f.cms_template_editor :template %>
 </code></pre>
 
-This is the editing control for the Portlet's template, which will not appear on CMS UI by default. This allows you to quickly
-refine how you want the default view to look. Once you like the layout for a portlet, you can enable the editor like so:
+This is the editing control for the Portlet's template, which will not appear on CMS UI by default. This allows you to quickly refine how you want the default view to look. Once you like the layout for a portlet, you can enable the editor like so:
 
 <pre><code>
 class RecentProducts < Portlet
@@ -104,16 +97,13 @@ class RecentProducts < Portlet
 end
 </code></pre>
 
-Now each instance of the RecentProducts can have its own unique template. Each time a new portlet is created, the contents of
-the 'render.html.erb' will be copied into the template attribute of the portlet and used to display the portlet. Users can
-update these views as they see fit.
+Now each instance of the RecentProducts can have its own unique template. Each time a new portlet is created, the contents of the 'render.html.erb' will be copied into the template attribute of the portlet and used to display the portlet. Users can update these views as they see fit.
 
 *Gotcha:* It's important to remember that once a portlet has a saved template, it will ignore what's in the render.html.erb. So changes made there won't be reflected until the portlet's template has been updated again.
 
 h3. Default Template Handlers
 
-By default, templates are treated as erb views. The template editor has a drop down that allows users to choose other types like 'builder' or 'rhtml'. To set the default handler
-to something other than erb, modify the _form.html.erb to the following:
+By default, templates are treated as erb views. The template editor has a drop down that allows users to choose other types like 'builder' or 'rhtml'. To set the default handler to something other than erb, modify the _form.html.erb to the following:
 
 <pre><code>
 <%= f.cms_template_editor :template, :default_handler=>"builder" %>
