@@ -44,19 +44,19 @@ h3. Editing the home page
 
 To understand how editing pages in the CMS works, let's jump over to the homepage. The quickest way to do that is to click on the BrowserCMS logo in the top left. This will always take you to the home page for your site. When you visit a page in BrowserCMS, and are logged in as editor, you will see the page exactly as a visiter would, with the addition of a toolbar at the top of the page. This toolbar gives you the tools/buttons necessary to make changes to pages, or jump to other CMS admin tabs.
 
-h5. In Context Editing
+h4. In Context Editing
 
 One of the key concepts to make page editing easier in BrowserCMS is called 'In Context Editing'. It allows you to browse the site as a visitor would, and then edit content directly on the page. By default, you can't see the editable areas of a page (called 'Containers'), because the Visual Editor is turned off. To show the containers, click the 'Turn On' button on the right side of the toolbar, which turns on the visual editor. You should now see the containers highlighted on the page. The templates for each page determine what areas of the page are editable. Clicking the 'Turn Off' button will hide the containers again, giving you a more accurate view of what the finished page will look like.
 
-h5. Containers
+h4. Containers
 
 A container is marked by a box with a grey header, with several buttons on it. Each container has two controls, one to Add new content to that container (The + icon) and another to place existing content into the container. It also has a status indicator which shows if any content blocks in that container are in draft mode. Each container can hold zero or more content blocks. 
 
-h5. Blocks
+h4. Blocks
 
 Each block within a container is marked with a grey border, and several buttons. Blocks can be edited, reordered using the up or down arrows, or removed from the page (which does not delete it).
 
-h5. Making changes
+h4. Making changes
 
 To edit some existing content, pick the block you want to edit, and click the 'wrench' icon. This will take you to the edit screen for that block. Most content blocks placed on pages are usually 'Text' blocks, which are just pure html content, with a name for organization purposes. On the 'Edit Text' page, you can change the name, or use the WYSIWYG editor to make changes to the content. If you want to edit the source html directly, you can change your editor preference with the toggle to the top right of the editor.
 
@@ -156,7 +156,7 @@ h4. Adding users
 
 The next step is to create a user in the 'Member' group. On the 'Administration' tab, click the 'Users' menu item on the left menu, and click 'Add User' on the toolbar. Fill in the basic user information (name, username, email and password) and check the newly added 'Members' group (but no others)
 
-h5. Restricting the sections
+h4. Restricting the sections
 
 The next step is to add the new section, which will be restricted so that only users who are in the 'Member' group can see them. Go to the sitemap, select the 'My Site' (which is the root of the site) and click 'Add Section'. Name the section 'Members Only', and then uncheck all public permissions except for 'Member'. Next add a page to this section and publish it. 
 
