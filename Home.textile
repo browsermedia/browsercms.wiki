@@ -7,16 +7,34 @@ BrowserCMS is a general purpose, open source Web Content Management System (CMS)
 h2. Documentation
 
 # [[Getting Started]] - Installing BrowserCMS and creating your first project.
-# [[Upgrading a BrowserCMS Project]] - How to upgrade your project to a newer version of BrowserCMS.
-# [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
+# [[User's Manual]] - How site builders can use the user interface to create sites.
+# [[Upgrading a BrowserCMS Project]] - How to upgrade your project to a newer version.
+# [[Deployment Guide]] - How to configure your production server (using Apache/Passenger)
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
-# "Reference Guides":http://guides.browsercms.org/ - The core guides that are packaged with the CMS, available here online.
 # "API Docs":http://www.browsercms.org/doc/app/ - Online version of the source code documentation.
 # [[Proposals]] - A landing page for proposals that would be significant changes or improvements to either the Core CMS or modules.
+h3. Extending BrowserCMS
+
+# [[Content Blocks]] - How to defining new content types for your site.
+# [[Portlets]] - How to fetch and dynamically display content
+# [[Templates]] - How to create a theme/design for a site.
+# [[Contributing to Core]] - How to make modifications directly to BrowserCMS itself.
+# [[Customizing Authentication]] - Some examples of adding customized authentication behavior
+
+h3. Modules
+
+# [[Installing a Module]] - How to add new functionality (modules) to your project
+# [[Building Modules]] - Creating your own modules to share with the community.
+# [[Upgrading Modules to 3.3]] - 
+# [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
+
+
+Reference guides for older versions ("BrowserCMS 3.1":http://guides.browsercms.org/) are still available.
 
 h2. Contributing to the Project
 
-To report a bug, you can "file a ticket here":https://browsermedia.lighthouseapp.com/projects/28481-browsercms-30/overview. If there is a feature you would like, please discuss it in the "mailing list here":http://groups.google.com/group/browsercms.
+* "Want report a bug?":https://browsermedia.lighthouseapp.com/projects/28481-browsercms-30/overview
+* "Discuss a New Idea/Feature?":http://groups.google.com/group/browsercms
 
 h2. Discussion
 
