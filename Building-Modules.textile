@@ -15,10 +15,10 @@ The guide is going to walk how a new module can be created from scratch. The goa
 To start a new module, run the following command:
 
 <pre><code>
-$ bcms bcms_pet_store -m module	
+$ bcms module bcms_pet_store	
 </code></pre>
 
-This will create a browsercms project, which will be structured to help test your module as its being built. The +-m module+ flag will a project design to be packaged as gem for reuse. Note that the name of any module must start with +bcms_+ or the files won't be generated correctly.
+This will create a browsercms project, which will be structured to help test your module as its being built. The +module+ command will a project design to be packaged as gem for reuse. Note that the name of any module must start with +bcms_+ or the files won't be generated correctly.
 
 h3. Generated Files
 
@@ -27,11 +27,12 @@ After the project has been created, there are a number of files which are create
 |_. File |_. Purpose |
 | .gitignore | Contains a list of files which will not be checked into git |
 | bcms_pet_store.gemspec| An initial gemspec to package the module as a gem. |
-| config/initializers/init_module.rb | Called by BrowserCMS startup to load the module's files. (You shouldn't need to modify this) |
 | lib/bcms_pet_store.rb | Used to require files not in the app/ loadpath. You may need to update this if you add new files under lib. |
 | public/bcms/bcms_petstore/ | A directory for public files which should be copied into projects that use this module. |
 | lib/bcms_pet_store/routes.rb | A place to define routes for this module, like content blocks. These routes will be included in projects that use this gem. |
-| rails/init.rb | Add the gem root to the Rails load path, including determining which files will be copied from the gem into projects .|
+| lib/bcms_pet_store/engine.rb | Engine used to configure the module |
+
+
 
 Note the gemspec, license (LGPL) and copywrite files specific to BrowserMedia, therefore you will likely want to edit these later to reflect your own purposes.
 
@@ -40,7 +41,7 @@ h2. Creating Blocks
 One of the most common reason to creating a module is to define one or more Content blocks that can be added to projects. For our Pet Store example, we will create a Product block which will represent a purchasable good in our Store. Run the following command inside the project.
 
 <pre><code>
-$ script/generate content_block product name:string price:integer description:html
+$ rails generate cms:content_block product name:string price:integer description:html
 </code></pre>
 
 This is the exact same generator used to create content blocks for any BrowserCMS project. You can run +rake db:migrate+ and see this block in the CMS Admin UI.
@@ -62,9 +63,9 @@ end
 Then edit the +config/routes.rb file to look like this:
 
 <pre><code>
-ActionController::Routing::Routes.draw do |map|
-  map.routes_for_bcms_pet_store
-  map.routes_for_browser_cms
+BcmsPetStore::Application.routes.draw do
+  routes_for_bcms_pet_store
+  routes_for_browser_cms
 end	
 </code></pre>
 
@@ -77,8 +78,6 @@ h2. Displaying Products in our Site
 Now that we have our product data, we can use the Admin UI to create some sample product data. But how do we display our products to our site visitors. In a typical Rails project, you might create a controller that looks up the products and shows them in a view. However, in a BrowserCMS project we probably want to take advantage of displaying products on CMS page which can be styled by our CMS editors.
 
 To do this, we need to use portlets. 
-
-
 
 h2. Copying files into projects.
 
