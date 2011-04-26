@@ -18,7 +18,7 @@ To start a new module, run the following command:
 $ bcms module bcms_pet_store	
 </code></pre>
 
-This will create a browsercms project, which will be structured to help test your module as its being built. The +module+ command will a project design to be packaged as gem for reuse. Note that the name of any module must start with +bcms_+ or the files won't be generated correctly.
+This will create a browsercms project, which will be structured to help test your module as its being built. The @module@ command will a project design to be packaged as gem for reuse. Note that the name of any module must start with @bcms_@ or the files won't be generated correctly.
 
 h3. Generated Files
 
