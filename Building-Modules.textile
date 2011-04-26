@@ -6,7 +6,7 @@ This guide covers how to create and package modules for BrowserCMS. Modules are 
 * How to modify core modules using open classes
 * Package and Test your module in another CMS project.
 
-This guide is for BrowserCMS *3.3*.
+This guide is for BrowserCMS *3.3*. It is still being updated and is a [[Guide needing updating for 3.3]]
 
 h2. Getting Started
 
