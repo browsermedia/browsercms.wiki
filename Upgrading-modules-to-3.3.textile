@@ -17,11 +17,11 @@ This upgrade script assumes that the project is managed in Git, and will use Git
 Here's what you need to do:
 
 * Install BrowserCMS 3.3 gem
-* Run bcms-upgrade check - This will analyze the project and determine what needs to be done next.
-* Take the corrective action listed in 'check'. Rerun 'check' until there are no more errors.
+* Run @bcms-upgrade check@ - This will analyze the project and determine what needs to be done next.
+* Take the corrective action listed in @check@. Rerun @check@ until there are no more errors.
 * Check in those 'pre-upgrade' changes.
-* Run 'bcms-upgrade upgrade'. This will upgrade the project to Rails 3.
-* Follow the instructions printed to test. You can run 'bcms-upgrade next_steps' to reprint the instructions.
+* Run @bcms-upgrade upgrade@. This will upgrade the project to Rails 3.
+* Follow the instructions printed to test. You can run @bcms-upgrade next_steps@ at any time to reprint the instructions.
 
 h2. FAQs
 
