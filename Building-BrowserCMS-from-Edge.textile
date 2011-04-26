@@ -32,4 +32,4 @@ $ cd browsercms
 $ rake install
 </code></pre>
 
-This will use Bundler to build and install the gem. Once you have the BrowserCMS Gem installed, you can use it to create new projects, which will be configured to use it. At this point, you now have the gem installed, so you can follow the instructions in "Getting Started":getting_started.html.
+This will use Bundler to build and install the gem. Once you have the BrowserCMS Gem installed, you can use it to create new projects, which will be configured to use it. At this point, you now have the gem installed, so you can follow the instructions in [[Getting Started]] to create your project.
