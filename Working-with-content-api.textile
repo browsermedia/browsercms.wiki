@@ -3,9 +3,11 @@ While the Content API in BrowserCMS builds on top of ActiveRecord, there are som
 This guide is for *BrowserCMS 3.3*. 
 
 h2. Working with the Content API
+
 One of the central features that the content API adds to models is versioning and publishing. Each content block can either be published or in draft. The data for a block is split between two tables, the primary table and it's version table. The primary table stores the 'live' version of a block, typically the last 'Published' version of a block. The versions table stores all other versions, including future edits which are unpublished.
 
 h3. Differences between ActiveRecord and Content API
+
 This can cause some confusion when using basic ActiveRecord operations, where you might not get what you expect. For example, suppose we create an Event Block
 
 <pre><code>
