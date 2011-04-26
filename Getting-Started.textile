@@ -44,7 +44,7 @@ h3. Using your Site
 
 Open your browser to "http://localhost:3000/cms":http://localhost:3000/cms to log into the admin for the CMS. Enter the default username/password (in development mode) is username=cmsadmin, password=cmsadmin. You should be now be logged in, viewing the home page of the site. You can now edit or add new content via the admin interface.
 
-To learn more about the types of things you can do with BrowserCMS, see the "User's Guide":user_guide.html.
+To learn more about the types of things you can do with BrowserCMS, see the [[User's Manual]].
 
 h2. Starting a 'Real' project
 
