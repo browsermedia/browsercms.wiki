@@ -11,7 +11,7 @@ h2. Documentation
 # [[Upgrading a BrowserCMS Project]] - How to upgrade your project to a newer version.
 # [[Deployment Guide]] - How to configure your production server (using Apache/Passenger)
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
-# "API Docs":http://www.browsercms.org/doc/app/ - Online version of the source code documentation.
+# "API Docs":http://api.browsercms.org/ - Online version of the source code documentation.
 # [[Proposals]] - A landing page for proposals that would be significant changes or improvements to either the Core CMS or modules.
 
 h3. Extending BrowserCMS
@@ -29,7 +29,6 @@ h3. Modules
 # [[Building Modules]] - Creating your own modules to share with the community.
 # [[Upgrading modules to 3.3]] - How to update modules to BrowserCMS 3.3 / Rails 3.
 # [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
-
 
 Reference guides for older versions ("BrowserCMS 3.1":http://guides.browsercms.org/) are still available.
 
