@@ -27,7 +27,7 @@ h3. Modules
 
 # [[Installing a Module]] - How to add new functionality (modules) to your project
 # [[Building Modules]] - Creating your own modules to share with the community.
-# [[Upgrading Modules to 3.3]] - How to update modules to BrowserCMS 3.3 / Rails 3.
+# [[Upgrading modules to 3.3]] - How to update modules to BrowserCMS 3.3 / Rails 3.
 # [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
 
 
