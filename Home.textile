@@ -19,14 +19,15 @@ h3. Extending BrowserCMS
 # [[Content Blocks]] - How to defining new content types for your site.
 # [[Portlets]] - How to fetch and dynamically display content
 # [[Templates]] - How to create a theme/design for a site.
-# [[Contributing to Core]] - How to make modifications directly to BrowserCMS itself.
-# [[Customizing Authentication]] - Some examples of adding customized authentication behavior
+# [[Building BrowserCMS from Edge]] - How to work with the very latest version of BrowserCMS from github
+# [[Controllers with Authentication]] - How to create ActionControllers which use CMS authentication
+# [[Working with Content API]] - Understanding a few of the 'gotchas' between ActiveRecord and Content Blocks.
 
 h3. Modules
 
 # [[Installing a Module]] - How to add new functionality (modules) to your project
 # [[Building Modules]] - Creating your own modules to share with the community.
-# [[Upgrading Modules to 3.3]] - 
+# [[Upgrading Modules to 3.3]] - How to update modules to BrowserCMS 3.3 / Rails 3.
 # [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
 
 
