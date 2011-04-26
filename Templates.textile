@@ -120,11 +120,11 @@ h2. Tags Quick Reference
 
 This section covers a reference for all the tags (aka Helper Methods) that can be used in Page Templates to render various elements. Here is a quick list of the available tags, their purpose and whether they are required or not.
 
-|._ Name |_. Purpose | Required? |
+|_. Name |_. Purpose |_. Required? |
 | +container+ | A named area that allows users to add/edit content | Yes |
 | +container_has_block+ | To hide markup if a container is empty | No |
 | +cms_toolbar+ | Renders the CMS toolbar controller required for editing and navigation. Should be very first element in +body+ | Yes |
-| +yield :html_head | This allows the CMS to insert javascript and other information into the page. Should be last element in +head+ | Yes | 
+| +yield :html_head | This allows the CMS to insert javascript and other information into the page. Should be last element in +head+ | Yes |
 | +page_title+ | Inserts the 'Name' of the page (or 'Title' if it exists) | No |
 | +current_page+ | Returns a reference to the +Page+ object that is currently being rendered | No |
 | +render_breadcrumbs+ | Generates breadcrumbs based on the current page and its location in the sitemap | No |
@@ -274,7 +274,7 @@ Understanding dynamic menus can be tricky things, so you will likely need to exp
 
 Here's an example of a site map representing part of the "National Football League's":http://en.wikipedia.org/wiki/National_Football_Conference conference system. While not all readesr may be familiar with 'American' football, it does provide a nice example of a tree structure that has multiple levels (Conferences > Divisions > Teams). We will use this sitemap in the following examples to highlight how to build menus.
 
-!images/nfl_sitemap.png!
+!http://guides.browsercms.org/images/nfl_sitemap.png!
 
 h3. Using Menus
 
@@ -286,7 +286,7 @@ To render a menu, you can make use of the +render_menu+ tag. It will generate HT
 
 This would render a menu starting with all the top level sections, creating unordered lists as far down as the current page. If I navigate to the _Dallas_ page (+/nfc/east/dallas), the following HTML would be rendered:
 
-<html>
+<pre><code>
 <div id="menu" class="menu">
   <ul>
     <li id="section_3" class="depth-1 first open">
@@ -319,7 +319,7 @@ This would render a menu starting with all the top level sections, creating unor
     </li>
   </ul>
 </div>
-</html>
+</code></pre>
 
 Things to note:
 * The top level containing element for the menu is marked as +id+ and +class+ = +menu+. (+class+ can be changed via parameters.)
@@ -350,7 +350,7 @@ Want to show only the first level of navigation? Try this:
 
 This will render only a single level of our top level navigation, regardless of how deep our site goes. Here's the output when we are on the _Dallas_ page.
 
-<html>
+<pre><code>
 <div id="menu" class="menu">
   <ul>
     <li id="page_1" class="depth-1 first">
@@ -365,7 +365,7 @@ This will render only a single level of our top level navigation, regardless of 
   </ul>
 </div>
 <h1>Dallas</h1>
-</html>
+</code></pre>
 
 h3. Sub Navigation
 
@@ -377,7 +377,7 @@ Suppose we wanted to have two menus on a site, a horizontal 'primary' navigation
 
 Here is the output when we are on the _Dallas_ page.
 
-<html>
+<pre><code>
 <div id="menu" class="leftmenu">
   <ul>
     <li id="section_5" class="depth-1 first open">
@@ -405,7 +405,7 @@ Here is the output when we are on the _Dallas_ page.
   </ul>
 
 </div>
-</html>
+</code></pre>
 
 h3. Site Maps and Flyout Menus
 
@@ -427,7 +427,7 @@ Breadcrumbs work very similar fashion to menus, except that they only render a s
 
 If we are on the _Dallas_ page, this will render the following HTML:
 
-<html>
+<pre><code>
 <ul class="breadcrumbs">
   <li class="first"><a href="/">My Site</a></li>
   <li><a href="/nfc/east/dallas">NFC</a></li>
@@ -435,11 +435,11 @@ If we are on the _Dallas_ page, this will render the following HTML:
 
   <li>Dallas</li>
 </ul>
-</html>
+</code></pre>
 
 If we moved to the _Detroit_ page, it would render this:
 
-<html>
+<pre><code>
 <ul class="breadcrumbs">
   <li class="first"><a href="/">My Site</a></li>
   <li><a href="/nfc/east/dallas">NFC</a></li>
@@ -447,7 +447,7 @@ If we moved to the _Detroit_ page, it would render this:
 
   <li>Detroit</li>
 </ul>
-</html>
+</code></pre>
  
 You can also specify some options to it:
 
@@ -457,13 +457,13 @@ You can also specify some options to it:
 
 This would exclude the top level section (i.e. the name of the site _My Site_). This would render the following if I was on the _Dallas_ page:
 
-<html>
+<pre><code>
 <ul class="breadcrumbs">
   <li class="first"><a href="/nfc/east/dallas">NFC</a></li>
   <li><a href="/nfc/east/dallas">East</a></li>
   <li>Dallas</li>
 </ul>
-</html>
+</code></pre>
 
 h2. Using Partials
 
