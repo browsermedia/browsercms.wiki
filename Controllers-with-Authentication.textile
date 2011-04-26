@@ -1,4 +1,5 @@
 h2. Authentication with Rails Controllers
+
 It is possible to create ActionController's which take advantage of the CMS authentication system. For example, run the following command:
 
 @rails g controller MyNew@
@@ -27,6 +28,7 @@ end
 The current_user method is also available in Portlets, as well as in the view files for both portlets and templates.
 
 h2. Understanding Guest users
+
 Many visitors to a CMS site will not be logged in. These users are considered to be members of a special group, called 'Guest'. This group allows staff to set permissions for denying entry to specific sections. When you call the following:
 
 <pre><code>
