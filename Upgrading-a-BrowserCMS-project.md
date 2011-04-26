@@ -3,7 +3,7 @@ This page covers how to upgrade from BrowserCMS 3.1.x to 3.3.x, which also invol
 Upgrading to v3.3 involves two main tasks.
 
 * Upgrading your project's code to Rails 3.
-* 
+* Upgrading the CMS itself
 
 Ruby 1.9.2 is also required, so you will need that installed as well. If you are upgrading from a 3.0.x project to 3.3.x, we recommend completing [[Upgrading to 3.1.x]] before starting this one.
 
