@@ -5,7 +5,7 @@ This guide covers how developers can create content blocks. It covers the follow
 * Migrations
 * Grouping related Content Blocks
 
-This guide is for BrowserCMS *3.3*. Some code shown here may not work with older versions of BrowserCMS.
+This guide is for BrowserCMS *3.1*. It is a [[Guide needing Updating for 3.3]]. 
 
 h2. Generating a New Content Block
 
