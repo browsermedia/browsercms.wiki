@@ -76,12 +76,12 @@ No difference in functionality, just slighly more to type.
 
 h3. Getting Command line Help
 
-You can get assistance from the commandline tool by running +browsercms+ with no arguments, like so:
+You can get assistance from the commandline tool by running the @bcms@ command with no arguments, like so:
 
-<pre><code>$ bcms</code></pre>
+@>$ bcms@
 
 This will show common usages, as well as all the help options available. The +browsercms+ command piggybacks on top of the
-+rails+ command, so many of the options available are the same as +rails+, including +-f+ or +--force+.
+@rails@ command, so many of the options available are the same as +rails+, including +-f+ or +--force+.
 
 h2. Trouble Shooting
 
@@ -89,8 +89,8 @@ This section covers some potential problems you might run into when trying to cr
 
 h3. Creation fails to create MySQL Database
 
-BrowserCMS will attempt to create and populate the database when you invoke @rake db:install@. When running against mysql, Rails will assume you have a username called +root+ with an empty password. The database create/migrations will fail if you don't have that username/password set. If this occurs, you can update the config/database.yml with correct username/password before your run @rake db:install@
+BrowserCMS will attempt to create and populate the database when you invoke @rake db:install@. When running against mysql, Rails will assume you have a username called @root@ with an empty password. The database create/migrations will fail if you don't have that username/password set. If this occurs, you can update the config/database.yml with correct username/password before your run @rake db:install@
 
-h2. Deploying to production
+h2. Deploying to Production
 
-Once you get ready to start deploying your application into production environments, be sure to review the "Deployment Guide":deployment_guide.html. There are several 'gotchas' to be aware of that may differ from deploying other Rails applications. 
+Once you get ready to start deploying your application into production environments, be sure to review the [[Deployment Guide]]. There are several 'gotchas' to be aware of that may differ from deploying other Rails applications. 
