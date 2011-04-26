@@ -8,7 +8,6 @@ This guide covers how to create and package modules for BrowserCMS. Modules are 
 
 This guide is for BrowserCMS *3.3*.
 
-
 h2. Getting Started
 
 The guide is going to walk how a new module can be created from scratch. The goal for our sample module will be to add some Pet Store functionality to BrowserCMS, and allow editors to create new products and users to browse a product catalog. This module will be built to show off some of the most common techniques used to add dynamic behavior to BrowserCMS projects.
