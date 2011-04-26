@@ -19,9 +19,7 @@ h3. Getting the source from GitHub
 
 To build the gem from source, and install it on your system, type the following:
 
-<pre><code>
-$ git clone git://github.com/browsermedia/browsercms.git
-</code></pre>
+@$ git clone git://github.com/browsermedia/browsercms.git@
 
 h2. Installing the Gem from source
 
