@@ -11,7 +11,7 @@ h2. Documentation / Guides
 # [[Upgrading a BrowserCMS Project]] - How to upgrade your project to a newer version.
 # [[Deployment Guide]] - How to configure your production server (using Apache/Passenger)
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
-# "API Docs":http://api.browsercms.org/ - Online version of the source code documentation.
+# "API Docs":http://rubydoc.info/gems/browsercms/ - YARD API documents for the latest version of the project.
 # [[Proposals]] - A landing page for proposals that would be significant changes or improvements to either the Core CMS or modules.
 
 h3. Extending BrowserCMS
