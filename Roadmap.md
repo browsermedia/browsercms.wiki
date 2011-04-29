@@ -33,3 +33,4 @@
 * "Google Page Speed"http://code.google.com/speed/page-speed/ Module
 * CI Server for Project - Hudson, etc
 * **FCKEditor** - Allow the following to be configured through the UI, Adding Styles, choosing buttons to appear. Also, automatically pick up the site/themes stylesheets (requires [[Proposal : Improved Theming]] to work.)
+* **CK Editor** - Make linkpicker for CKEditor work, which would allow us to deprecate the FCKEditor module.
