@@ -1,5 +1,3 @@
-# Why
-
 Building a 'theme' involves multiple artifacts, including templates (pages and partials), images, stylesheets, javascripts.
 
 As of v3.3, theming is split between two sets of users, editors and developers, and its not possible to entirely manage the theme via the UI.
