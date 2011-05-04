@@ -12,8 +12,9 @@ Allow Rails developers to easily drop the BrowserCMS gem into any project with m
 ## Challenges
 
 * *Authentication* - Existing applications may have User authentication (either admins or public users). Initial release may just have two pools of users, one for the rest of the app, another for the CMS. Later options might allow BrowserCMS to share users, or use the other authentication system.
-
+* Options: 
 ## Existing discussion references
 
 * [Brian King's experiences](https://groups.google.com/forum/#!searchin/browsercms/namespace/browsercms/uwRxOpjX8sM/n3cV1KjZROoJ)
+* [James Prior's Branch](https://github.com/jamesprior/browsercms) Has a number of namespacing related fixes to cherry pick.
 * [Other embedable Ruby CMSs](http://stackoverflow.com/questions/3782988/simple-rails-3-cms-gem-plugin)
