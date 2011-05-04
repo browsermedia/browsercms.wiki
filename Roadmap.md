@@ -2,7 +2,7 @@
 
 ## For 3.4
 
-1. "Clarify our vision to help your community fulfill its destiny":http://smarterware.org/7819/my-codeconf-talk-your-community-is-your-best-feature - Define the project, project values
+1. [Clarify our vision to help your community fulfill its destiny](http://smarterware.org/7819/my-codeconf-talk-your-community-is-your-best-feature) - Define the project, project values
 1. Intent: Focus on increasing developer adoption
 1. * Allowing for bcms to be used as a drop in CMS would probably be more approachable and relevant to more Rails programmers.
 1. * Make creating new modules much easier. It should be as easy to create a module as it is to customize the CMS.
