@@ -24,6 +24,11 @@ Automatic cherry-pick failed.  After resolving the conflicts,
 mark the corrected paths with 'git add <paths>' or 'git rm <paths>' and commit the result.
 When commiting, use the option '-c d9cbc47' to retain authorship and message.
 
+### Starting over
+``` 
+git reset HEAD --hard
+```
+
 ## Existing discussion references
 
 * [Brian King's experiences](https://groups.google.com/forum/#!searchin/browsercms/namespace/browsercms/uwRxOpjX8sM/n3cV1KjZROoJ)
