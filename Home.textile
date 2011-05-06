@@ -34,7 +34,7 @@ Reference guides for older versions ("BrowserCMS 3.1":http://guides.browsercms.o
 
 h2. Contributing to the Project
 
-* "Want report a bug?":https://browsermedia.lighthouseapp.com/projects/28481-browsercms-30/overview
+* "Want report a bug?":https://github.com/browsermedia/browsercms/issues
 * "Discuss a New Idea/Feature?":http://groups.google.com/group/browsercms
 * [[Roadmap]] - An overview of where the project is going, and what might come next.
 
