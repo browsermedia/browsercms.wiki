@@ -63,6 +63,7 @@ h2. Using Capistrano to Deploy
 If you plan to use Capistrano to deploy your sites, you will likely need to make some additional configuration changes. 
 
 h3. Configuring where file uploads go
+
 In particular, you will want to change where files are uploaded to. For example, add the following your _config/initializers/browsercms.rb_ file.
 
 <pre><code>
@@ -85,6 +86,7 @@ after "deploy:update_code", :link_shared_directories
 The binary data for uploaded files will be placed in shared/uploads and the CMS will serve the data from there.
 
 h3. Configuring bundler
+
 For Rails 3/bundler, you need to tell capistrano to run bundle install after deployment. See "Bundler's Docs":http://gembundler.com/rationale.html and "this post":http://blog.josephholsten.com/2010/09/deploying-with-bundler-and-capistrano/ for some ideas into how to do that. The most common setup will be something like this though:
 
 <pre><code>
