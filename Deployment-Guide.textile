@@ -7,6 +7,13 @@ h2. Configure the Production Environment
 Make sure the config/environments/production.rb file has these following configuration settings.  If you created your BrowserCMS Rails app using one of the application templates, this will already have been added but you may need to configure them to match your site's domain and mail server. 
 
 <pre><code>
+# To send CMS files, the new Rails 3 default (using X-Sendfile) must be commented out, or Apache mod_sendfile should be installed.
+# See http://codequest.eu/articles/rails3-apache-passenger-and-empty-file-using-send-file for details
+#config.action_dispatch.x_sendfile_header = "X-Sendfile"
+
+# This has to be enabled so that core CMS assets (like internal buttons, css, etc) can be served from the bcms gem.
+config.serve_static_assets = true
+
 SITE_DOMAIN="www.sitedomain.com" # This should match the URL for your public CMS site.
 
 # You may need to edit your mail server address as well in the next line.
