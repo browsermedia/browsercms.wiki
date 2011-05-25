@@ -1,6 +1,6 @@
 # Make BrowserCMS Embeddable in any Rails project
 
-* This is implemented and will appear in 3.4*
+**This is implemented and will appear in 3.4**
 
 Allow Rails developers to easily drop the BrowserCMS gem into any project with minimal effort.
 
