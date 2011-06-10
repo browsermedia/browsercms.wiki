@@ -10,9 +10,8 @@ h2. This Guide Assumes
 
 Before you can create a project using BrowserCMS, you will need to have the following installed.
 
-# The "Ruby":http://www.ruby-lang.org/en/downloads Language
-# The "RubyGems":http://rubyforge.org/frs/?group_id=126 packaging system
-# The "Rails":http://rubyonrails.org/download framework (2.3 or later - But not 3.0 yet) 
+# The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.2 or later)
+# The "Rails":http://rubyonrails.org/download framework (3.x) 
 # A working installation of "SQLite":http://www.sqlite.org/ or "MySQL":http://www.mysql.com/ as well as the gems for your database of choice.
 
 h2. Starting a demo project
