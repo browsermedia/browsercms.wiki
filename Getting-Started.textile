@@ -54,7 +54,7 @@ we will specify the -d flag, which will use MySQL as the database.
 Run the following:
 
 <pre><code>
-$ browsercms new project_name -d mysql
+$ bcms new project_name -d mysql
 $ cd project_name
 $ rake db:install
 $ rails server
@@ -67,7 +67,7 @@ using cmsadmin/cmsadmin as the username/password.
 
 h3. Alternative command
 
-There is a longer version of the command line script, which works identically to the longer form detailed above.
+There is a longer version of the command line script, which works identically to the shorter form detailed above.
 
 <pre><code>$ browsercms new project_name -d mysql</code></pre>
 
