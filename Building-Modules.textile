@@ -27,7 +27,7 @@ After the project has been created, there are a number of files which are create
 |_. File |_. Purpose |
 | .gitignore | Contains a list of files which will not be checked into git |
 | bcms_pet_store.gemspec| An initial gemspec to package the module as a gem. |
-| lib/bcms_pet_store.rb | Used to require files not in the app/ loadpath. You may need to update this if you add new files under lib. |
+| lib/bcms_pet_store.rb | Used for requiring files not in the app/ loadpath. You may need to update this if you add new files under lib. |
 | public/bcms/bcms_petstore/ | A directory for public files which should be copied into projects that use this module. |
 | lib/bcms_pet_store/routes.rb | A place to define routes for this module, like content blocks. These routes will be included in projects that use this gem. |
 | lib/bcms_pet_store/engine.rb | Engine used to configure the module |
