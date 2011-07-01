@@ -16,7 +16,7 @@ generated user interface. Products can be place on pages as content, or fetched 
 Run the following command:
 
 <pre><code>
-$ script/generate content_block Product name:string price:integer description:html
+$ rails g cms:content_block Product name:string price:integer description:html
 </code></pre>
 
 This generates the Content Block with several attributes. We will cover a list of available attributes later.
@@ -85,8 +85,8 @@ h3. Examples
 Here are some examples of potential usages for generating blocks, using the generator.
 
 <pre><code>
-$ script/generate content_block Meeting name:string active:boolean start_date:date end_time:datetime
-$ script/generate content_block photo attachment:attachment on_shelf:category
+$ rails g cms:content_block Meeting name:string start_date:date end_time:datetime
+$ rails g cms:content_block photo attachment:attachment on_shelf:category
 </code></pre>
 
 h3. Gotchas
