@@ -13,7 +13,11 @@ display them on a page.  To do that, you will want to create a portlet.
 A portlet is a type of content block used to display dynamic data on a page (usually other content blocks). A portlet will typically perform some kind of database query in the render method and then render it's view.  One difference between a portlet and typical content block is that each instance of a portlet can have a view template that is editable via the CMS admin interface. Let's generate a portlet to display the most recently created products:
 
 <pre><code>
+Rails 2:
 $ script/generate portlet recent_products limit:integer
+
+Rails 3:
+$ rails generate cms:portlet recent_products limit:integer
 </code></pre>
 
 What you will see created is:
@@ -21,6 +25,7 @@ What you will see created is:
 * A portlet at <tt>app/portlets/recent_products_portlet.rb</tt>
 * A form partial at <tt>app/views/portlets/recent_products/_form.html.erb</tt>
 * A render template at <tt>app/views/portlets/recent_products/render.html.erb</tt>
+* A test unit at <tt>test/unit/portlets/recent_products_portlet_test.rb</tt> ( if you're using Rails 3)
 
 What you don't see created is a migration.  Portlets use the "DynamicAttributes":/doc/app/classes/Cms/Behaviors/DynamicAttributes.html behavior in order to store associated values in the database without having to create custom database tables.  What this means is that you can set and then store a value for any attribute for a portlet.
 
@@ -79,6 +84,7 @@ This is simply a place holder, you should override this code with how you want t
 </ul>
 </code></pre>
 
+Note that with Rails 3 you need to remove the <tt>h</tt> method because it becomes default on Rails 3.
 
 h3. Allowing template editing via the UI
 
