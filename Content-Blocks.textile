@@ -357,7 +357,7 @@ end
 
 h2. Controllers
 
-Each block is will also have an associated Controller, which gives it the same CRUD methods that a typical Rails resource would have, along with a few others (like publishing and reverting). By default, the generated controller inherits all this behavior from +Cms::ContentBlockController+ and is therefore pretty empty. Like so:
+Each block will also have an associated Controller, which gives it the same CRUD methods that a typical Rails resource would have, along with a few others (like publishing and reverting). By default, the generated controller inherits all this behavior from +Cms::ContentBlockController+ and is therefore pretty empty. Like so:
 
 <pre><code>
 class Cms::ProductsController < Cms::ContentBlockController
