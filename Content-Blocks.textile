@@ -357,6 +357,25 @@ create_content_table :products do |t|
 end
 </code></pre>
 
+h3. Tags / +cms_tag_list+
+
+Each content block can have many tags, much like a file_block or image_block.  Each tag creates a record in the tags and taggings tables.  
+
+To enable tags for a content block:
+In form.html.erb (View)
+<pre><code>
+<%= f.cms_tag_list %>
+</pre></code>
+
+In product.rb (Block)
+<pre><code>
+Class Product < ActiveRecord::Base
+    acts_as_content_block :taggable => true
+end
+</code></pre>
+
+No migration is necessary.
+
 # To Do - Add additional examples of other Fields (like cms_drop_down with example of relationships)
 
 h2. Controllers
