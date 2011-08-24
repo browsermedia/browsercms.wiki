@@ -16,6 +16,10 @@ generated user interface. Products can be place on pages as content, or fetched 
 Run the following command:
 
 <pre><code>
+Rails 2
+$ script/generate content_block Product name:string price:integer description:html
+
+Rails 3
 $ rails g cms:content_block Product name:string price:integer description:html
 </code></pre>
 
