@@ -365,7 +365,7 @@ To enable tags for a content block:
 In form.html.erb (View)
 <pre><code>
 <%= f.cms_tag_list %>
-</pre></code>
+</code></pre>
 
 In product.rb (Block)
 <pre><code>
