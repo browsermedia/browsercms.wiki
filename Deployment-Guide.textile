@@ -100,3 +100,13 @@ Depending on your server setup, you might need to do some additional configurati
 # To see other options, run cap --explain bundle:install
 set :bundle_cmd, '/opt/ruby-ee/bin/bundle'
 </code></pre>
+
+h2. Setting up your database
+
+When creating a new BrowserCms project using the @bcms@ executable, your project's database and initial tables are created. Data needed by the CMS is also seeded. 
+
+When you deploy your project to a remote server for the first time, you need to do all this setup manually. BrowserCMS provides a nice shortcut to setup your database in one go. After pushing your code's project, run:
+
+@rake db:install@
+
+Calling this task is essentially the same as calling @db:create, db:migrate@ and  @db:seed@ 
