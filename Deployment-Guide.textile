@@ -105,7 +105,7 @@ h2. Setting up your database
 
 When creating a new BrowserCms project using the @bcms@ executable, your project's database and initial tables are created. Data needed by the CMS is also seeded. 
 
-When you deploy your project to a remote server for the first time, you need to do all this setup manually. BrowserCMS provides a nice shortcut to setup your database in one go. After pushing your code's project, run:
+When you deploy your project to a remote server for the first time, you need to do all this setup on the target server. BrowserCMS provides a nice shortcut to setup your database in one go. After pushing your code's project, run:
 
 @rake db:install@
 
