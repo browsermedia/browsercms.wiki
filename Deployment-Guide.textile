@@ -1,6 +1,6 @@
 This guide covers how to setup the Apache Passenger (mod_rails) production environment for your BrowserCMS application.
 
-This guide is for BrowserCMS *3.3.2*. (For v3.3.1, see [[https://github.com/browsermedia/browsercms/wiki/Deployment-Guide/e72334062d14a3d65b288974d04e50c4a5b2ea18]])
+This guide is for BrowserCMS *3.3.2*.
 
 h2. Configure the Production Environment
 
