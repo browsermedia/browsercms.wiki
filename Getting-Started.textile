@@ -11,7 +11,7 @@ h2. This Guide Assumes
 Before you can create a project using BrowserCMS, you will need to have the following installed.
 
 # The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.2 or later)
-# The "Rails":http://rubyonrails.org/download framework (3.x) 
+# The "Rails":http://rubyonrails.org/download framework (For gem versions of browsercms use 3.0.x. Rails 3.1 works in the master branch) 
 # A working installation of "SQLite":http://www.sqlite.org/ or "MySQL":http://www.mysql.com/ as well as the gems for your database of choice.
 
 h2. Starting a demo project
