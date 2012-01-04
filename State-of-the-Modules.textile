@@ -1,0 +1,48 @@
+
+h2. Overview
+
+This is a list of all BrowserCMS modules maintained by BrowserMedia and which versions of BrowserCMS they are compatible with. This is accurate as of Jan 4th, 2012. The major versions of BrowserCMS are:
+
+* 3.1 - Rails 2.3.x compatible
+* 3.3 - Rails 3.0.x compatible
+* 3.4 - Rails 3.1.x compatible (Not yet released. Estimate first quarter 2012)
+
+h2. Module List
+
+|_. Name 					|_. 3.1 |_.3.3 	|_. 3.4|_. Priority|_.	Notes 	|
+| bcms_news 				|  Y 	|   Y 	| N | H |3.4 upgrade in progress			|
+| bcms_google_mini_search 	|  Y	|   Y	| N | H	|Need to specify gemspec dependency	|
+| bcms_blog 				|  Y	|   N*	| N | M | *Branch is created but not finished/published |
+| bcms_content_rotator 		|  Y	|   N	| N | H ||
+| bcms_webdav				|  Y	|	N	| N | M ||
+| bcms_polling				|  Y	|	N	| N | M | Need to specify gemspec dependency |
+| bcms_download				|  Y	|	N	| N | M ||
+| bcms_settings				|  Y	|	N	| N | H ||
+| bcms_seo_sitemap			|  Y	|	N	| N | H | Depends on bcms_settings |
+| bcms_cas					|  Y	|	N	| N | M ||
+| bcms_event_registration	|  Y	|	N	| N | L ||
+| bcms_event				|  Y	|	N	| N | H | Very basic. Could use some new features. |
+| bcms_rankings				|  Y	|	N	| N | M ||
+| bcms_page_comments		|  Y	|	N	| N | M ||
+| bcms_fckeditor			|  Y	|	N*	| N | M | *master is updated for 3.3. Not released |
+| bcms_kcfinder				|  N	|	N	| N | M | Under development |
+| bcms_content_syncing		|  Y	|	N	| N | M ||
+| bcms_assets				|  Y	|	N	| N | M | Under development. Needs to be released |
+| bcms_netforum				|  Y	|	N	| N | M | (netFORUM Enterprise only) Under development. Needs to be released |
+| bcms_dated_content		|  Y	|	N	| N | M | Under development. Needs to be released |
+| bcms_feeds				|  Y	|	N	| N | M | Not maintained by BrowserMedia |
+| bcms_s3					|  Y	|	N	| N | M | Not maintained by BrowserMedia |
+
+
+h3. Priority Key
+
+H - High - Somebody needs asap
+M - Medium - Used frequently. Needs to get done eventually
+L - Low - Rarely used. Candidate for deprecation
+
+h2. Updating Plan
+
+* Rework all gems to use Bundler/Gemfile. Remove Jeweler dependency
+* Include gemspec dependency on browsercms, '~> 3.3'
+* Ensure homepage/source points to github projects.
+* Add documentation note that it works with Rails 3.
