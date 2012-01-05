@@ -23,7 +23,7 @@ Here's what you need to do:
 * Run @bcms-upgrade upgrade@. This will upgrade the project to Rails 3.
 * Follow the instructions printed to test. You can run @bcms-upgrade next_steps@ at any time to reprint the instructions.
 
-h2. FAQs
+h2. Help! Something's not working
 
 Upgrades can be tricky things, so here is a potential set of things you might need encounter while upgrading to make things work.
 
@@ -31,13 +31,39 @@ h3. While running tests, I get NoMethodError: undefined method `mock' for ...
 
 This may happen if you are using mocha for your tests. Mocha needs to be loaded after the testing library. Make sure the following is in your Gemfile.
 
+```
 # Gemfile
 # Delays loading of mocha until later
 gem "mocha", :group => :test, :require=>false
-
+```
 Then edit your test_helper.rb like so:
-
+```
 # test/test_helper.rb
 # Must be the last statement in the file.
 require 'mocha'
+```
+
+h3. Unknown constants for Cms classes
+
+This will probably show up as an error that looks like this: 
+```
+<top (required)>: uninitialized constant Page (NameError)
+```
+
+In this case, your engine can't load a class from BrowserCMS. The issue is caused by the fact that many of BrowserCMS's classes are located in app/models, app/controllers, etc. These classes aren't loaded when the browsercms gem is required, but later by rails. The solution is to delay requiring any files in your module that depend on a BrowserCMS class. You can do this by adding the following to your Engine.
+
+```
+require 'browsercms'
+
+module BcmsYourModule
+  class Engine < Rails::Engine
+    include Cms::Module
+    # Wait until Rails loads browsercms/apps directories.
+    initializer "bcms_your_module.require_classes" do
+      require 'bcms_your_module/some_file_referencing_cms_classes'
+    end
+  end
+end
+```
+
 
