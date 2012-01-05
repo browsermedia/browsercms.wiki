@@ -1,4 +1,3 @@
-
 h2. Overview
 
 This is a list of all BrowserCMS modules maintained by BrowserMedia and which versions of BrowserCMS they are compatible with. This is accurate as of Jan 4th, 2012. The major versions of BrowserCMS are:
@@ -11,7 +10,7 @@ h2. Module List
 
 |_. Name 					|_. 3.1 |_.3.3 	|_. 3.4|_. Priority|_.	Notes 	|
 | bcms_news 				|  Y 	|   Y 	| N | H |3.4 upgrade in progress			|
-| bcms_google_mini_search 	|  Y	|   Y	| N | H	|Need to specify gemspec dependency	|
+| bcms_google_mini_search 	|  Y	|   Y	| N | H	|	|
 | bcms_blog 				|  Y	|   N*	| N | M | *Branch is created but not finished/published |
 | bcms_content_rotator 		|  Y	|   N	| N | H ||
 | bcms_webdav				|  Y	|	N	| N | M ||
