@@ -23,7 +23,7 @@ h2. Module List
 | bcms_event			|  Y	|	N	| N | H | Very basic. Could use some new features. |
 | bcms_rankings			|  Y	|	N	| N | M ||
 | bcms_page_comments		|  Y	|	N	| N | M ||
-| bcms_fckeditor		|  Y	|	N*	| N | M | *master is updated for 3.3. Not released |
+| bcms_fckeditor		|  Y	|  Y    | N | M |  |
 | bcms_kcfinder			|  N	|	N	| N | M | Under development |
 | bcms_content_syncing		|  Y	|	N	| N | M ||
 | bcms_assets			|  Y	|	N	| N | M | Under development. Needs to be released |
