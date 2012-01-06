@@ -8,29 +8,29 @@ This is a list of all BrowserCMS modules maintained by BrowserMedia and which ve
 
 h2. Module List
 
-|_. Name 					|_. 3.1 |_.3.3 	|_. 3.4|_. Priority|_.	Notes 	|
-| bcms_news 				|  Y 	|   Y 	| N | H |3.4 upgrade in progress			|
+|_. Name 			|_. 3.1 |_.3.3 	|_. 3.4|_. Priority|_.	Notes 	|
+| bcms_news 			|  Y 	|   Y 	| N | H |3.4 upgrade in progress			|
 | bcms_google_mini_search 	|  Y	|   Y	| N | H	|	|
-| bcms_blog 				|  Y	|   N*	| N | M | *Branch is created but not finished/published |
+| bcms_blog 			|  Y	|   N*	| N | M | *Branch is created but not finished/published |
 | bcms_content_rotator 		|  Y	|   N	| N | H ||
-| bcms_webdav				|  Y	|	N	| N | M ||
-| bcms_polling				|  Y	|	N	| N | M | Need to specify gemspec dependency |
-| bcms_download				|  Y	|	N	| N | M ||
-| bcms_settings				|  Y	|	N	| N | H ||
-| bcms_seo_sitemap			|  Y	|	N	| N | H | Depends on bcms_settings |
-| bcms_cas					|  Y	|	N	| N | M ||
+| bcms_webdav			|  Y	|   N	| N | M ||
+| bcms_polling			|  Y	|   N	| N | M | Need to specify gemspec dependency |
+| bcms_download			|  Y	|   N	| N | M ||
+| bcms_settings			|  Y	|   Y	| N | H ||
+| bcms_seo_sitemap		|  Y	|   Y	| N | H |  |
+| bcms_cas			|  Y	|   N	| N | M ||
 | bcms_event_registration	|  Y	|	N	| N | L ||
-| bcms_event				|  Y	|	N	| N | H | Very basic. Could use some new features. |
-| bcms_rankings				|  Y	|	N	| N | M ||
+| bcms_event			|  Y	|	N	| N | H | Very basic. Could use some new features. |
+| bcms_rankings			|  Y	|	N	| N | M ||
 | bcms_page_comments		|  Y	|	N	| N | M ||
-| bcms_fckeditor			|  Y	|	N*	| N | M | *master is updated for 3.3. Not released |
-| bcms_kcfinder				|  N	|	N	| N | M | Under development |
+| bcms_fckeditor		|  Y	|	N*	| N | M | *master is updated for 3.3. Not released |
+| bcms_kcfinder			|  N	|	N	| N | M | Under development |
 | bcms_content_syncing		|  Y	|	N	| N | M ||
-| bcms_assets				|  Y	|	N	| N | M | Under development. Needs to be released |
-| bcms_netforum				|  Y	|	N	| N | M | (netFORUM Enterprise only) Under development. Needs to be released |
+| bcms_assets			|  Y	|	N	| N | M | Under development. Needs to be released |
+| bcms_netforum			|  Y	|	N	| N | M | (netFORUM Enterprise only) Under development. Needs to be released |
 | bcms_dated_content		|  Y	|	N	| N | M | Under development. Needs to be released |
-| bcms_feeds				|  Y	|	N	| N | M | Not maintained by BrowserMedia |
-| bcms_s3					|  Y	|	N	| N | M | Not maintained by BrowserMedia |
+| bcms_feeds			|  Y	|	N	| N | M | Not maintained by BrowserMedia |
+| bcms_s3			|  Y	|	N	| N | M | Not maintained by BrowserMedia |
 
 
 h3. Priority Key
