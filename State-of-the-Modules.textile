@@ -20,7 +20,7 @@ h2. Module List
 | bcms_seo_sitemap		|  Y	|   Y	| N | H |  |
 | bcms_cas			|  Y	|   N	| N | M ||
 | bcms_event_registration	|  Y	|	N	| N | L ||
-| bcms_event			|  Y	|	N	| N | H | Very basic. Could use some new features. |
+| bcms_event			|  Y	|  Y    | N | H |  |
 | bcms_rankings			|  Y	|	N	| N | M ||
 | bcms_page_comments		|  Y	|	N	| N | M ||
 | bcms_fckeditor		|  Y	|  Y    | N | M |  |
