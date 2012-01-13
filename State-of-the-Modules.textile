@@ -9,7 +9,7 @@ This is a list of all BrowserCMS modules maintained by BrowserMedia and which ve
 h2. Module List
 
 |_. Name 			|_. 3.1 |_.3.3 	|_. 3.4|_. Priority|_.	Notes 	|
-| bcms_news 			|  Y 	|   N	| N | H |3.4 upgrade in progress/3.3 has a bug with portlets |
+| bcms_news 			|  Y 	|   Y	| N | H |3.4 upgrade in progress |
 | bcms_google_mini_search 	|  Y	|   Y	| N | H	|	|
 | bcms_blog 			|  Y	|   Y	| N | M |  |
 | bcms_content_rotator 		|  Y	|   N	| N | H ||
