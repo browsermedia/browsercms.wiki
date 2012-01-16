@@ -12,7 +12,7 @@ h2. Module List
 | bcms_news 			|  Y 	|   Y	| N | H |3.4 upgrade in progress |
 | bcms_google_mini_search 	|  Y	|   Y	| N | H	|	|
 | bcms_blog 			|  Y	|   Y	| N | M |  |
-| bcms_content_rotator 		|  Y	|   N	| N | H ||
+| bcms_content_rotator 		|  Y	|   Y	| N | H ||
 | bcms_webdav			|  Y	|   N	| N | M ||
 | bcms_polling			|  Y	|   N	| N | M | Need to specify gemspec dependency |
 | bcms_download			|  Y	|   N	| N | M ||
