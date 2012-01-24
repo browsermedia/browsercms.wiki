@@ -1,4 +1,4 @@
-This guide covers how to upgrade a BrowserCMS project from an earlier version to v3.1.5. For additional information, see also: [Upgrading-to-3.1.x]. If you are upgrading from a 3.1.x to a later version (3.3.x or later), see [Upgrading-a-BrowserCMS-project]
+This guide covers how to upgrade a BrowserCMS project from an earlier version to v3.1.5. For additional information, see also: [Upgrading-to-3.1.x] . If you are upgrading from a 3.1.x to a later version (3.3.x or later), see [Upgrading-a-BrowserCMS-project]
 
 ## Preparation
 
@@ -36,7 +36,9 @@ Note: This generator will very likely be prompted to overwrite some files (proba
 
 ## 5. Migrate
 
-   $ rake db:migrate
+```
+$ rake db:migrate
+```
 
 ## 6. Test and Deploy
 
