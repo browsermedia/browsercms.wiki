@@ -28,19 +28,27 @@ Rails::Initializer.run do |config|
     config.gem 'browsercms', :version=>"3.1.5" # Update the BrowserCMS version
 ```
 
-## 4. Add the migrations/view files to your project
+## 4. Update Rails
+
+```
+$ rake rails:update
+```
+
+This will update any core rails scripts (like boot.rb) that may have changed between the version of rails you were on to the new version.
+
+## 5. Add the migrations/view files to your project
 
     $ script/generate browser_cms 
 
 Note: This generator will very likely be prompted to overwrite some files (probably .htm or .js files). This can occur if files were altered after they were copied into the project. You should probably accept all these changes, then compare/revert them using your SCM after verifying the changes work in your project.
 
-## 5. Migrate
+## 6. Migrate
 
 ```
 $ rake db:migrate
 ```
 
-## 6. Test and Deploy
+## 7. Test and Deploy
 
 Things to be sure to check, in addition to your automated tests:
 
