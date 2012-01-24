@@ -1,4 +1,4 @@
-This guide covers how to upgrade a BrowserCMS project from an earlier version to v3.1.5. For additional information, see also: [Upgrading-to-3.1.x] . If you are upgrading from a 3.1.x to a later version (3.3.x or later), see [Upgrading-a-BrowserCMS-project]
+This guide covers how to upgrade a BrowserCMS project from an earlier version to v3.1.5. For additional information, see also: [Upgrading-to-3.1.x](Upgrading-to-3.1.x) . If you are upgrading from a 3.1.x to a later version (3.3.x or later), see [Upgrading-a-BrowserCMS-project](Upgrading-a-BrowserCMS-project)
 
 ## Preparation
 
@@ -42,11 +42,12 @@ $ rake db:migrate
 
 ## 6. Test and Deploy
 
-Things to be sure to check:
+Things to be sure to check, in addition to your automated tests:
+
 * If you overwrote any files, verify the WYSIWYG editor still works, and that all styles are still present. (You may need to compare this to the live site
 * Sitemap - Spotcheck to make sure the order and depth of the sitemap matches the live site
 * Menus - Spotcheck to make sure menus works correctly on pages.
 
-Once you have verified all your changes work locally,  you can check in, cap deploy and migrate the site.
+Once you have verified all your changes work locally, you can check in, cap deploy and migrate the site.
 
 
