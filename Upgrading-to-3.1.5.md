@@ -58,4 +58,12 @@ Things to be sure to check, in addition to your automated tests:
 
 Once you have verified all your changes work locally, you can check in, cap deploy and migrate the site.
 
+# Troubleshooting
 
+Here are some potential issues you may run into:
+
+```
+Unknown column 'section_nodes.section_id' in 'where clause'
+```
+
+This is probably occuring due to custom code in your project, possible to optimize the existing sitemap. You should review your initializers for class_evals on Section or SectionNode, as well as the `app/views/cms/section_nodes` directory and probably delete any 'overridden' files you find there.
