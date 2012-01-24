@@ -1,4 +1,4 @@
-If you are upgrading to 3.1.5, see [this guide instead](How to: Upgrade to 3.1.5) which has additional details.
+If you are upgrading to 3.1.5, see [this guide instead](How to - Upgrade to 3.1.5) which has additional details.
 
 Upgrade a project from one version of BrowserCMS to another (i.e. 3.0.0 to 3.1.x) involves these steps.
 
