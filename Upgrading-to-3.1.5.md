@@ -9,8 +9,8 @@ This guide covers how to upgrade a BrowserCMS project from an earlier version to
 
 ## 1. Install the new gems
 
-    $ gem install browsercms -v=3.1.5
-    $ gem install rails -v=2.3.14
+    $ gem install rails -v 2.3.14
+    $ gem install browsercms -v 3.1.5
 
 ## 2. Go to your project
 
