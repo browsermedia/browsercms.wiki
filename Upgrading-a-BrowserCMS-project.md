@@ -14,7 +14,7 @@ In your project, run the following scripts from the commandline:
 
 ```
 $ bundle install
-$ rails g browser_cms
+$ rails g browser_cms:cms
 $ rake db:migrate
 ```
 
