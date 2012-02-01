@@ -44,16 +44,16 @@ Message
 undefined method `name' for nil:NilClass
 ```
 
-This stack trace may point to the following line in the cms section.rb file
-
-```
-      section.full_path = root? ? section.name : "#{name} / #{section.name}"
-```
-
 on any of the core content library types,search your sections table for any unjoined section nodes that do not have parent sections.  The immediate fix is to delete these sections.  The following query should help you locate problem section_nodes
 
 ```
 SELECT * FROM section_nodes left  join sections on section_nodes.node_id = sections.id WHERE section_nodes.node_type = "Section"
+```
+
+This stack trace may point to the following line in the cms section.rb file
+
+```
+      section.full_path = root? ? section.name : "#{name} / #{section.name}"
 ```
 
  
