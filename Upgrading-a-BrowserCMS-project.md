@@ -41,8 +41,9 @@ on the Sitemap, or
 
 ```
 Message
-undefined method `id' for nil:NilClass
+undefined method `name' for nil:NilClass
 ```
+
 on any of the core content library types,search your sections table for any unjoined section nodes that do not have parent sections.  The immediate fix is to delete these sections.  The following query should help you locate problem section_nodes
 
 ```
