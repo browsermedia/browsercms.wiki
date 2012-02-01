@@ -28,3 +28,25 @@ If you need instructions for how to upgrade earlier versions of BrowserCMS, see 
 * [Upgrading to 3.1.5 (from 3.1.x)](https://github.com/browsermedia/browsercms/wiki/Upgrading-to-3.1.5)
 * [Upgrading to 3.1.x (from earlier versions)](https://github.com/browsermedia/browsercms/wiki/Upgrading-to-3.1.x)
 
+## Troubleshooting
+
+If you get
+
+```
+Message
+undefined method `id' for nil:NilClass
+```
+
+on the Sitemap, or 
+
+```
+Message
+undefined method `id' for nil:NilClass
+```
+on any of the core content library types,search your sections table for any unjoined section nodes that do not have parent sections.  The immediate fix is to delete these sections.  The following query should help you locate problem section_nodes
+
+```
+SELECT * FROM section_nodes left  join sections on section_nodes.node_id = sections.id WHERE section_nodes.node_type = "Section"
+```
+
+ 
