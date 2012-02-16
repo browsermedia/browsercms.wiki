@@ -82,6 +82,20 @@ widget_page = Cms::Page.create!(
   :template_file_name => "default.html.erb")
 ```
 
+You will also need to move all your Engines controllers/class under the Engine namespace. So for example,
+
+```
+# Before: app/controllers/cms/widgets_controller.rb
+class Cms::WidgetsController < Cms::ContentBlockController
+end
+
+# After: app/controllers/bcms_your_module/widgets_controller.rb
+module BcmsYourModule
+  class WidgetsController < Cms::ContentBlockController
+  end
+end
+```
+
 #### 4. Database/Migrations
 
 You will need to make some changes to your migrations before rake and generators will work. Eventually, you will want to run the following tasks, but until `rake -T` stops throwing errors you will need to keep debugging the issues.
@@ -94,8 +108,6 @@ $ bundle exec rake db:install # In root of project, you need to run `rake app:db
 ```
 
 You may need to reorder the timestamps of your engine's migrations so they come after BrowserCMS ones. The exact timestamps don't matter anymore, as `rake railties:install:migrations` will generate new relative timestamps when adding migrations to a project. 
-
-* Move/namespace Controllers under BcmsNews:: (app/controllers/bcms_news)
 
 Add a migration to rename the table to start with the name of your module, i.e.: bcms_your_module_
 
