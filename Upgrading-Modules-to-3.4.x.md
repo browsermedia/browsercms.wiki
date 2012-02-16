@@ -6,6 +6,7 @@ Here's the changes for 3.4.x that will affect modules.
 
 * Asset Pipeline - Modules can now include their JS/HTML/CSS/Images via the Asset pipeline, which allows for improved code organization.
 * Namespaced Classes - Nearly all the Core CMS classes are now namespaced under Cms::, which should allow BrowserCMS (and modules) to be added to other projects without namespacing conflicts. 
+* Standardized Version Column - In <= 3.3.x, each versioned block has its own versions table, which maintained a pointer to the 'current' row by a named column. So in html_block_versions, it had a `html_block_id` column. With how Rails treats namespaced models, this got too messy, so ALL Block Versions just use the column `original_record_id`. This means, for any modules, you need to update your `_versions` table accordingly.
 
 ## B. How to Upgrade
 
@@ -94,6 +95,22 @@ $ bundle exec rake db:install # In root of project, you need to run `rake app:db
 
 You may need to reorder the timestamps of your engine's migrations so they come after BrowserCMS ones. The exact timestamps don't matter anymore, as `rake railties:install:migrations` will generate new relative timestamps when adding migrations to a project. 
 
+* Move/namespace Controllers under BcmsNews:: (app/controllers/bcms_news)
+
+Add a migration to rename the table to start with the name of your module, i.e.: bcms_your_module_
+
+```
+def change
+    rename_table :widgets, :bcms_your_module_widgets 
+    rename_table :widget_versions, :bcms_your_module_widget_versions 
+
+    # This is needed to match new BrowserCMS 3.4 naming convention for versioning column.
+    if column_exists? :bcms_your_module_widget_versions, :widget_id
+      rename_column :bcms_your_module_widget_versions, :widget_id, :original_record_id
+    end
+end
+```
+
 In your Installation generator, you can add the following to have it copy all your project migrations as part of the installation. 
 
 ```
@@ -126,4 +143,3 @@ end
 ## Help! Something's not working
 
 Upgrades can be tricky things, so here is a potential set of things you might need encounter while upgrading to make things work.
-
