@@ -9,7 +9,7 @@ This is a list of all BrowserCMS modules maintained by BrowserMedia and which ve
 h2. Module List
 
 |_. Name 			|_. 3.1 |_.3.3 	|_. 3.4|_. Priority|_.	Notes 	|
-| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N* | H | Push to github. Gem not released until 3.4 is. |
+| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N* | H | Pushed to github. Gem not released until 3.4 is. |
 | "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	| N | H	|	|
 | "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | M |  |
 | "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | H ||
@@ -23,7 +23,7 @@ h2. Module List
 | "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | H |  |
 | "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|	N	| N | M ||
 | "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  Y	|	N	| N | M ||
-| "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N | M |  |
+| "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N* | M | Pushed to github. Gem not released until 3.4 is. |
 | bcms_kcfinder			|  N	|	N	| N | M | Under development |
 | "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | M ||
 | bcms_assets			|  Y	|	N	| N | M | Under development. Needs to be released |
