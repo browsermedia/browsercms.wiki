@@ -20,9 +20,18 @@ $ bcms-upgrade upgrade
 
 This will modify a whole bunch of files. From there, you will need to make some further tweaks, depending on how your module  works.
 
-### C. Manual Edits
+### C. Next Steps/ Manual Edits
 
-The examples below assume a module called 'bcms_petstore' wherever paths are used.
+The order of the steps below might not be exactly correct, but you will need to make edit to some files before rake and generators will work. But you will want to run the following tasks:
+
+```
+$ cd test/dummy 
+$ bundle exec rake railties:install:migrations # Will add BrowserCMS migrations to your test/dummy project
+$ rails g browser_cms:cms # Add seed data to the test/dummy project
+$ bundle exec rake db:install # In root of project, you need to run `rake app:db:install`
+```
+
+You may need to reorder the timestamps of your migrations so they come after BrowserCMS ones. The examples below assume a module called 'bcms_petstore' wherever paths are used.
 
 #### 1. Configuring Routing 
 
@@ -94,11 +103,10 @@ $ rails g cms:install bcms_your_module
 $ rake db:install
 ```
 
-Then boot the server, and verify your module works. You may need to edit the .gemspec to make sure things work correctly.
+Then boot the server, and verify your module works. You may need to edit the .gemspec to make sure things work correctly. Also, review the Install Generator and make sure it's doing everything it needs to (including mounting the engine if needed). 
 
 ## Help! Something's not working
 
 Upgrades can be tricky things, so here is a potential set of things you might need encounter while upgrading to make things work.
-
 
 
