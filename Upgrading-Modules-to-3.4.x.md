@@ -56,10 +56,49 @@ Review the gemspec and make sure it has:
 * Correct dependencies (i.e. browsercms ~> 3.4.0)
 * Packages the right files
 
+#### 3. Namespace classes
+
+Any references to core BrowserCMS classes need to have a Cms:: added to them. This will mostly likely show up in seed data/migrations, or in portlets/controllers. Hopefully your unit/integration tests will catch theses. For example, before:
+
+```
+ContentType.create!(:name => "Widgets", :group_name => "Widget")
+
+widget_page = Page.create!(
+  :name => "Widget", 
+  :path => "/widget", 
+  :section => Section.root.first,
+  :template_file_name => "default.html.erb")
+```
+
+After:
+```
+Cms::ContentType.create!(:name => "Widgets", :group_name => "Widget")
+
+widget_page = Cms::Page.create!(
+  :name => "Widget", 
+  :path => "/widget", 
+  :section => Cms::Section.root.first,
+  :template_file_name => "default.html.erb")
+```
+
+#### 4. Test installing the gem
+
+When you are done with all your changes, be sure to package and test the gem locally on a BrowserCMS project, using the following steps:
+
+```
+$ rake install
+$ cd /path/to/projects
+$ bcms new test_project
+$ cd test_project
+$ rails g cms:install bcms_your_module
+$ rake db:install
+```
+
+Then boot the server, and verify your module works. You may need to edit the .gemspec to make sure things work correctly.
+
 ## Help! Something's not working
 
 Upgrades can be tricky things, so here is a potential set of things you might need encounter while upgrading to make things work.
-
 
 
 
