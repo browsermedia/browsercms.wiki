@@ -34,6 +34,10 @@ h3. Modules
 
 Reference guides for older versions ("BrowserCMS 3.1":http://guides.browsercms.org/3.1/) are still available.
 
+h2. Code Tips / Snippets
+
+"Check out our page with some handy tips and snippets (work in progress)":/browsermedia/browsercms/wiki/BrowserCMS-Code-Snippets
+
 h2. Contributing to the Project
 
 * "Want report a bug?":https://github.com/browsermedia/browsercms/issues
