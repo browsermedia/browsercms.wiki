@@ -8,7 +8,7 @@ For those sites using ckeditor and a client wants the editor to be styled like t
 
 [View the snippet](http://snipt.org/uOF1)
 
-* Next, inside the /stylesheets folder, create a /wysiwyg.css file and add in all the styles you'd like to be included in the editor.
+* Next, inside the /stylesheets folder, create a wysiwyg.css file and add in all the styles you'd like to be included in the editor.
 * Finally, if you want to give the client templates for image uploading and captioning, add a file in the folder /javascripts and call it dropdown_templates.js. In here, you can add whatever you like, but here is an example of the syntax:
 
 [View the snippet](http://snipt.org/uOG4)
