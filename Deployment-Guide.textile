@@ -61,7 +61,7 @@ In particular, you will want to change where files are uploaded to. For example,
 
 <pre><code>
 if Rails.env == 'production'
-  # Uploaded files/images will be written out to this directory instead of the default (tmp/uplaods) directory
+  # Uploaded files/images will be written out to this directory instead of the default (tmp/uploads) directory
   Attachment.storage_location = File.join(Rails.root, "uploads")
 end	
 </code></pre>
