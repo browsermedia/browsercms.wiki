@@ -76,7 +76,7 @@ Pre 3.3, BrowserCMS would copy any files that it needed to render the UI into th
 * public/images/cms
 * public/stylesheets/cms
 * public/javascripts/cms
-* public/javascript/jquery* - JQuery has been update, so older files should be removed.
+* public/javascript/jquery-* - JQuery has been updated, so older any jquery files included in the project (i.e. jquery.js, jquery-ui.js, etc) should be removed.
 
 You may also wish to remove the prototype/scriptacolous files from the project, unless you are using those as part of your project.
 
