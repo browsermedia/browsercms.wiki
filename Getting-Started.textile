@@ -71,7 +71,7 @@ There is a longer version of the command line script, which works identically to
 
 <pre><code>$ browsercms new project_name -d mysql</code></pre>
 
-No difference in functionality, just slighly more to type.
+No difference in functionality, just slightly more to type.
 
 h3. Getting Command line Help
 
