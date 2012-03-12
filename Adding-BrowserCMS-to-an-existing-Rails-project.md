@@ -61,7 +61,17 @@ When the CMS is added to an existing project, it will automatically prefix all o
 Cms.table_prefix = "cms_"
 ```
 
-### 4. CMS Templates as Layouts
+### 4. Controllers and the CMS
+
+Existing Rails controllers can tap into the CMS behavior in several different ways. To start, just include the following in your controller.
+
+```
+class MyProjectsController < ApplicationController
+  include Cms::Acts::ContentPage
+end
+```
+
+#### 4a. CMS Templates as Layouts
 
 To use CMS layouts as templates, you can add the following to your controller classes:
 
@@ -74,17 +84,20 @@ end
 
 Where the `subpage.html.erb` is the name of the CMS template you want this page to use. Since this is not an editable page, no CMS toolbar will be displayed.
 
-#### 4a. Customizing the Page Title
+#### 4b. Customizing the Page Title
 
 By default, the title of the page will be the same as the controller (i.e. 'My Projects'). To customize this on a per action basis, do the following:
 
 ```
 
 class MyProjectsController < ApplicationController
-  #...
+  include Cms::Acts::ContentPage
 
   def index
     self.page_title = "A Custom Title"
   end
 end
 ```
+
+#### 4c. Authentication
+
