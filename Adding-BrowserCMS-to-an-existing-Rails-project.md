@@ -87,8 +87,9 @@ end
 
 Where the `subpage.html.erb` is the name of the CMS template you want this page to use. Since this is not an editable page, no CMS toolbar will be displayed. Assuming the template has two containers named `:main` and `:sidebar` you can display content on the page by putting the following in your view:
 
-```
+``` erb
 # In app/view/my_projects/index.html.erb
+
 <% content_for :main do %>
 Main Content goes here
 <% end %>
