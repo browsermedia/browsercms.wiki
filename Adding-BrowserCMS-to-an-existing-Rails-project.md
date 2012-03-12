@@ -101,3 +101,4 @@ end
 
 #### 4c. Authentication
 
+See this [Controllers with CMS Authentication](wiki/Controllers-with-Authentication) for some behavior that is added with Acts::As::ContentPage.
