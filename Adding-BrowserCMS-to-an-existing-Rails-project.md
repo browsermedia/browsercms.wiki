@@ -101,4 +101,5 @@ end
 
 #### 4c. Authentication
 
-See this [Controllers with CMS Authentication](Controllers-with-Authentication) for some behavior that is added with Acts::As::ContentPage.
+* See [Controllers with CMS Authentication](Controllers-with-Authentication) for some behavior that is added with Acts::As::ContentPage.
+* See [CMS Authentication](BrowserCMS-Authentication) for an overview of how the CMS Authentications system works.
