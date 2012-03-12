@@ -72,5 +72,19 @@ class MyProjectsController < ApplicationController
 end
 ```
 
-Where the `subpage.html.erb` is the name of the CMS template you want this page to use.
+Where the `subpage.html.erb` is the name of the CMS template you want this page to use. Since this is not an editable page, no CMS toolbar will be displayed.
 
+#### 4a. Customizing the Page Title
+
+By default, the title of the page will be the same as the controller (i.e. 'My Projects'). To customize this on a per action basis, do the following:
+
+```
+
+class MyProjectsController < ApplicationController
+  #...
+
+  def index
+    self.page_title = "A Custom Title"
+  end
+end
+```
