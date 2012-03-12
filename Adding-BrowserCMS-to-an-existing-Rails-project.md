@@ -79,10 +79,25 @@ To use CMS layouts as templates, you can add the following to your controller cl
 class MyProjectsController < ApplicationController
   include Cms::Acts::ContentPage
   layout "templates/subpage"
+
+  def index
+  end
 end
 ```
 
-Where the `subpage.html.erb` is the name of the CMS template you want this page to use. Since this is not an editable page, no CMS toolbar will be displayed.
+Where the `subpage.html.erb` is the name of the CMS template you want this page to use. Since this is not an editable page, no CMS toolbar will be displayed. Assuming the template has two containers named `:main` and `:sidebar` you can display content on the page by putting the following in your view:
+
+```
+# In app/view/my_projects/index.html.erb
+<% content_for :main do %>
+Main Content goes here
+<% end %>
+<% content_for :sidebar do %>
+Sidebar content goes here
+<% end %>
+```
+
+As of 3.4.0, any content not wrapped in a `content_for` block won't be displayed on the page. (Later versions may likely change this later to make it default show to the `:main` container.
 
 #### 4b. Customizing the Page Title
 
