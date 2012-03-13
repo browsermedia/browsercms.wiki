@@ -51,6 +51,82 @@ In order to setup BrowserCMS to due page caching, you need to create two virtual
 </VirtualHost>
 </code></pre>
 
+For *NGINX* you can just do it straightforward:
+
+<pre>
+<code>
+server {
+        listen 80;
+        server_name cms.example.com
+                    www.cms.example.com;
+        
+        # remove 'www'
+        if ($host ~* ^www\.(.*)) {
+         set $remove_www $1;
+         rewrite ^(.*)$ http://$remove_www$1 permanent;
+        }
+        
+        # point to public
+        root /home/example.com/www/public;
+        
+        # if you use reverse proxy (in case of multiple rubies)
+        # point to your ip/port in location
+        # if you use only one ruby with passenger (for example REE) skip this location block 
+        location / {
+          proxy_pass http://127.0.0.1:3001;
+          proxy_set_header Host $host;
+        }
+        
+        # passenger related stuff
+        passenger_enabled on;
+
+     }
+
+     server {
+       listen 80;
+       server_name example.com
+                   www.example.com;
+
+       # remove 'www'
+        if ($host ~* ^www\.(.*)) {
+         set $remove_www $1;
+         rewrite ^(.*)$ http://$remove_www$1 permanent;
+        }
+
+        # Cache Index HTML Files
+        if (-f $document_root/cache/$uri/index.html) {
+                rewrite (.*) /cache/$1/index.html break;
+        }
+
+        # Cache HTML Files
+        if (-f $document_root/cache/$uri.html) {
+                rewrite (.*) /cache/$1.html break;
+        }
+
+        # Cache Catch all
+        if (-f $document_root/cache/$uri) {
+                rewrite (.*) /cache/$1 break;
+        }
+        
+        # point to public
+        root /home/example.com/www/public;
+        
+        # if you use reverse proxy (in case of multiple rubies)
+        # point to your ip/port in location
+        # if you use only one ruby with passenger (for example REE) skip this location block 
+        location / {
+          proxy_pass http://127.0.0.1:3001;
+          proxy_set_header Host $host;
+        }
+        
+        # passenger related stuff
+        passenger_enabled on;
+}
+</code>
+</pre>
+
+I believe there's a better way to do it. I hope one day Igor Sysoev (nginx creator) will come to this page and show as how :). Main idea is to listen to domains and subdomains in one 'server' block, but if user comes from subdomain we should skip caching statements. Unfortunately nginx doesn't support multiple conditions neither nested if's so there's no simple way.
+
 h2. Using Capistrano to Deploy
 
 If you plan to use Capistrano to deploy your sites, you will likely need to make some additional configuration changes. 
