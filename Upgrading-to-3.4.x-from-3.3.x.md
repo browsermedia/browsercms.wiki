@@ -1,0 +1,1 @@
+See the latest instructions [Upgrading BrowserCMS](Upgrading-a-BrowserCMS-project)
