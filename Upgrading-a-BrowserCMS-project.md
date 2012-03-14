@@ -28,9 +28,10 @@ $ bcms-upgrade project
 This will update the project to use the new version of the gem, add new migrations and seed data as needed. You will then need to run the following commands:
 
 ```
-$ rake rails:update
+$ rake rails:update 
 ```
 
+Hit `a` when prompted to overwrite ALL files
 Then do the following:
 
 1. Review the following files and ensure the specified lines appear (use Git to selectively discard the changes):
