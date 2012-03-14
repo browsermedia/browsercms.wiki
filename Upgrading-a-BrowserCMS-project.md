@@ -38,11 +38,11 @@ Then do the following:
 ```
 config/environment/development.rb => Should contain:
   SITE_DOMAIN=localhost:3000
-config/environment/production.rb
+config/environment/production.rb => Should contain:
   SITE_DOMAIN=http://your-site-domain.com
   config.action_controller.page_cache_directory = File.join(Rails.root, 'public', 'cache')
   config.action_mailer.smtp_settings = {:address => 'mail.yourmailserver.com', :domain => "#{SITE_DOMAIN}"}
-config/environment/test.rb
+config/environment/test.rb => Should contain:
   SITE_DOMAIN=localhost:3000
 ```
 2. Run `git checkout config/routes.rb` to revert this file
