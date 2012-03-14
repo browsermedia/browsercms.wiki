@@ -1,59 +1,62 @@
-This page covers how to upgrade a BrowserCMS project. It is valid for upgrading projects from 3.3.x to later versions of 3.3.x. See below for a list of instructions for older versions.
+## Prerequisites
+
+1. This guide assumes you are upgrading a BrowserCMS project to 3.4.x from 3.3.x.
+2. See below for a list of instructions for older versions.
+3. It assumes the project is currently running on Rails 3.0 and will be updated to Rails 3.1 as part of this process.
+4. The project being managed using Git (or other SCM)
 
 ## Instructions
 
-### 1. Update your project's Gemfile
+### 1. Install the new BrowserCMS Gem
+
+Ensure you have the correct version:
 
 ```
-gem 'browsercms', '3.3.3' # Set to the new version of the gem
+$ bcms -v
 ```
 
-### 2. Update scripts
+Should return `BrowserCMS 3.4.0` or some other 3.4.x version.
 
-In your project, run the following scripts from the commandline:
+### 3. Run upgrade script
+
+In your project, run the following script from the command line:
 
 ```
-$ bundle install
-$ rails g browser_cms:cms
-$ rake db:migrate
+$ bcms-upgrade project
 ```
 
-This will install the new version of the gem, copy the migrations into the project, and then update the database. 
+This will update the project to use the new version of the gem, add new migrations and seed data as needed. You will then need to run the following commands:
+
+```
+$ rake rails:update
+```
+
+Then do the following:
+
+1. Review the following files and ensure the specified lines appear (use Git to selectively discard the changes):
+```
+config/environment/development.rb => Should contain:
+  SITE_DOMAIN=localhost:3000
+config/environment/production.rb
+  SITE_DOMAIN=http://your-site-domain.com
+  config.action_controller.page_cache_directory = File.join(Rails.root, 'public', 'cache')
+  config.action_mailer.smtp_settings = {:address => 'mail.yourmailserver.com', :domain => "#{SITE_DOMAIN}"}
+config/environment/test.rb
+  SITE_DOMAIN=localhost:3000
+```
+2. Run `git checkout config/routes.rb` to revert this file
+3. Run `rake db:migrate` to migrate the database
  
 ## Instructions for Older Versions
 
 If you need instructions for how to upgrade earlier versions of BrowserCMS, see the following list:
 
-* [Upgrading to 3.3.x from 3.1.x (aka Rails 2 to Rails 3)](https://github.com/browsermedia/browsercms/wiki/Upgrading-to-3.3.x-from-3.1.x)
-* [Upgrading to 3.1.5 (from 3.1.x)](https://github.com/browsermedia/browsercms/wiki/Upgrading-to-3.1.5)
-* [Upgrading to 3.1.x (from earlier versions)](https://github.com/browsermedia/browsercms/wiki/Upgrading-to-3.1.x)
+* [Upgrading to 3.3.3 from 3.3.x](Upgrading-to-3.3.3-from-3.3.x)
+* [Upgrading to 3.3.x from 3.1.x (aka Rails 2 to Rails 3)](Upgrading-to-3.3.x-from-3.1.x)
+* [Upgrading to 3.1.5 (from 3.1.x)](Upgrading-to-3.1.5)
+* [Upgrading to 3.1.x (from earlier versions)](Upgrading-to-3.1.x)
 
 ## Troubleshooting
 
-If you get
-
-```
-Message
-undefined method `id' for nil:NilClass
-```
-
-on the Sitemap, or 
-
-```
-Message
-undefined method `name' for nil:NilClass
-```
-
-on any of the core content library types,search your sections table for any unjoined section nodes that do not have parent sections.  The immediate fix is to delete these sections.  The following query should help you locate problem section_nodes
-
-```
-SELECT * FROM section_nodes left  join sections on section_nodes.node_id = sections.id WHERE section_nodes.node_type = "Section"
-```
-
-This stack trace may point to the following line in the cms section.rb file
-
-```
-      section.full_path = root? ? section.name : "#{name} / #{section.name}"
-```
 
  
