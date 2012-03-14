@@ -22,7 +22,7 @@ Should return `BrowserCMS 3.4.0` or some other 3.4.x version.
 In your project, run the following script from the command line:
 
 ```
-$ bcms-upgrade project
+$ bcms upgrade
 ```
 
 This will update the project to use the new version of the gem, add new migrations and seed data as needed. You will then need to run the following commands:
