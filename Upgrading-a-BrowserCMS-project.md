@@ -47,7 +47,8 @@ config/environment/test.rb
 ```
 2. Run `git checkout config/routes.rb` to revert this file
 3. Run `rake db:migrate` to migrate the database
- 
+4. Edit the db/seeds.rb to remove all the BrowserCMS specific seed data calls. It will be duplicative with what is contained in the db/browsercms.seeds.rb file.
+
 ## Instructions for Older Versions
 
 If you need instructions for how to upgrade earlier versions of BrowserCMS, see the following list:
