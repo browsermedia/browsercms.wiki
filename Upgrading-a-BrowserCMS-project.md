@@ -21,17 +21,10 @@ Should return `BrowserCMS 3.4.0` or some other 3.4.x version.
 In your project, run the following script from the command line:
 
 ```
-$ bcms upgrade
+$ bcms upgrade # Type 'a' when prompted
 ```
 
-This will update the project to use the new version of the gem, add new migrations and seed data as needed. You will then need to run the following commands:
-
-```
-$ rake rails:update 
-```
-
-Hit `a` when prompted to overwrite ALL files
-Then do the following:
+During the update, a rake task to upgrade rails will be run, and you will be prompted to overwrite some files. Enter 'a' when prompted to overwrite all the files. This will update the project to use the new version of the gem, add new migrations and seed data as needed. Then do the following:
 
 1. Review the following files and ensure the specified lines appear (use Git to selectively discard the changes):
 ```
