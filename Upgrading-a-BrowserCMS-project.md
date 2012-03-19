@@ -56,4 +56,24 @@ If you need instructions for how to upgrade earlier versions of BrowserCMS, see 
 
 As part of this upgrade, a new migration will be generated to 'correct' any custom blocks in your project. Ensure you review `db/migrate/*_update_version_id_columns.rb` to ensure it's correcting the right tables.
 
+### uninitialized constant Browsercms300::ContentTypeGroup
+
+This issue may occur when running the rake `db:migrate` task, due to 'old' seed data that appears in migrations. The easiest solution is:
+
+1. Delete all db/migrate/*_browsercms*.rb files
+2. Run `rake cms:install:migrations` to regenerate up to date versions.
  
+You may need to alter the timestamps of your custom CMS migrations to fix their order.
+
+### uninitialized constant SomeNamespace::ContentType
+
+Again, while running `rake db:migrate`. Review your project's migrations for its custom blocks, and change any statements that look like this:
+
+```
+# Old
+ContentType.create!(:name => "Product", :group_name => "Product")
+
+# to This
+Cms::ContentType.create!(:name => "Product", :group_name => "Product")
+
+```
