@@ -1,9 +1,8 @@
 ## Prerequisites
 
-1. This guide assumes you are upgrading a BrowserCMS project to 3.4.x from 3.3.x.
-2. See below for a list of instructions for older versions.
-3. It assumes the project is currently running on Rails 3.0 and will be updated to Rails 3.1 as part of this process.
-4. The project being managed using Git (or other SCM)
+1. This guide assumes you are upgrading a BrowserCMS project to 3.4.x from 3.3.x. (See a list of instructions for older versions.
+1. It assumes the project is currently running on Rails 3.0 and will be updated to Rails 3.1 as part of this process.
+1. The project being managed using Git (or other SCM)
 
 ## Instructions
 
@@ -60,5 +59,8 @@ If you need instructions for how to upgrade earlier versions of BrowserCMS, see 
 
 ## Troubleshooting
 
+### Custom Blocks
+
+As part of this upgrade, a new migration will be generated to 'correct' any custom blocks in your project. Ensure you review `db/migrate/*_update_version_id_columns.rb` to ensure it's correcting the right tables.
 
  
