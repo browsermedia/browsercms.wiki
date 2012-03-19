@@ -24,7 +24,7 @@ In your project, run the following script from the command line:
 $ bcms upgrade # Type 'a' when prompted
 ```
 
-During the update, a rake task to upgrade rails will be run, and you will be prompted to overwrite some files. Enter 'a' when prompted to overwrite all the files. This will update the project to use the new version of the gem, add new migrations and seed data as needed. Then do the following:
+During the update, a rake task to upgrade rails will be run (i.e. `rake rails:update`), and you will be prompted to overwrite some files. Enter 'a' when prompted to overwrite all the files. This will update the project to use the new version of the gem, add new migrations and seed data as needed. Then do the following:
 
 1. Review the following files and ensure the specified lines appear (use Git to selectively discard the changes):
 ```
