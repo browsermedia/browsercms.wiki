@@ -3,6 +3,9 @@ A place for simple ideas/wishlist items. Use [[Proposals]] if you have a more co
 h2. Possible Features
 
 A quick list of ideas for features in future versions.
+
+* Do necessary steps to allow for a public demo. (Liquid templates, disabling portlets)
+* Make it easier to host on shared hosting (subdomain) and/or Heroku.
 * Update the UI to allow for more modular expansion (It should be easier for devs to add new elements/menus)
 * Treat Blocks like Pages (allow blocks to have paths and templates without needing to be manually embedded into pages)
 * Allow Template Assets (css, js, images) to be managed via the CMS (with WebDav)
