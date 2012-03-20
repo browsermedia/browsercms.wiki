@@ -1,4 +1,4 @@
-# Roadmap 
+Here is a look at what is being planned for the future releases of BrowserCMS.
 
 ## v3.5
 
@@ -6,7 +6,7 @@
 * **Paperclip Based Assets** - Replace the existing 'custom' file upload behavior with one that uses Paperclip. Allow blocks to have more than one attachment.
 * **Mobile Templates** - Allow developers to define optional mobile templates for pages that can be shown to mobile devices.
 * **Faster Files** - Take advantage of X-Sendfile (if possible) to speed up sending uploaded CMS files.
-* **Browser Compatiblity** - Ensure compatibility with latest versions of Chrome/IE 9/Firefox/Safari. IE 9 probably needs the most works.
+* **Browser Compatibility Testing** - Ensure compatibility with latest versions of Chrome/IE 9/Firefox/Safari. IE 9 probably needs the most works.
 
 ## v4.0
 
