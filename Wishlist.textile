@@ -7,10 +7,8 @@ A quick list of ideas for features in future versions.
 * Treat Blocks like Pages (allow blocks to have paths and templates without needing to be manually embedded into pages)
 * Allow Template Assets (css, js, images) to be managed via the CMS (with WebDav)
 * Use Paperclip for file management (Must handle versioning of uploaded files that core attachments does)
-* Asset packaging - Allow html, css, images and js to be served out of gems. Optional: Allow them to be placed in web server cache for better performance)
 * Database Backup & Restore
 * File Caching - Allow publically accessable files to be written out to page cache (to be served by Web Server
-* Upgrading to Rails 3 (Making Modules into Engines)
 * Use standard Authentication tools (We are using an implementation of Restful_Authentication)
 * Create/build module for CKEditor to allow linking to pages
 * Provide a UI to allow modules to be configured
