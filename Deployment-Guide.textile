@@ -125,7 +125,7 @@ server {
 </code>
 </pre>
 
-I believe there's a better way to do it. I hope one day Igor Sysoev (nginx creator) will come to this page and show as how :). Main idea is to listen to domains and subdomains in one 'server' block, but if user comes from subdomain we should skip caching statements. Unfortunately nginx doesn't support multiple conditions neither nested if's so there's no simple way.
+I believe there's a better way to do it. Main idea is to listen to domains and sub domains in one 'server' block, but if user comes from sub domain we should skip caching statements. Unfortunately nginx doesn't support multiple conditions neither nested "if's" to check whether request came from sub domain or not.
 
 h2. Using Capistrano to Deploy
 
