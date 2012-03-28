@@ -18,11 +18,21 @@ For each page template, you can create a parrallel mobile version. Assuming I ha
 $ rails g cms:template subpage --mobile
 ```
 
-Then edit the generate file accordingly. Once a page has mobile template, the 'View as Mobile?' toggle will appear on the toolbar.
+Then make any necessary edits to 'mobilize' it (i.e. remove sidebars, image, etc).  Once a page has mobile template, the 'View as Mobile?' toggle will appear on the toolbar. This will allow you see change between the mobile and desktop templates.
+
+### 1a. Add Full/Mobile Site links
+
+In production, the site should configured to automatically redirect users on mobile devices to the mobile subdomain. However, they may still want to visit the full site. To do this, you can add links to your mobile/full site template toggle between the two sites with the following helpers:
+
+```
+<%= link_to "See the Full Site", full_site_url %>
+<%= link_to "See the Mobile Site", mobile_site_url %>
+
+Note that to work, these require configuration at the Web Server layer (i.e. Apache) to handle setting cookies (see Configuring Apache below).
 
 ### 2. Configure the production server with an m. subdomain
 
-Working locally, we recommending a server like Pow that can automatically handle subdomains. In production though, you will need to set up a m. subdomain. See [[Configuring a Mobile Subdomain for Apache]] for details on how to do this.
+Working locally, we recommending a server like Pow (see Setting up Pow below) that can automatically handle subdomains. In production though, you will need to set up a m. subdomain. See [[Configuring a Mobile Subdomain for Apache]] for details on how to do this.
 
 ### 3. Configuring the Cache Directories
 
@@ -34,3 +44,34 @@ YourSite::Application.configure do
   config.cms.page_cache_directory = File.join(Rails.root, 'public', 'cache', 'desktop')
 end
 ```
+
+### 4. Testing in Development
+
+Using webrick (or other Rails servers) locally in development, you will be able to develop and test mobile templates. However, the mobile subdomains will not work. To enable those, you have two options:
+
+#### 4a. Use Pow
+
+Working in development requires subdomains to be enabled locally. If you [set up POW](http://pow.cx/), you can use the basic subdomains.
+
+Steps:
+
+```
+$ gem install powder
+$ cd your_project
+$ powder link
+```
+
+This will make the following subdomains available for testing.
+
+- m.your-project.dev
+- www.your-project.dev
+- cms.your-project.dev
+
+#### 4b. Use Apache/Passenger
+
+Using POW will not enable Agent Redirection, since that is configured via Apache. To completely adequately test this, you will need to enable Apache/Passenger and configure the virtual hosts as [documented here](https://github.com/browsermedia/bcms_mobile/wiki/Configuring-Apache). On OSX, you can can create a new file called /private/etc/apache2/other/bcms_mobile.conf . This [page here](https://github.com/browsermedia/bcms_mobile/wiki/Developing-bcms_mobile) has a sample configuration file
+
+To get configuration right, need Apache/Passenger so you can fool around with Apache specific rewrite rules. See these instructions for setting up Passenger on OSX.
+
+- http://www.robbyonrails.com/articles/2009/02/11/switch-to-passenger-mod_rails-in-development-on-osx-in-less-than-7-minutes-or-your-money-back
+- http://www.fngtps.com/2008/using-passenger-on-osx-for-rails-development/
