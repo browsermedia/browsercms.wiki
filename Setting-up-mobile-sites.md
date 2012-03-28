@@ -69,11 +69,13 @@ This will make the following subdomains available for testing.
 - www.your-project.dev
 - cms.your-project.dev
 
-#### 4b. Use Apache/Passenger
+#### 4b. Use Apache/Passenger in development
 
-Using POW will not enable Agent Redirection, since that is configured via Apache. To completely adequately test this, you will need to enable Apache/Passenger and configure the virtual hosts as [documented here](https://github.com/browsermedia/bcms_mobile/wiki/Configuring-Apache). On OSX, you can can create a new file called /private/etc/apache2/other/bcms_mobile.conf . This [page here](https://github.com/browsermedia/bcms_mobile/wiki/Developing-bcms_mobile) has a sample configuration file
+If you want to test out the redirection in development, you will need to setup Apache/Passenger locally. This is probably not worth the trouble in 99% of cases, and can just be tested in production/staging.
 
-To get configuration right, need Apache/Passenger so you can fool around with Apache specific rewrite rules. See these instructions for setting up Passenger on OSX.
+The reason is that User Agent redirection is configured via Apache. See the 'Development' apache.conf file on this page for a sample [[Configuring-a-mobile-subdomain-for-apache]]. On OSX, you can can create a new file called /private/etc/apache2/other/your-site.conf 
+
+See these instructions for setting up Passenger on OSX.
 
 - http://www.robbyonrails.com/articles/2009/02/11/switch-to-passenger-mod_rails-in-development-on-osx-in-less-than-7-minutes-or-your-money-back
 - http://www.fngtps.com/2008/using-passenger-on-osx-for-rails-development/
