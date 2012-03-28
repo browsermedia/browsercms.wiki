@@ -7,6 +7,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Mobile Templates** - Allow developers to define optional mobile templates for pages that can be shown to mobile devices.
 * **Faster Files** - Take advantage of X-Sendfile (if possible) to speed up sending uploaded CMS files.
 * **Browser Compatibility Testing** - Ensure compatibility with latest versions of Chrome/IE 9/Firefox/Safari. IE 9 probably needs the most works.
+* **Work on Heroku** - Cause really, its about time I figured this out.
 
 ## v4.0
 
