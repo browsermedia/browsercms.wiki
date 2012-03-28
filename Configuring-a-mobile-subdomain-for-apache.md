@@ -4,7 +4,7 @@ This module relies heavily on Apache and mod_rewrite in order to automatically d
 * cms.example.com - Admin access (uncached)
 * m.example.com - Mobile subdomain (Cached)
 
-The first two (www and cms) are the standard CMS subdomains you configure as per the [[Deployment-Guide]]. The new mobile subdomain will serve the mobile content.  Anytime you see one of the above domain names below, just substitute your project's domain for it. Here is a sample conf file for it.
+The first two (www and cms) are the standard CMS subdomains you configure as per the [[Deployment Guide]]. The new mobile subdomain will serve the mobile content.  Anytime you see one of the above domain names below, just substitute your project's domain for it. Here is a sample conf file for it.
 
 ```
 NameVirtualHost *:80
