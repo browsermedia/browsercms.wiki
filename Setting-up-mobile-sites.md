@@ -10,7 +10,21 @@ Things you will need to do:
 * Configure the Production server with a m. subdomain.
 * (Optional) Configure the Cache directories
 
-### Configuring the Cache Directories
+### 1. Create Mobile Templates
+
+For each page template, you can create a parrallel mobile version. Assuming I had a template `app/views/layouts/template/subpage.html.erb`, I can create a mobile version of this template like so:
+
+```
+$ rails g cms:template subpage --mobile
+```
+
+Then edit the generate file accordingly. Once a page has mobile template, the 'View as Mobile?' toggle will appear on the toolbar.
+
+### 2. Configure the production server with an m. subdomain
+
+Working locally, we recommending a server like Pow that can automatically handle subdomains. In production though, you will need to set up a m. subdomain. See [[Configuring a Mobile Subdomain for Apache]] for details on how to do this.
+
+### 3. Configuring the Cache Directories
 
 By default, there are two separate cache directories for both full page and mobile versions of the site, with reasonable defaults. To change where BrowserCMS writes out its mobile and/or full page cache, you can specify new locations via:
 ```
