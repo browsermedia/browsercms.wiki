@@ -12,9 +12,11 @@ Things you will need to do:
 
 ### Configuring the Cache Directories
 
-To change where BrowserCMS writes out its mobile and/or full page cache, you can specify new locations in the production.rb via:
-
+By default, there are two separate cache directories for both full page and mobile versions of the site. To change where BrowserCMS writes out its mobile and/or full page cache, you can specify new locations via:
 ```
-config.bcms_mobile_cache_directory = File.join(Rails.root, 'public', 'cache' 'mobile-site')
-config.browsercms_cache_directory = File.join(Rails.root, 'public', 'cache', 'desktop')
+# config/environments/production.rb
+YourSite::Application.configure do
+  config.cms.mobile_cache_directory = File.join(Rails.root, 'public', 'cache' 'mobile-site')
+  config.cms.page_cache_directory = File.join(Rails.root, 'public', 'cache', 'desktop')
+end
 ```
