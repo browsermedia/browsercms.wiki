@@ -37,6 +37,7 @@ Working locally, we recommending a server like Pow (see Setting up Pow below) th
 ### 3. Configuring the Cache Directories
 
 By default, there are two separate cache directories for both full page and mobile versions of the site, with reasonable defaults. To change where BrowserCMS writes out its mobile and/or full page cache, you can specify new locations via:
+
 ```
 # config/environments/production.rb
 YourSite::Application.configure do
