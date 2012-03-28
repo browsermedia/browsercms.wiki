@@ -27,6 +27,7 @@ In production, the site should configured to automatically redirect users on mob
 ```
 <%= link_to "See the Full Site", full_site_url %>
 <%= link_to "See the Mobile Site", mobile_site_url %>
+```
 
 Note that to work, these require configuration at the Web Server layer (i.e. Apache) to handle setting cookies (see Configuring Apache below).
 
