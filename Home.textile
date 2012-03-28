@@ -16,6 +16,7 @@ h2. Documentation / Guides
 # "API Docs":http://rubydoc.info/gems/browsercms/ - YARD API documents for the latest version of the project.
 # [[Proposals]] - A landing page for proposals that would be significant changes or improvements to either the Core CMS or modules.
 # [[Adding BrowserCMS to an Existing Rails project]] - A guide to 'CMSifying' your existing Rails appliciation
+# [[Setting up Mobile Sites]] - A guide to configuring BrowserCMS to serve mobile content.
 
 h3. Extending BrowserCMS
 
