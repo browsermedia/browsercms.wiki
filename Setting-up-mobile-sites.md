@@ -1,0 +1,20 @@
+BrowserCMS allows any page to be served in a mobile optimized format for specific mobile devices. Pages can have mobile optimized templates that can reduce their download weight and layout for reduced screen/bandwidth platforms.
+
+It's worth noting, that some features will not work in production unless you are using Apache/mod_rewrite and can configure subdomains/redirects to handle automatically redirecting users to specific subsites.
+
+## Setup
+
+Things you will need to do:
+
+* Create Mobile templates
+* Configure the Production server with a m. subdomain.
+* (Optional) Configure the Cache directories
+
+### Configuring the Cache Directories
+
+To change where BrowserCMS writes out its mobile and/or full page cache, you can specify new locations in the production.rb via:
+
+```
+config.bcms_mobile_cache_directory = File.join(Rails.root, 'public', 'cache' 'mobile-site')
+config.browsercms_cache_directory = File.join(Rails.root, 'public', 'cache', 'desktop')
+```
