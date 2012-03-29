@@ -29,4 +29,4 @@ In the [project_name]_fckstyles.xml file, you can edit the styles as you see fit
 
 Lastly, you need to edit the 'FCKConfig.ToolbarSets["CMS"]' part of the /bcms/fckeditor/fckconfig.js file. After the last definition **'Style'**, just add in **,'Templates'** and this will enable the templates button in the editor.
 
-**NOTE:** you can apply these toolbar edits directly in the customconfig.js file. Just copy and paste FCKConfig.ToolbarSets["CMS"] snippet into here, and it should work; saving you one step.
+_**NOTE:** you can apply these toolbar edits directly in the customconfig.js file. Just copy and paste FCKConfig.ToolbarSets["CMS"] snippet into here, and it should work; saving you one step._
