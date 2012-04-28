@@ -1,11 +1,12 @@
 ## What to Expect
 
 This guide covers how to use BrowserCMS to build and manage websites. After reading it, you should understand how to:
-   * Create new pages
-   * Organize your site navigation via the sitemap.
-   * Place content on pages.
-   * Dynamically display content on pages using portlets.
-   * Create and assign permissions to users.
+
+   - Create new pages
+   - Organize your site navigation via the sitemap.
+   - Place content on pages.
+   - Dynamically display content on pages using portlets.
+   - Create and assign permissions to users.
 
 This guide is aimed at people who are managing sites using BrowserCMS, as opposed to programmers who want to [customize it](https://github.com/browsermedia/browsercms/wiki/customizing_browsercms.html), or designers who want to [create templates](https://github.com/browsermedia/browsercms/wiki/Templates) for a site.
 
@@ -15,15 +16,17 @@ This guide is for BrowserCMS **3.3**.
 This document assumes that users have a working copy of BrowserCMS to play with, either on their local machine, or on a demo site. We don’t cover how to install CMS here, so see the [Getting Started](https://github.com/browsermedia/browsercms/wiki/Getting-Started) Guide in order to get up and running.
 
 In addition, an installation of BrowserCMS will have several templates already installed. The ‘theme’ might be the default BrowserCMS theme, or a custom theme designed for a specific client. This document does not cover how to design and create new themes/templates, but focuses on the day to day work that content managers will need to do.
+
 ## Basic Concepts
 
 There are several concepts which underly how BrowserCMS works. To be productive, users of BrowserCMS should ideally understand these ideas:
-    * **Pages** – Visitors experience your site primarily via pages. Pages are really compound documents, consisting of more than one editable area of content. The allows for intricate design, without needing to be edited via single giant HTML area.
-    * **Content Blocks** – Blocks are the most granular bits of content in a system. Pages usually have one or more blocks of content associated with them. Content blocks can be anything from a simple fragment of HTML, to a News Article (which might have multiple data fields like name, body and summary), to portlets, which dynamically display other types of content.
-    * **Portlets** – Sometimes you don’t want to manually place all the content on your site. You want to set up some rules, so that when new content is entered, it appears in multiple places. Portlets are generally how that gets done. Portlets are really just a slightly special version of blocks, which generally query for other blocks, and then format them for display.
-    * **Sections** – Each page lives in a section. Sections the primary way pages are organized. Menus are usually dynamically constructed based off the hierarchy of sections and pages. Sections also handle security, where individual groups are allowed to see pages within a given section. Sections and pages can be reordered by using the Site Map tab.
-    * **Templates** – Each page has a template, which handles governs the styles and layout for that page. A template will determine what areas of the page are editable, how many columns it has and how the navigation will work. A website will usually have multiple templates (i.e. Home Page and Subpage) which provide different layout choices for users when they create new pages.
-    * **Users and Groups** – Security is handled via users and groups. A user might represent a ‘public’ user, who can access some sections of your website (like a ‘Members only section’). Or they might be a ‘CMS’ user who has the ability to make changes to the content via the CMS editing tools. Each user can be part of multiple groups, which define what they can do, including editing pages, viewing content or publishing new pages.
+    
+ * **Pages** – Visitors experience your site primarily via pages. Pages are really compound documents, consisting of more than one editable area of content. The allows for intricate design, without needing to be edited via single giant HTML area.
+ * **Content Blocks** – Blocks are the most granular bits of content in a system. Pages usually have one or more blocks of content associated with them. Content blocks can be anything from a simple fragment of HTML, to a News Article (which might have multiple data fields like name, body and summary), to portlets, which dynamically display other types of content.
+ * **Portlets** – Sometimes you don’t want to manually place all the content on your site. You want to set up some rules, so that when new content is entered, it appears in multiple places. Portlets are generally how that gets done. Portlets are really just a slightly special version of blocks, which generally query for other blocks, and then format them for display.
+ * **Sections** – Each page lives in a section. Sections the primary way pages are organized. Menus are usually dynamically constructed based off the hierarchy of sections and pages. Sections also handle security, where individual groups are allowed to see pages within a given section. Sections and pages can be reordered by using the Site Map tab.
+ * **Templates** – Each page has a template, which handles governs the styles and layout for that page. A template will determine what areas of the page are editable, how many columns it has and how the navigation will work. A website will usually have multiple templates (i.e. Home Page and Subpage) which provide different layout choices for users when they create new pages.
+ * **Users and Groups** – Security is handled via users and groups. A user might represent a ‘public’ user, who can access some sections of your website (like a ‘Members only section’). Or they might be a ‘CMS’ user who has the ability to make changes to the content via the CMS editing tools. Each user can be part of multiple groups, which define what they can do, including editing pages, viewing content or publishing new pages.
 
 ## Common Tasks
 
@@ -154,17 +157,19 @@ Now, when users who aren’t logged in (Guests) try to visit any pages in the �
 
 When the number of contributors to a website grows, it may be necessary to restrict who has rights to publish content. This would allow for multiple editors to contribute and edit content, but content would be passed to one or more `publishers’ in order to commit the changes publicly.
 Workflow in BrowserCMS has several concepts which make it work:
-    * Rights – Who can edit and who can publish?
-    * Tasking – Who the work is assigned to?
-    * Notification – How do people know they have new content to look at.
+
+ * Rights – Who can edit and who can publish?
+ * Tasking – Who the work is assigned to?
+ * Notification – How do people know they have new content to look at.
 
 This section covers how to create a simple workflow, that covers two kinds of groups of people.
-    * Contributors: These people should be able to edit pages and content, but should not be able to publish them.
-    * Publishers: These people should be able to edit pages/content, and can publish them.
+ 
+ * Contributors: These people should be able to edit pages and content, but should not be able to publish them.
+ * Publishers: These people should be able to edit pages/content, and can publish them.
 
 **Basic Contributor and Editor workflow**
 
-The first step is to create two new groups, both of which should be of type `CMS User’. One should be called ‘Contributor’, and should only have the `Edit Content’ permission. The second group should be called `Publisher’, and should have `Edit Content’ and `Publish Content’ permissions. Next create two users, and assign one of them to each group.
+The first step is to create two new groups, both of which should be of type 'CMS User'. One should be called 'Contributor', and should only have the 'Edit Content' permission. The second group should be called 'Publisher', and should have 'Edit Content' and 'Publish Content' permissions. Next create two users, and assign one of them to each group.
 
 The user in the Contributor group, will be able to make changes to pages and blocks, but will not be able to publish it themselves. When they are done with a page, on the ‘Edit Page’ view, they can use the ‘Assign’ button to pass the page to somebody who has publishing rights. Assigning a page provides a drop down with all users who have ‘Edit Content’ permissions. The contributor can choose the assign to the ‘Publisher’, give it a due date and a comment, and then assign the page. This will notify the ‘Publisher’ via email they have a new task assigned to them, along with the URL to the page.
 
