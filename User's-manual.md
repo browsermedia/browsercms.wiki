@@ -1,10 +1,8 @@
-What to Expect
-
-***
+## What to Expect
 
 This guide covers how to use BrowserCMS to build and manage websites. After reading it, you should understand how to:
 
-   *  Create new pages
+   * Create new pages
    * Organize your site navigation via the sitemap.
    * Place content on pages.
    * Dynamically display content on pages using portlets.
@@ -14,8 +12,6 @@ This guide is aimed at people who are managing sites using BrowserCMS, as oppose
 
 This guide is for BrowserCMS **3.3**.
 ## What not to expect
-
-***
 
 This document assumes that users have a working copy of BrowserCMS to play with, either on their local machine, or on a demo site. We don’t cover how to install CMS here, so see the [Getting Started](https://github.com/browsermedia/browsercms/wiki/Getting-Started) Guide in order to get up and running.
 
@@ -32,8 +28,6 @@ There are several concepts which underly how BrowserCMS works. To be productive,
     * **Users and Groups** – Security is handled via users and groups. A user might represent a ‘public’ user, who can access some sections of your website (like a ‘Members only section’). Or they might be a ‘CMS’ user who has the ability to make changes to the content via the CMS editing tools. Each user can be part of multiple groups, which define what they can do, including editing pages, viewing content or publishing new pages.
 
 ## Common Tasks
-
-***
 
 This section will cover some of the more frequent tasks that site managers will need to undertake in order to manage their website. For the purposes of this section, all examples assume a locally running copy of BrowserCMS, accessed as http://localhost:3000. A site hosted elsewhere might be running at http://yourcms.yourcompany.com.
 ### Logging into the CMS
