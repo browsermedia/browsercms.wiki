@@ -66,6 +66,7 @@ At this point, you should have all the Rails 3 specific upgrade complete. So che
 ### C. Upgrading the CMS
 
 Aside from the changes due to Rails 3, there are two main changes specific to BrowserCMS 3.3. 
+
 1. Removing BrowserCMS public files from the project, since they are now served from gems. [Ticket #382](https://browsermedia.lighthouseapp.com/projects/28481/tickets/382-assets-should-be-served-from-browsercms-gem)
 2. Getting the new migrations
 
