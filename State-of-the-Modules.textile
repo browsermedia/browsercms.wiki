@@ -18,7 +18,7 @@ h2. Module List
 | "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   N	| N | M ||
 | "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	| N | H ||
 | "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	| N | H |  |
-| "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   N	| N | M ||
+| "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	| N | M ||
 | "bcms_event_registration":https://github.com/browsermedia/bcms_event_registration	|  Y	|	N	| N | L ||
 | "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | H |  |
 | "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|	N	| N | M ||
