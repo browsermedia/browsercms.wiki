@@ -94,15 +94,20 @@ $ rails g migration cleanup_attachments_for_3_5_x
 Then add the following lines to it, including one for any custom blocks that had attachments.
 
 ```
-# This is for our project's custom block
-cleanup_attachment_columns(NewsArticle)
+require 'cms/upgrades/v3_5_0'
+class CleanupAttachmentsFor35x < ActiveRecord::Migration
+  def change
+    # This is for our project's custom block
+    cleanup_attachment_columns(NewsArticle)
 
-# These are for the core cms models
-cleanup_attachment_columns_for_core_cms
-cleanup_attachments_file_location
+    # These are for the core cms models
+    cleanup_attachment_columns_for_core_cms
+    cleanup_attachments_file_location
 
-# This will delete the old uploads/[2009/2010/2011/2012] directories.
-cleanup_attachment_file_storage
+    # This will delete the old uploads/[2009/2010/2011/2012] directories.
+    cleanup_attachment_file_storage
+  end
+end
 ```
 
 Again, test and verify things work correctly.
