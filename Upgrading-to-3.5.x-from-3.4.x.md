@@ -1,6 +1,6 @@
 ## Prerequisites
 
-1. This guide assumes you are upgrading a BrowserCMS project to 3.5.x from 3.4.x. (See a list of instructions for older versions.
+1. This guide assumes you are upgrading a BrowserCMS project to 3.5.x from 3.4.x. (See below for links to older versions).
 1. It assumes the project is currently running on Rails 3.1 and will be updated to Rails 3.2 as part of this process.
 1. The project being managed using Git (or other SCM)
 
@@ -12,6 +12,10 @@ One of the biggest changes in 3.5.x is that Paperclip is now used for Attachment
 1. A backup of the uploads directory
 
 The latter can be probably be done via: `mkdir tmp/uploads-backup && cp tmp/uploads/* tmp/uploads-backup` on OSX/Linux.
+
+### Test in development/staging first
+
+It's ideal to test these migrations on a copy of the database, with a matching copy of the uploads directory first. This will allow you to compare files to make sure they exist and are displaying correctly after the migrations run.
 
 ## Instructions
 
@@ -32,6 +36,8 @@ In your project, run the following script from the command line:
 ```
 $ bcms upgrade # Type 'a' when prompted
 ```
+
+Similar to previous updates, this will add new seeds/migrations to the project.
 
 ### 3. Update custom blocks with attachment
 
@@ -71,12 +77,35 @@ end
 
 You no longer use the `:belongs_to_attachment => true` syntax, but declare the attachment directly like a Paperclip attachment.
 
-#### 4. Migrate and test
+### 4. Migrate and test
 
 Run the migrations using `rake db:migrate` then heavily test any content that has an attachment, especially your custom blocks. As part of the migration, files will be moved from their old location, something like YYYY/DD/MM/GUID to something more like 000/000/001/original/GUID (using Paperclip's ID partition strategy).
 
 Be sure to test older versions of models as well, to ensure their file data is correct.
 
+### 5. Cleanup
+
+Once you have verified all your files work correctly, its a good idea to 'cleanup' the old columns/file data. For safety of upgrading and debugging of unexpected issues, the migrations generated for 3.5.x do not remove old column data. So you need to remove it by adding a new migration. Run the following command:
+
+```
+$ rails g migration cleanup_attachments_for_3_5_x
+```
+
+Then add the following lines to it, including one for any custom blocks that had attachments.
+
+```
+# This is for our project's custom block
+cleanup_attachment_columns(NewsArticle)
+
+# These are for the core cms models
+cleanup_attachment_columns_for_core_cms
+cleanup_attachments_file_location
+
+# This will delete the old uploads/[2009/2010/2011/2012] directories.
+cleanup_attachment_file_storage
+```
+
+Again, test and verify things work correctly.
 
 ## Instructions for Older Versions
 
@@ -89,29 +118,3 @@ If you need instructions for how to upgrade earlier versions of BrowserCMS, see 
 * [Upgrading to 3.1.x (from earlier versions)](Upgrading-to-3.1.x)
 
 ## Troubleshooting
-
-### Custom Blocks
-
-As part of this upgrade, a new migration will be generated to 'correct' any custom blocks in your project. Ensure you review `db/migrate/*_update_version_id_columns.rb` to ensure it's correcting the right tables.
-
-### uninitialized constant Browsercms300::ContentTypeGroup
-
-This issue may occur when running the rake `db:migrate` task, due to 'old' seed data that appears in migrations. The easiest solution is:
-
-1. Delete all db/migrate/*_browsercms*.rb files
-2. Run `rake cms:install:migrations` to regenerate up to date versions.
- 
-You may need to alter the timestamps of your custom CMS migrations to fix their order.
-
-### uninitialized constant SomeNamespace::ContentType
-
-Again, while running `rake db:migrate`. Review your project's migrations for its custom blocks, and change any statements that look like this:
-
-```
-# Old
-ContentType.create!(:name => "Product", :group_name => "Product")
-
-# to This
-Cms::ContentType.create!(:name => "Product", :group_name => "Product")
-
-```
