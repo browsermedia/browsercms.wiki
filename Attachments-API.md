@@ -7,7 +7,7 @@ Attachments have been completely reworked to use Paperclip (https://github.com/t
 * Upgrade migrations are provide to migrate file and data for older projects to the new attachment structure.
 * New generators have been provided to create content blocks with the new attachment styles.
 
-## Single Attachments
+## 1. Single Attachments
 
 To create a block with a single named attachment, you can do the following:
 
@@ -26,7 +26,7 @@ end
 
 The `has_attachment` method defines a single attachment in one to one relationship with this content block. When you edit this model, you will have a single 'file upload' field to associate it.
 
-### Multiple named attachments
+### 1a. Multiple named attachments
 
 You can also define more than one named attachment like so:
 
@@ -44,7 +44,7 @@ class Product < ActiveRecord::Base
 end
 ```
 
-### Configuring the editor
+### 1b. Configuring the editor
 
 In the generated _form.html.erb you can customize whether or not users can select a path or section to place the file in. You can do this by specifying the following:
 
@@ -55,7 +55,7 @@ In the generated _form.html.erb you can customize whether or not users can selec
 
 By setting :edit_path and :edit_section to true, the CMS will display widgets for selecting a section and a creating a custom path for the file to be accessed from.
 
-## Multiple Attachments
+## 2. Multiple Attachments
 
 To define a model with multiple attachments, use the following generator:
 
@@ -74,7 +74,7 @@ end
 
 The 'has_many_attachments' will use a new AJAX based widget that allows users to upload/delete multiple files when creating or editing files. 
 
-## Paperclip Configuration
+## 3. Paperclip Configuration
 
 The `has_attachment` and `has_many_attachments` are designed to provide the exact same configuration as using `has_attached_file` that [Paperclip provides](http://rubydoc.info/gems/paperclip/Paperclip/ClassMethods#has_attached_file-instance_method). The main advantage of this is that in the CMS, attachments are handled as separate models, which have their own security and versioning through the UI. 
 
