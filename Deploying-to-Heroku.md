@@ -29,3 +29,12 @@ production:
   username: heroku_app_user
   password: heroku_app_pw
 ```
+
+### References:
+
+- https://devcenter.heroku.com/articles/rails3
+- Mailing List Discussion: https://groups.google.com/forum/?fromgroups#!topic/browsercms/WCFUn82wJeg
+- Sample Gemfile Gist: https://gist.github.com/1878874
+- RefineryCMS's Heroku Guide: http://refinerycms.com/guides/heroku
+- Heroku S3 Guide: https://devcenter.heroku.com/articles/s3
+- Paperclip and S3: http://webtempest.com/how-to-allow-image-uploads-in-rails-on-heroku/
