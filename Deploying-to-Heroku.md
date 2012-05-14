@@ -86,14 +86,12 @@ You can now access the site at http://www.randomname-1234.herokupapp.com and the
 
 ### Single Domain mode
 
-If you don't want to bother with subdomains, you can disable them, as well as turn of page caching (since they are coupled) by editing your production.rb to disable caching:
+If you don't want to bother with subdomains, you can disable them. This will allow BrowserCMS to run on a single domain (no redirects), but will turn off page caching completely.
 
 ```
 # config/environments/production.rb
-config.action_controller.perform_caching = false
+config.cms.use_single_domain = true
 ```
-
-When caching is disable, the CMS will no longer redirect to the www and cms subdomains.
 
 ### References:
 
