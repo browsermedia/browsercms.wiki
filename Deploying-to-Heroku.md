@@ -1,4 +1,4 @@
-These are my initial notes on making BrowserCMS work on Heroku.
+These are my initial notes on making BrowserCMS work on Heroku, which is intended for release in v3.5.0
 
 Create the project using sqlite (there are issues generating with `-d postgresql` syntax).
 
