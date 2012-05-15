@@ -96,4 +96,5 @@ config.cms.use_single_domain = true
 ### References:
 
 - Rails 3 on Heroku: https://devcenter.heroku.com/articles/rails3
+- Sample Gemfile for BrowserCMS on Heroku: https://gist.github.com/2695638
 - CMS Mailing List Discussion on Heroku: https://groups.google.com/forum/?fromgroups#!topic/browsercms/WCFUn82wJeg
