@@ -1,4 +1,4 @@
-In BrowserCMS 3.5.0, we are improving the support for deploying CMS sites to Heroku. This page covers how to set up and deploy a BrowserCMS site on Heroku. In general, using Heroku should work reasonable well, though there are some limitations (See 'No page caching' below) which may limit scalability at the top end.
+In BrowserCMS 3.5.0, we are improving the support for deploying CMS sites to Heroku. This page covers how to set up and deploy a BrowserCMS site on Heroku. In general, using Heroku should work reasonable well, though there are some constraints to consider (see 'Overview' below).
 
 If you have issues, feedback or questions setting up on Heroku, please post them to the [mailing list](http://groups.google.com/group/browsercms).
 
