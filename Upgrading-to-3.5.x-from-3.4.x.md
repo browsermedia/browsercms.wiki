@@ -26,7 +26,7 @@ In your project, run the following script from the command line:
 $ bcms upgrade # Type 'a' when prompted
 ```
 
-Similar to previous updates, this will add new seeds/migrations to the project.
+Similar to previous updates, this will add new seeds/migrations to the project. You will need to review and revert/update some files (like config/routes.rb) to ensure they work.
 
 ### 3. Update custom blocks with attachment
 
