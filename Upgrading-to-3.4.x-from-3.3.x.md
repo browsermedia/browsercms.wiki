@@ -1,6 +1,6 @@
 ## Prerequisites
 
-1. This guide assumes you are upgrading a BrowserCMS project to 3.4.x from 3.3.x. For other versions, see [Upgrading BrowserCMS](wiki/Upgrading-a-BrowserCMS-project)
+1. This guide assumes you are upgrading a BrowserCMS project to 3.4.x from 3.3.x. For other versions, see [Upgrading BrowserCMS](Upgrading-a-BrowserCMS-project)
 1. It assumes the project is currently running on Rails 3.0 and will be updated to Rails 3.1 as part of this process.
 1. The project being managed using Git (or other SCM)
 
