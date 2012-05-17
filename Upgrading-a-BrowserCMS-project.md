@@ -1,79 +1,34 @@
-## Prerequisites
+## 1. Overview
 
-1. This guide assumes you are upgrading a BrowserCMS project to 3.4.x from 3.3.x. (See a list of instructions for older versions.
-1. It assumes the project is currently running on Rails 3.0 and will be updated to Rails 3.1 as part of this process.
-1. The project being managed using Git (or other SCM)
+One of the goals for the BrowserCMS project is to make upgrades as easy as possible. We provide some built in tools to help make this easier (like `bcms upgrade`) but due to the custom nature of each project, there will likely be some manual steps that will require review. In particular, upgrading BrowserCMS will also tend to require updating to a newer version of Rails, which has its own set of challenges.
 
-## Instructions
+## 2. Prerequisites
 
-### 1. Install the new BrowserCMS Gem
+Before getting started, take note of what version of BrowserCMS and Rails you are currently running. Then consult section 4 below and find the most relevant instructions for your upgrade. The 'safest' option is probably to upgrade completely one step at a time (i.e. 3.3.x -> 3.4.x, then 3.4.x -> 3.5.x), but that will certainly take more time than just skipping a version.
 
-Ensure you have the correct version:
+## 3. Warnings: Before Starting
 
-```
-$ bcms -v
-```
+1. **Back up your database**
+1. **Use an SCM (ideally Git)**
+1. **Work in development first, with copy of production data**
 
-Should return `BrowserCMS 3.4.0` or some other 3.4.x version.
+### 3.1 Backup your data
+This should probably go without saying, but upgrades can be risky. New versions of BrowserCMS may involve adding migrations, changing existing data and altering files. 
 
-### 3. Run upgrade script
+### 3.2 Use SCM
 
-In your project, run the following script from the command line:
+Using a Source Control system is essential (and hopefully you are already doing it). Git will work best, as many of the upgrade scripts will automatically revert files using Git. It's a good idea to start with a clean working directory, so you can revert changes made. 
 
-```
-$ bcms upgrade # Type 'a' when prompted
-```
+### 3.3 Test in development first
 
-During the update, a rake task to upgrade rails will be run (i.e. `rake rails:update`), and you will be prompted to overwrite some files. **Enter 'a' when prompted** to overwrite all the files. This will update the project to use the new version of the gem, add new migrations and seed data as needed. Then do the following:
+It's ideal to test these migrations on a copy of the database, with a matching copy of the uploads directory first. This will allow you to compare files to make sure they exist and are displaying correctly after the migrations run.
 
-1. Review the following files and ensure the specified lines appear (use Git to selectively discard the changes):
-```
-config/environment/development.rb => Should contain:
-  SITE_DOMAIN=localhost:3000
-config/environment/production.rb => Should contain:
-  SITE_DOMAIN=http://your-site-domain.com
-  config.action_controller.page_cache_directory = File.join(Rails.root, 'public', 'cache')
-  config.action_mailer.smtp_settings = {:address => 'mail.yourmailserver.com', :domain => "#{SITE_DOMAIN}"}
-config/environment/test.rb => Should contain:
-  SITE_DOMAIN=localhost:3000
-```
-2. Run `git checkout config/routes.rb` to revert this file
-3. Run `rake db:migrate` to migrate the database
-4. Edit the db/seeds.rb to remove all the BrowserCMS specific seed data calls. It will be duplicative with what is contained in the db/browsercms.seeds.rb file.
+## 4. Version specific instructions
 
-## Instructions for Older Versions
+Based on what version of BrowserCMS you want to upgrade to (and from), see the following list:
 
-If you need instructions for how to upgrade earlier versions of BrowserCMS, see the following list:
-
+* [Upgrading to 3.5.x from 3.4.x](Upgrading-to-3.5.x-from-3.4.x)
 * [Upgrading to 3.3.3 from 3.3.x](Upgrading-to-3.3.3-from-3.3.x)
 * [Upgrading to 3.3.x from 3.1.x (aka Rails 2 to Rails 3)](Upgrading-to-3.3.x-from-3.1.x)
 * [Upgrading to 3.1.5 (from 3.1.x)](Upgrading-to-3.1.5)
 * [Upgrading to 3.1.x (from earlier versions)](Upgrading-to-3.1.x)
-
-## Troubleshooting
-
-### Custom Blocks
-
-As part of this upgrade, a new migration will be generated to 'correct' any custom blocks in your project. Ensure you review `db/migrate/*_update_version_id_columns.rb` to ensure it's correcting the right tables.
-
-### uninitialized constant Browsercms300::ContentTypeGroup
-
-This issue may occur when running the rake `db:migrate` task, due to 'old' seed data that appears in migrations. The easiest solution is:
-
-1. Delete all db/migrate/*_browsercms*.rb files
-2. Run `rake cms:install:migrations` to regenerate up to date versions.
- 
-You may need to alter the timestamps of your custom CMS migrations to fix their order.
-
-### uninitialized constant SomeNamespace::ContentType
-
-Again, while running `rake db:migrate`. Review your project's migrations for its custom blocks, and change any statements that look like this:
-
-```
-# Old
-ContentType.create!(:name => "Product", :group_name => "Product")
-
-# to This
-Cms::ContentType.create!(:name => "Product", :group_name => "Product")
-
-```
