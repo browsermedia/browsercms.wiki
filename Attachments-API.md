@@ -87,4 +87,4 @@ class Product < ActiveRecord::Base
 end
 ```
 
-See the Paperclip documentation for more options, though keep in mind there may be some conflicts with default configurations provided and used by the CMS. (I.e. Changing the :url for attachments may not work as expected).
+For now, only the :styles option is supported, see the Paperclip documentation for documentation on how styles work.
