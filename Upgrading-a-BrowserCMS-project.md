@@ -27,8 +27,19 @@ It's ideal to test these migrations on a copy of the database, with a matching c
 
 Based on what version of BrowserCMS you want to upgrade to (and from), see the following list:
 
+### 4.1 Upgrading Projects 
+
+For projects (i.e. sites) using BrowserCMS:
+
 * [Upgrading to 3.5.x from 3.4.x](Upgrading-to-3.5.x-from-3.4.x)
 * [Upgrading to 3.3.3 from 3.3.x](Upgrading-to-3.3.3-from-3.3.x)
 * [Upgrading to 3.3.x from 3.1.x (aka Rails 2 to Rails 3)](Upgrading-to-3.3.x-from-3.1.x)
 * [Upgrading to 3.1.5 (from 3.1.x)](Upgrading-to-3.1.5)
 * [Upgrading to 3.1.x (from earlier versions)](Upgrading-to-3.1.x)
+
+### 4.2 Upgrading Modules
+
+For module built against a specific version of BrowserCMS:
+
+* [Upgrading-Modules-to-3.4.x](Upgrading-Modules-to-3.4.x)
+* [Upgrading-modules-to-3.3](Upgrading-modules-to-3.3)
