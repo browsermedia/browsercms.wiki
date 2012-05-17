@@ -10,7 +10,7 @@ h2. Documentation / Guides
 
 # [[Getting Started]] - (1) Installing BrowserCMS and creating your first project.
 # [[User's Manual]] - (5) How site builders can use the user interface to create sites.
-# [[Upgrading a BrowserCMS Project]] - (2) How to upgrade your project to a newer version.
+# [[Upgrading a BrowserCMS Project]] - (2) How to upgrade a project or module to a newer version.
 # [[Deployment Guide]] - How to configure your production server (using Apache/Passenger)
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
 # "API Docs":http://rubydoc.info/gems/browsercms/ - YARD API documents for the latest version of the project.
@@ -31,7 +31,6 @@ h3. Modules
 
 # [[Installing a Module]] - (4) How to add new functionality (modules) to your project
 # [[Building Modules]] - Creating your own modules to share with the community.
-# [[Upgrading modules to 3.3]] - How to update modules to BrowserCMS 3.3 / Rails 3.
 # [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
 
 Reference guides for older versions ("BrowserCMS 3.1":http://guides.browsercms.org/3.1/) are still available.
