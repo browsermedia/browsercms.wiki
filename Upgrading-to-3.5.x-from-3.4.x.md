@@ -1,21 +1,10 @@
-## Prerequisites
+## Overview
 
-1. This guide assumes you are upgrading a BrowserCMS project to 3.5.x from 3.4.x. (See below for links to older versions).
-1. It assumes the project is currently running on Rails 3.1 and will be updated to Rails 3.2 as part of this process.
-1. The project being managed using Git (or other SCM)
+This guide assumes you are upgrading a BrowserCMS project to 3.5.x from 3.4.x. If not, see [Upgrading](Upgrading-a-BrowserCMS-project) for other versions. It assumes the project is currently running on Rails 3.1 and will be updated to Rails 3.2 as part of this process.
 
-### Preparation
+### Special Notes
 
-One of the biggest changes in 3.5.x is that Paperclip is now used for Attachments (files uploaded into the CMS). As part of this upgrade, the uploaded files and their mapping in the database will be altered to move attachments to new folders. It is **critical** that before starting this upgrade you have:
-
-1. A backup of the database
-1. A backup of the uploads directory
-
-The latter can be probably be done via: `mkdir tmp/uploads-backup && cp tmp/uploads/* tmp/uploads-backup` on OSX/Linux.
-
-### Test in development/staging first
-
-It's ideal to test these migrations on a copy of the database, with a matching copy of the uploads directory first. This will allow you to compare files to make sure they exist and are displaying correctly after the migrations run.
+One of the biggest changes in 3.5.x is that Paperclip is now used for Attachments (files uploaded into the CMS). As part of this upgrade, the uploaded files and their mapping in the database will be altered to move attachments to new folders. So ensure you have backups of the uploads.
 
 ## Instructions
 
@@ -112,14 +101,6 @@ end
 
 Again, test and verify things work correctly.
 
-## Instructions for Older Versions
-
-If you need instructions for how to upgrade earlier versions of BrowserCMS, see the following list:
-
-* [Upgrading to 3.4.x from 3.3.x](Upgrading-to-3.4.x-from-3.3.x)
-* [Upgrading to 3.3.3 from 3.3.x](Upgrading-to-3.3.3-from-3.3.x)
-* [Upgrading to 3.3.x from 3.1.x (aka Rails 2 to Rails 3)](Upgrading-to-3.3.x-from-3.1.x)
-* [Upgrading to 3.1.5 (from 3.1.x)](Upgrading-to-3.1.5)
-* [Upgrading to 3.1.x (from earlier versions)](Upgrading-to-3.1.x)
-
 ## Troubleshooting
+
+As we find common issues, document them here.
