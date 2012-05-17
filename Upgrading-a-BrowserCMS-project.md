@@ -11,6 +11,7 @@ Before getting started, take note of what version of BrowserCMS and Rails you ar
 1. **Back up your database**
 1. **Use an SCM (ideally Git)**
 1. **Work in development first, with copy of production data**
+1. **Have backups of file uploads**
 
 ### 3.1 Backup your data
 This should probably go without saying, but upgrades can be risky. New versions of BrowserCMS may involve adding migrations, changing existing data and altering files. 
@@ -22,6 +23,17 @@ Using a Source Control system is essential (and hopefully you are already doing 
 ### 3.3 Test in development first
 
 It's ideal to test these migrations on a copy of the database, with a matching copy of the uploads directory first. This will allow you to compare files to make sure they exist and are displaying correctly after the migrations run.
+
+### 3.4 Backups of Uploads
+
+Some versions of BrowserCMS may make changes/work with the uploads directory, which is where BrowserCMS stores uploaded files. It's a good idea to have a copy of the production files as a backup for testing.
+
+For OSX/Linux users, you can do this (assuming the deafult, that files are stored in tmp/uploads) via:
+
+```
+$ mkdir tmp/uploads-backup
+$ cp tmp/uploads/* tmp/uploads-backup
+```
 
 ## 4. Version specific instructions
 
