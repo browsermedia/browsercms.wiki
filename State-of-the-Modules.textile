@@ -1,13 +1,15 @@
 h2. Overview
 
-This is a list of all BrowserCMS modules maintained by BrowserMedia and which versions of BrowserCMS they are compatible with. The major relevant versions of BrowserCMS are:
+This is a list of the most commonly used modules and which versions of BrowserCMS they are compatible with. The major relevant versions of BrowserCMS are:
 
-* 3.5 - Rails 3.2.x compatible (in RC1 now)
+* 3.5 - Rails 3.2.x compatible (a Release Candidate as of May 18, 2012)
 * 3.4 - Rails 3.1.x compatible 
 * 3.3 - Rails 3.0.x compatible
 * 3.1 - Rails 2.3.x compatible
 
 h2. Module List
+
+In most cases, BrowserMedia is maintaining the modules listed below, though some notable exceptions are also listed.
 
 |_. Name 			|_. 3.1 |_.3.3 	|_. 3.4 |_. 3.5 |_. Priority|_.	Notes 	|
 | "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N* | N | H | Pushed to github. Gem not released until 3.4 is. |
