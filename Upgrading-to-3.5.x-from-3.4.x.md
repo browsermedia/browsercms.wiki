@@ -33,7 +33,7 @@ Similar to previous updates, this will add new seeds/migrations to the project. 
 In 3.5, the SITE_DOMAIN constant is no longer used, instead using a new configuration option:
 
 ```
-# Defaults to "localhost:3000"
+# Defaults is "localhost:3000"
 config.cms.site_domain = "www.example.com"
 ```
 
