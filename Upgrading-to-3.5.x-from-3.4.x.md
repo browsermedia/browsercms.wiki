@@ -2,9 +2,11 @@
 
 This guide assumes you are upgrading a BrowserCMS project to 3.5.x from 3.4.x. If not, see [Upgrading](Upgrading-a-BrowserCMS-project) for other versions. It assumes the project is currently running on Rails 3.1 and will be updated to Rails 3.2 as part of this process.
 
-### Special Notes
+### Before Upgrading
 
 One of the biggest changes in 3.5.x is that Paperclip is now used for Attachments (files uploaded into the CMS). As part of this upgrade, the uploaded files and their mapping in the database will be altered to move attachments to new folders. So ensure you have backups of the uploads.
+
+Review the [Upgrading Warnings](Upgrading-to-3.5.x-from-3.4.x) before starting.
 
 ## Instructions
 
