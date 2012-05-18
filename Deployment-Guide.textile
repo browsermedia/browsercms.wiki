@@ -131,20 +131,19 @@ h2. Using Capistrano to Deploy
 
 If you plan to use Capistrano to deploy your sites, you will likely need to make some additional configuration changes. 
 
-h3. Configuring where file uploads go
+h3. File Upload location
 
-In particular, you will want to change where files are uploaded to. For example, add the following your _config/initializers/browsercms.rb_ file.
+The default location where files are stored is tmp/uploads, which means capistrano deployments will cause broken links after deploying. To fix this, you can reconfigure where files are stored to use a shared directory. 
 
 <pre><code>
-if Rails.env == 'production'
-  # Uploaded files/images will be written out to this directory instead of the default (tmp/uploads) directory
-  Attachment.storage_location = File.join(Rails.root, "uploads")
-end	
+# In config/environments/production.rb
+app.config.cms.attachments.storage_directory = File.join(Rails.root, 'uploads')	
 </code></pre>
 
-Then update your config/deploy.rb (which Capistrano should generate) so that it creates an shared/uploads directory, and a symlink to it from within your project. 
+Then update config/deploy.rb (which Capistrano should generate) so that it creates an shared/uploads directory, and a symlink to it from within your project. 
 
 <pre><code>
+# In config/deploy.rb
 task :link_shared_directories do
   run "ln -s #{shared_path}/uploads #{release_path}/uploads"
 end
@@ -161,11 +160,8 @@ For Rails 3/bundler, you need to tell capistrano to run bundle install after dep
 <pre><code>
 # In config/deploy.rb
 require "bundler/capistrano
-</code></pre>
 
-Depending on your server setup, you might need to do some additional configuration, like this:
-<pre><code>
-# In config/deploy.rb
+# This may not be necessary, depending on your server setup.
 # To see other options, run cap --explain bundle:install
 set :bundle_cmd, '/opt/ruby-ee/bin/bundle'
 </code></pre>
@@ -178,4 +174,4 @@ When you deploy your project to a remote server for the first time, you need to 
 
 @rake db:install@
 
-Calling this task is essentially the same as calling @db:create, db:migrate@ and  @db:seed@ 
+Calling this task is essentially the same as calling @db:create, db:migrate@ and  @db:seed@. Take note of the generated password for the cmsadmin user.
