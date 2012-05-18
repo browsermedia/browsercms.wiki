@@ -1,11 +1,8 @@
 h2. Overview
 
-This is a list of the most commonly used modules and which versions of BrowserCMS they are compatible with. The major relevant versions of BrowserCMS are:
+This page is intended to be a quick reference guide to the available modules you can add to BrowserCMS projects. It's not an exhaustive list, so see 'Finding more Modules' below for ways to discover new modules as they are released.
 
-* 3.5 - Rails 3.2.x compatible (a Release Candidate as of May 18, 2012)
-* 3.4 - Rails 3.1.x compatible 
-* 3.3 - Rails 3.0.x compatible
-* 3.1 - Rails 2.3.x compatible
+In addition to listing some of the more frequently used modules, this page covers version compatiblity to make sure you can easily figure out if there is a version of the module you want available for your version of BrowserCMS.
 
 h2. Module List
 
@@ -29,19 +26,26 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N* | N | M | Pushed to github. Gem not released until 3.4 is. |
 | bcms_kcfinder			|  N	|	N	| N | N | M | Under development |
 | "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | N | M ||
-| bcms_assets			|  Y	|	N	| N | N | M | Under development. Needs to be released |
 | bcms_netforum			|  Y	|	N	| N | N | M | :netFORUM Enterprise only Under development. Needs to be released |
 | bcms_dated_content		|  Y	|	N	| N | N | M | Under development. Needs to be released |
 | "bcms_feeds":https://github.com/jonleighton/bcms_feeds			|  Y	|	N	| N | N | M | Not maintained by BrowserMedia |
 | "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|	N	| N | Y | M |  |
 
-h3. Priority Key
+h3. Table Legend
 
-H - High - Somebody needs asap
-M - Medium - Used frequently. Needs to get done eventually
-L - Low - Rarely used. Candidate for deprecation
+h4. Priorities
+* H - High - Somebody needs asap
+* M - Medium - Used frequently. Needs to get done eventually
+* L - Low - Rarely used. Candidate for deprecation
 
-h2. Other Modules
+h3. Versions of BrowserCMS
+
+* 3.5 - Rails 3.2.x compatible (a Release Candidate as of May 18, 2012)
+* 3.4 - Rails 3.1.x compatible 
+* 3.3 - Rails 3.0.x compatible
+* 3.1 - Rails 2.3.x compatible
+
+h2. Finding more Modules
 
 Besides the notable modules listed above, you can also look at Github and Rubygems to find modules.
 
