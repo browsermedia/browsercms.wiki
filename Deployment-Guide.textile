@@ -29,9 +29,16 @@ h3. Why not drop the www?
 
 Its a good idea to set up a redirect from @example.com@ to @www.example.com@ for ease of access and SEO purposes. The main reason to use www.example.com as the 'canonical' domain rather then dropping the www is due to some browsers (IE) having issues with cookies on example.com being visible to cms.example.com. This creates issues with logins.
 
-So in short, redirect users from example.com to www.example.com
+h3. What if I want a single domain?
 
+Some hosting setups may not like subdomains (or are harder to setup). You can run the CMS off a single domain by setting the following:
 
+<pre><code>
+# In production.rb
+config.cms.use_single_domain = true
+</pre></code>
+
+This will disable all page caching though, which has performance implications.
 
 h3. Apache Configuration
 
