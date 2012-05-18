@@ -1,4 +1,7 @@
-This guide covers how to setup the Apache Passenger (mod_rails) production environment for your BrowserCMS application.
+This guide covers how to setup the production environment for your BrowserCMS application. This setup should work for both:
+
+* Apache (mod_rails) with Passenger
+* Nginx with Passenger (though it's less well tested than Apache)
 
 This guide is for BrowserCMS *3.5.0.rc1*.
 
@@ -15,9 +18,24 @@ config.action_mailer.smtp_settings = {:address => 'mailserver.example.com', :dom
 
 </code></pre>
 
-h2. Setting Up Virtual Hosts for Page Caching
+h2. Setting Up Virtual Hosts
 
-In order to setup BrowserCMS to due page caching, you need to create two virtual hosts for your site.  The main purpose for this is to allow page caching to work when you access a page on the main site, but then have the pages not be served from the cache when you are working in the BrowserCMS interface.
+In order to make page caching work, you need to create two virtual hosts for your site. The desired endstate is to end up with two top level domains. For example, assuming our domain is @example.com@, we want to have the following domains when we are done:
+
+* www.example.com - The 'public' access to the site, which is uses page caching for speed.
+* cms.example.com - The 'admin' access to the site, which allow editors to make changes.
+
+h3. Why not drop the www?
+
+Its a good idea to set up a redirect from @example.com@ to @www.example.com@ for ease of access and SEO purposes. The main reason to use www.example.com as the 'canonical' domain rather then dropping the www is due to some browsers (IE) having issues with cookies on example.com being visible to cms.example.com. This creates issues with logins.
+
+So in short, redirect users from example.com to www.example.com
+
+
+
+h3. Apache Configuration
+
+Here is the sample configuration for Apache plus Passenger.
 
 <pre><code>
 <VirtualHost *:80>
@@ -51,7 +69,9 @@ In order to setup BrowserCMS to due page caching, you need to create two virtual
 </VirtualHost>
 </code></pre>
 
-For *NGINX* you can just do it straightforward:
+h3. Nginx
+
+Here is a sample configuration for Nginx.
 
 <pre>
 <code>
