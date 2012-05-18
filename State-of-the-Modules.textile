@@ -10,7 +10,7 @@ This is a list of all BrowserCMS modules maintained by BrowserMedia and which ve
 h2. Module List
 
 |_. Name 			|_. 3.1 |_.3.3 	|_. 3.4 |_. 3.5 |_. Priority|_.	Notes 	|
-| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N* | N | | H | Pushed to github. Gem not released until 3.4 is. |
+| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N* | N | H | Pushed to github. Gem not released until 3.4 is. |
 | "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	| N | N | H	|	|
 | "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | N | M |  |
 | "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | N | H ||
@@ -31,7 +31,7 @@ h2. Module List
 | bcms_netforum			|  Y	|	N	| N | N | M | :netFORUM Enterprise only Under development. Needs to be released |
 | bcms_dated_content		|  Y	|	N	| N | N | M | Under development. Needs to be released |
 | "bcms_feeds":https://github.com/jonleighton/bcms_feeds			|  Y	|	N	| N | N | M | Not maintained by BrowserMedia |
-| "bcms_aws_s3":https://github.com/browsercms/bcms_s3			|  Y	|	N	| N | Y | M |  |
+| "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|	N	| N | Y | M |  |
 
 h3. Priority Key
 
