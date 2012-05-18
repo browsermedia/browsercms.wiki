@@ -4,7 +4,7 @@ The purpose of this guide is help new developers get up and running with Browser
 * Create a demo project to explore BrowserCMS
 * Create a blank project for building a website from scratch    
 
-This guide is valid as of BrowserCMS *3.3.x*.
+This guide is valid as of BrowserCMS *v3.3.x*.
 
 h2. This Guide Assumes
 
