@@ -1,19 +1,19 @@
 This guide covers how to setup the Apache Passenger (mod_rails) production environment for your BrowserCMS application.
 
-This guide is for BrowserCMS *3.3.2*.
+This guide is for BrowserCMS *3.5.0.rc1*.
 
 h2. Configure the Production Environment
 
-If you want the CMS to send email messages, you need to edit the following lines on production.rb:
+In order for the CMS to send emails, you need to edit the following lines on production.rb:
 
 <pre><code>
-SITE_DOMAIN="www.sitedomain.com" # This should match the URL for your public CMS site.
+# This should match the URL for your public CMS site.
+config.cms.site_domain = "www.example.com"
 
-# You may need to edit your mail server address as well in the next line.
-config.action_mailer.smtp_settings = {:address => 'mail.yourmailserver.com', :domain => "#{SITE_DOMAIN}"}
+# Configure your mail server host name
+config.action_mailer.smtp_settings = {:address => 'mailserver.example.com', :domain => config.cms.site_domain}}
+
 </code></pre>
-
-The SITE_DOMAIN is used to build links to CMS pages that can be emailed.
 
 h2. Setting Up Virtual Hosts for Page Caching
 
