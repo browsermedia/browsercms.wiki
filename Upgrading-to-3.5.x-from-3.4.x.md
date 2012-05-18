@@ -28,7 +28,7 @@ $ bcms upgrade # Type 'a' when prompted
 
 Similar to previous updates, this will add new seeds/migrations to the project. You will need to review and revert/update some files (like config/routes.rb) to ensure they work.
 
-### Rollback notes
+### Configuration notes
 
 In 3.5, the SITE_DOMAIN constant is no longer used, instead using a new configuration option:
 
