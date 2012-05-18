@@ -28,6 +28,17 @@ $ bcms upgrade # Type 'a' when prompted
 
 Similar to previous updates, this will add new seeds/migrations to the project. You will need to review and revert/update some files (like config/routes.rb) to ensure they work.
 
+### Rollback notes
+
+In 3.5, the SITE_DOMAIN constant is no longer used, instead using a new configuration option:
+
+```
+# Defaults to "localhost:3000"
+config.cms.site_domain = "www.example.com"
+```
+
+This does not need to be configured in development/testing environments, but you will need to update your production.rb.
+
 ### 3. Update custom blocks with attachment
 
 If you have custom blocks that use attachments, you will need to fix them to use the new Attachments API. 
