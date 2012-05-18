@@ -5,38 +5,37 @@ This guide covers how to setup the production environment for your BrowserCMS ap
 
 This guide is for BrowserCMS *3.5.0.rc1*.
 
-h2. Configure the Production Environment
+## Configure the Production Environment
 
 In order for the CMS to send emails, you need to edit the following lines on production.rb:
 
-<pre><code>
+```
 # This should match the URL for your public CMS site.
 config.cms.site_domain = "www.example.com"
 
 # Configure your mail server host name
 config.action_mailer.smtp_settings = {:address => 'mailserver.example.com', :domain => config.cms.site_domain}}
+```
 
-</code></pre>
-
-h2. Setting Up Virtual Hosts
+## Setting Up Virtual Hosts
 
 In order to make page caching work, you need to create two virtual hosts for your site. The desired endstate is to end up with two top level domains. For example, assuming our domain is @example.com@, we want to have the following domains when we are done:
 
 * www.example.com - The 'public' access to the site, which is uses page caching for speed.
 * cms.example.com - The 'admin' access to the site, which allow editors to make changes.
 
-h3. Why not drop the www?
+### Why not drop the www?
 
 Its a good idea to set up a redirect from @example.com@ to @www.example.com@ for ease of access and SEO purposes. The main reason to use www.example.com as the 'canonical' domain rather then dropping the www is due to some browsers (IE) having issues with cookies on example.com being visible to cms.example.com. This creates issues with logins.
 
-h3. What if I want a single domain?
+### What if I want a single domain?
 
 Some hosting setups may not like subdomains (or are harder to setup). You can run the CMS off a single domain by setting the following:
 
-<pre><code>
+```
 # In production.rb
 config.cms.use_single_domain = true
-</pre></code>
+```
 
 This will disable all page caching though, which has performance implications.
 
