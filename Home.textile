@@ -29,9 +29,10 @@ h3. Extending BrowserCMS
 
 h3. Modules
 
+# "Module List":State-of-the-Modules - Find other modules to add to your BrowserCMS project.
 # [[Installing a Module]] - (4) How to add new functionality (modules) to your project
 # [[Building Modules]] - Creating your own modules to share with the community.
-# [[Module List]] - Modules are the reusable way for developers to extends and share new BrowserCMS functionality.
+
 
 Reference guides for older versions ("BrowserCMS 3.1":http://guides.browsercms.org/3.1/) are still available.
 
