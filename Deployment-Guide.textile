@@ -166,12 +166,14 @@ require "bundler/capistrano
 set :bundle_cmd, '/opt/ruby-ee/bin/bundle'
 </code></pre>
 
-h2. Setting up your database
+h2. Setting up production database
 
-When creating a new BrowserCms project using the @bcms@ executable, your project's database and initial tables are created. Data needed by the CMS is also seeded. 
-
-When you deploy your project to a remote server for the first time, you need to do all this setup on the target server. BrowserCMS provides a nice shortcut to setup your database in one go. After pushing your code's project, run:
+When you deploy your project to a remote server for the first time, you need to do migrate/populate the database on your production server. BrowserCMS provides a nice shortcut to setup your database in one go. After pushing your code's project, run:
 
 @rake db:install@
 
-Calling this task is essentially the same as calling @db:create, db:migrate@ and  @db:seed@. Take note of the generated password for the cmsadmin user.
+Calling this task is essentially the same as calling @db:create, db:migrate@ and  @db:seed@. Take note of the generated password for the cmsadmin user. 
+
+h3. Warning: Copying a local database
+
+If you choose to copy a local database to your production server, make sure you change the default cmsadmin password to something non-guessable for security purposes.
