@@ -1,37 +1,37 @@
 h2. Overview
 
-This is a list of all BrowserCMS modules maintained by BrowserMedia and which versions of BrowserCMS they are compatible with. This is accurate as of Jan 4th, 2012. The major versions of BrowserCMS are:
+This is a list of all BrowserCMS modules maintained by BrowserMedia and which versions of BrowserCMS they are compatible with. The major relevant versions of BrowserCMS are:
 
-* 3.1 - Rails 2.3.x compatible
+* 3.5 - Rails 3.2.x compatible (in RC1 now)
+* 3.4 - Rails 3.1.x compatible 
 * 3.3 - Rails 3.0.x compatible
-* 3.4 - Rails 3.1.x compatible (Not yet released. Estimate first quarter 2012)
+* 3.1 - Rails 2.3.x compatible
 
 h2. Module List
 
-|_. Name 			|_. 3.1 |_.3.3 	|_. 3.4|_. Priority|_.	Notes 	|
-| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N* | H | Pushed to github. Gem not released until 3.4 is. |
-| "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	| N | H	|	|
-| "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | M |  |
-| "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | H ||
-| "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  Y	|   N	| N | M ||
-| "bcms_polling":https://github.com/browsermedia/bcms_polling	|  Y	|   N	| N | M | Need to specify gemspec dependency |
-| "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   N	| N | M ||
-| "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	| N | H ||
-| "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	| N | H |  |
-| "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	| N | M ||
-| "bcms_event_registration":https://github.com/browsermedia/bcms_event_registration	|  Y	|	N	| N | L ||
-| "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | H |  |
-| "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|	N	| N | M ||
-| "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  Y	|	N	| N | M ||
-| "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N* | M | Pushed to github. Gem not released until 3.4 is. |
-| bcms_kcfinder			|  N	|	N	| N | M | Under development |
-| "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | M ||
-| bcms_assets			|  Y	|	N	| N | M | Under development. Needs to be released |
-| bcms_netforum			|  Y	|	N	| N | M | :netFORUM Enterprise only Under development. Needs to be released |
-| bcms_dated_content		|  Y	|	N	| N | M | Under development. Needs to be released |
-| "bcms_feeds":https://github.com/jonleighton/bcms_feeds			|  Y	|	N	| N | M | Not maintained by BrowserMedia |
-| "bcms_s3":https://github.com/aunderwo/bcms_s3			|  Y	|	N	| N | M | Not maintained by BrowserMedia |
-
+|_. Name 			|_. 3.1 |_.3.3 	|_. 3.4 |_. 3.5 |_. Priority|_.	Notes 	|
+| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N* | N | | H | Pushed to github. Gem not released until 3.4 is. |
+| "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	| N | N | H	|	|
+| "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | N | M |  |
+| "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | N | H ||
+| "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  Y	|   N	| N | N | M ||
+| "bcms_polling":https://github.com/browsermedia/bcms_polling	|  Y	|   N	| N | N | M | Need to specify gemspec dependency |
+| "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   N	| N | N | M ||
+| "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	| N | N | H ||
+| "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	| N | N | H |  |
+| "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	| N | N | M ||
+| "bcms_event_registration":https://github.com/browsermedia/bcms_event_registration	|  Y	|	N	| N | N | L ||
+| "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | N | H |  |
+| "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|	N	| N | N | M ||
+| "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  Y	|	N	| N | N | M ||
+| "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N* | N | M | Pushed to github. Gem not released until 3.4 is. |
+| bcms_kcfinder			|  N	|	N	| N | N | M | Under development |
+| "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | N | M ||
+| bcms_assets			|  Y	|	N	| N | N | M | Under development. Needs to be released |
+| bcms_netforum			|  Y	|	N	| N | N | M | :netFORUM Enterprise only Under development. Needs to be released |
+| bcms_dated_content		|  Y	|	N	| N | N | M | Under development. Needs to be released |
+| "bcms_feeds":https://github.com/jonleighton/bcms_feeds			|  Y	|	N	| N | N | M | Not maintained by BrowserMedia |
+| "bcms_aws_s3":https://github.com/browsercms/bcms_s3			|  Y	|	N	| N | Y | M |  |
 
 h3. Priority Key
 
