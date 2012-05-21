@@ -14,7 +14,7 @@ In order for the CMS to send emails, you need to edit the following lines on pro
 config.cms.site_domain = "www.example.com"
 
 # Configure your mail server host name
-config.action_mailer.smtp_settings = {:address => 'mailserver.example.com', :domain => config.cms.site_domain}}
+config.action_mailer.smtp_settings = {:address => 'mailserver.example.com', :domain => config.cms.site_domain}
 ```
 
 ## Setting Up Virtual Hosts
