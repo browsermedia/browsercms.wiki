@@ -3,7 +3,7 @@ This guide covers how to setup the production environment for your BrowserCMS ap
 * Apache (mod_rails) with Passenger
 * Nginx with Passenger (though it's less well tested than Apache)
 
-This guide is for BrowserCMS **3.5.0.rc1**.
+This guide is valid as of BrowserCMS **3.5.0.rc1**.
 
 ## Configure the Production Environment
 
@@ -173,7 +173,7 @@ The default location where files are stored is tmp/uploads, which means capistra
 
 ```
 # In config/environments/production.rb
-app.config.cms.attachments.storage_directory = File.join(Rails.root, 'uploads')	
+config.cms.attachments.storage_directory = File.join(Rails.root, 'uploads')	
 ```
 
 Then update config/deploy.rb (which Capistrano should generate) so that it creates an shared/uploads directory, and a symlink to it from within your project. 
