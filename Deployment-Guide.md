@@ -189,6 +189,25 @@ after "deploy:update_code", :link_shared_directories
 
 The binary data for uploaded files will be placed in shared/uploads and the CMS will serve the data from there.
 
+### Configuring the Asset Pipeline
+
+The Rails asset pipeline will need to be configured correctly so that assets can be compiled in production. See http://guides.rubyonrails.org/asset_pipeline.html#in-production for some options. The easiest way to handle this (especially for testing) is to let assets be compiled on the server. Edit the following files:
+
+```
+# In config/environments/production.rb
+# Setting this to true allows assets to be compiled as requested, rather than precompiled.
+config.assets.compile = true
+```
+
+Next update the `Gemfile` to allow for asset compilation on the server. `therubyracer` is a JS runtime that may be needed to on some server environments which don't come with one preinstalled.
+
+```
+# In Gemfile
+group :production do
+  gem 'uglifier' 
+  gem 'therubyracer'
+end
+```
 ### Configuring bundler
 
 For Rails 3/bundler, you need to tell capistrano to run bundle install after deployment. See "Bundler's Docs":http://gembundler.com/rationale.html and "this post":http://blog.josephholsten.com/2010/09/deploying-with-bundler-and-capistrano/ for some ideas into how to do that. The most common setup will be something like this though:
