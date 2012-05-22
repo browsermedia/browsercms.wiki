@@ -96,6 +96,19 @@ module BcmsYourModule
 end
 ```
 
+Ensure the Engine has an isolated namespace, like so:
+
+```
+# In lib/bcms_widgets/engine.rb
+require 'browsercms'
+module BcmsWidgets
+  class Engine < Rails::Engine
+    isolate_namespace BcmsWidgets
+    include Cms::Module
+  end
+end
+```
+
 #### 4. Database/Migrations
 
 You will need to make some changes to your migrations before rake and generators will work. Eventually, you will want to run the following tasks, but until `rake -T` stops throwing errors you will need to keep debugging the issues.
