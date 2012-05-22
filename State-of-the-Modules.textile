@@ -9,7 +9,7 @@ h2. Module List
 In most cases, BrowserMedia is maintaining the modules listed below, though some notable exceptions are also listed.
 
 |_. Name 			|_. 3.1 |_.3.3 	|_. 3.4 |_. 3.5 |_. Priority|_.	Notes 	|
-| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N* | N | H | Pushed to github. Gem not released until 3.4 is. |
+| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N | Y | H |  |
 | "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	| N | N | H	|	|
 | "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | N | M |  |
 | "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | N | H ||
