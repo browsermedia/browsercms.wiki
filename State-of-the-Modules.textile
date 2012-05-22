@@ -12,7 +12,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N | Y | H |  |
 | "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	| N | Y | H	|	|
 | "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | N | M |  |
-| "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | Y* | H | Depends on unreleased 3.5.0.rc3 |
+| "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | Y* | H | Done, not released as Gem. Depends on unreleased 3.5.0.rc3 |
 | "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  Y	|   N	| N | N | M ||
 | "bcms_polling":https://github.com/browsermedia/bcms_polling	|  Y	|   N	| N | N | M | Need to specify gemspec dependency |
 | "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   N	| N | N | M ||
