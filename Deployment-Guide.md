@@ -189,6 +189,20 @@ after "deploy:update_code", :link_shared_directories
 
 The binary data for uploaded files will be placed in shared/uploads and the CMS will serve the data from there.
 
+#### Better File performance
+
+One way to improve the performance of BrowserCMS is to enable X-Sendfile. Used in conjunction with Web servers like Apache and Nginx, X-Sendfile will allow web servers to handle serving files that have been uploaded into the CMS. Web servers are very well optimized for sending static files, and doing so takes load off the Ruby processes reducing bottlenecks.
+
+To enable X-Sendfile in your application, uncomment one of the following two lines depending on which web server you are using.
+
+```
+# In config/environments/production.rb
+config.action_dispatch.x_sendfile_header = "X-Sendfile" # for apache
+config.action_dispatch.x_sendfile_header = 'X-Accel-Redirect' # for nginx
+```
+
+You will then need to configure your web server to handle X-Sendfile requests. See documentation for [Apache](https://tn123.org/mod_xsendfile/) and [Nginx](http://wiki.nginx.org/XSendfile) for details. 
+
 ### Configuring the Asset Pipeline
 
 The Rails asset pipeline will need to be configured correctly so that assets can be compiled in production. See http://guides.rubyonrails.org/asset_pipeline.html#in-production for some options. The easiest way to handle this (especially for testing) is to let assets be compiled on the server. Edit the following files:
