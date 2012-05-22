@@ -16,7 +16,7 @@ Here's what you need to do inside your project's directory
 
 ```
 $ gem install browsercms
-$ bcms-upgrade upgrade
+$ bcms-upgrade module
 ```
 
 This will modify a whole bunch of files. From there, you will need to make some further tweaks, depending on how your module  works.
