@@ -12,12 +12,12 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	| N | Y | H |  |
 | "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	| N | Y | H	|	|
 | "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | N | M |  |
-| "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | Y* | H | Done, not released as Gem. Depends on unreleased 3.5.0.rc3 |
+| "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | Y | H |  |
 | "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  Y	|   N	| N | N | M ||
 | "bcms_polling":https://github.com/browsermedia/bcms_polling	|  Y	|   N	| N | N | M | Need to specify gemspec dependency |
 | "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   N	| N | N | M ||
-| "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	| N | N | H ||
-| "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	| N | N | H |  |
+| "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	| N | Y | H ||
+| "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	| N | Y | H |  |
 | "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	| N | N | M ||
 | "bcms_event_registration":https://github.com/browsermedia/bcms_event_registration	|  Y	|	N	| N | N | L ||
 | "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | N | H |  |
