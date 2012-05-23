@@ -1,5 +1,7 @@
 BrowserCMS 3.4.x will be compatible with Rails 3.1.x. In order to use existing modules with this version of browsercms, they also need to be upgraded to work against browsercms 3.4.x (and rails 3.1). To help simplify this process, we have updatedthe command line tool in the BrowserCMS gem, called `bcms-upgrade`. This tool can be run on an existing BrowserCMS 3.3.x module to upgrade it.
 
+In addition, its very likely that these instructions will also work when upgrading to Rails 3.2.x/BrowserCMS 3.5.x.
+
 ## A. What Changed in 3.4.x?
 
 Here's the changes for 3.4.x that will affect modules.
