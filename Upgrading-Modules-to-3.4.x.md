@@ -127,11 +127,14 @@ You may need to reorder the timestamps of your engine's migrations so they come 
 Add a migration to rename the table to start with the name of your module, i.e.: bcms_your_module_
 
 ```
+# For CMS 3.5.x
+require 'cms/upgrades/v3_5_0'
 def change
-    # For 3.5, you can add merely the following line:
     v3_5_0_apply_namespace_to_block("BcmsYourModule", "Widget")
+end
 
-    # For 3.4, add the following lines:
+# For CMS 3.4.x
+def change
     rename_table :widgets, :bcms_your_module_widgets 
     rename_table :widget_versions, :bcms_your_module_widget_versions 
     if column_exists? :bcms_your_module_widget_versions, :widget_id
