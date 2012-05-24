@@ -20,7 +20,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	| N | Y | H |  |
 | "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	| N | N | M ||
 | "bcms_event_registration":https://github.com/browsermedia/bcms_event_registration	|  Y	|	N	| N | N | L ||
-| "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | N | H |  |
+| "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | Y | H |  |
 | "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|	N	| N | N | M ||
 | "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  Y	|	N	| N | N | M ||
 | "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N* | N | M | Pushed to github. Gem not released until 3.4 is. |
