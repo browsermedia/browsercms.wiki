@@ -23,7 +23,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | Y | H |  |
 | "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|	N	| N | N | M ||
 | "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  Y	|	N	| N | N | M ||
-| "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N* | N | M | Pushed to github. Gem not released until 3.4 is. |
+| "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N | Y | M |  |
 | bcms_kcfinder			|  N	|	N	| N | N | M | Under development |
 | "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | N | M ||
 | bcms_netforum			|  Y	|	N	| N | N | M | :netFORUM Enterprise only Under development. Needs to be released |
