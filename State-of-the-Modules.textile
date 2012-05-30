@@ -18,7 +18,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   N	| N | N | M ||
 | "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	| N | Y | H ||
 | "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	| N | Y | H |  |
-| "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	| N | N | M ||
+| "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	| N | N | H ||
 | "bcms_event_registration":https://github.com/browsermedia/bcms_event_registration	|  Y	|	N	| N | N | L ||
 | "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | Y | H |  |
 | "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|	N	| N | N | M ||
