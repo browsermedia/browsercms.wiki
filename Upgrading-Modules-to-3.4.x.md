@@ -172,6 +172,10 @@ def add_routes
 end
 ```
 
+## Short version
+
+See [https://gist.github.com/2776664] for a very abbreviated version of these commands.
+
 ## Help! Something's not working
 
 Upgrades can be tricky things, so here is a potential set of things you might need encounter while upgrading to make things work.
