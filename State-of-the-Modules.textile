@@ -40,7 +40,7 @@ h4. Priorities
 
 h3. Versions of BrowserCMS
 
-* 3.5 - Rails 3.2.x compatible (a Release Candidate as of May 18, 2012)
+* 3.5 - Rails 3.2.x compatible
 * 3.4 - Rails 3.1.x compatible 
 * 3.3 - Rails 3.0.x compatible
 * 3.1 - Rails 2.3.x compatible
@@ -51,10 +51,3 @@ Besides the notable modules listed above, you can also look at Github and Rubyge
 
 * "Modules on RubyGems":https://rubygems.org/search?query=bcms - A search of RubyGems for all modules that might be for BrowserCMS.
 * "Modules on Github":https://github.com/search?type=Repositories&q=bcms - A list of all github repositories which are 'probably' browsercms modules. These may be in various states of completeness.
-
-h2. Updating Plan
-
-* Rework all gems to use Bundler/Gemfile. Remove Jeweler dependency
-* Include gemspec dependency on browsercms, '~> 3.3'
-* Ensure homepage/source points to github projects.
-* Add documentation note that it works with Rails 3.
