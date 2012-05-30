@@ -14,7 +14,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | Y | M |  |
 | "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | Y | H |  |
 | "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  Y	|   N	| N | N | M ||
-| "bcms_polling":https://github.com/browsermedia/bcms_polling	|  Y	|   N	| N | N | M | Need to specify gemspec dependency |
+| "bcms_polling":https://github.com/browsermedia/bcms_polling	|  Y	|   N	| N | Y | M | |
 | "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   N	| N | N | M ||
 | "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	| N | Y | H ||
 | "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	| N | Y | H |  |
