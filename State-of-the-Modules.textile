@@ -26,7 +26,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N | Y | M |  |
 | bcms_kcfinder			|  N	|	N	| N | N | M | Under development |
 | "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | N | M ||
-| bcms_netforum			|  Y	|	N	| N | N | M | :netFORUM Enterprise only Under development. Needs to be released |
+| bcms_netforum			|  Y	|	N	| N | N | M | Commercially licensed. |
 | bcms_dated_content		|  Y	|	N	| N | N | M | Under development. Needs to be released |
 | "bcms_feeds":https://github.com/jonleighton/bcms_feeds			|  Y	|	N	| N | N | M | Not maintained by BrowserMedia |
 | "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|	N	| N | Y | M |  |
