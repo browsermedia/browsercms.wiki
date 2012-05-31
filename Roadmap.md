@@ -9,4 +9,11 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Improved Content API** - This may take the form of either allowing users to define content types via the UI (on the fly) and/or streamlining how content blocks are added to the site (i.e. adding News Articles directly to the Sitemap).
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
 
+### In Context Editing
 
+There are some interesting discussions about in context editing going on in the drupal community right now with the 'Spark' project that are worth following:
+
+* http://drupal.org/node/1510532
+* http://groups.drupal.org/node/227543
+* https://docs.google.com/document/d/1tP8Hvs7qYOTK5ho6kbZ6IYJrqS9Rn9jisMv_H92e7eU/edit?pli=1
+* http://drupal.org/node/1580210
