@@ -8,6 +8,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Better Templating through UI** - Improve the experience of developing templates through the UI (i.e. versioning, an editor,etc)
 * **Improved Content API** - This may take the form of either allowing users to define content types via the UI (on the fly) and/or streamlining how content blocks are added to the site (i.e. adding News Articles directly to the Sitemap).
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
+* **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 
 ### 1. In Context Editing
 
