@@ -11,7 +11,7 @@ Deploying to Heroku is slightly different then other servers due to the constrai
 3. No file storage: Uploaded files cannot be stored on heroku so you must use an external host, such as AWS S3. There is module [bcms_aws_s3](https://rubygems.org/gems/bcms_aws_s3) which can be used to store files. The module seemlessly handles sending and storing files on S3. See the installation instructions for that module for more details.
 4. Postgresql - BrowserCMS is most well tested with MySQL and/or Sqlite. Heroku uses Postgresql as its default database. At this time, it appears as though BrowserCMS works just fine with Postgresql in production. However, you may want to generate a new browsercms project locally using sqlite3 locally for testing, then switch the database to postgresql after. 
 
-Before starting this, review the [Rail 3 Heroku guide](https://devcenter.heroku.com/articles/rails3) found here.
+Before starting this, review the [Rails 3 Heroku guide](https://devcenter.heroku.com/articles/rails3) found here.
 
 ## 1. Instructions
 
