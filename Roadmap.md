@@ -10,4 +10,20 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
 * **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 
+## 1. Custom Authentication
 Spree folks have been doing work here: http://ryanbigg.com/spree-guides/authentication.html
+
+## 2. Other Ideas
+
+* Integrated Web Analytics
+* Content Importers
+* Postgres -> HStore?
+
+## 3. Module Improvements
+
+* Better seed data handling
+* Page Routes as Controllers (less DB tediousness)
+* allow :guest, :only => [:action_name]
+* Standard model security (exmaple: Blog module requires custom work)
+* Standards custom templates (Blog module requires custom work)
+* Standardize testing framework
