@@ -21,11 +21,12 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	| N | Y | H ||
 | "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    | N | Y | H |  |
 | "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|	N	| N | N | M ||
-| "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  Y	|	N	| N | N | M ||
+| "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  Y	|	N	| N | Y | M ||
 | "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    | N | Y | M |  |
-| bcms_kcfinder			|  N	|	N	| N | N | M | Under development |
+| "bcms_kcfinder":https://github.com/browsermedia/bcms_kcfinder			|  N	|	N	| N | Y | M |  |
 | "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | N | M ||
-| bcms_netforum			|  Y	|	N	| N | N | M | Commercially licensed. |
+| bcms_netforum			|  Y	|	N	| N | Y | M | Commercially licensed. For netFORUM Enterprise integrations |
+| bcms_netforum_ondemand			|  Y	|	N	| N | Y | M | Commercially licensed. For netFORUM Pro and Team integrations |
 | "bcms_feeds":https://github.com/jonleighton/bcms_feeds			|  Y	|	N	| N | N | M | Not maintained by BrowserMedia |
 | "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|	N	| N | Y | M |  |
 
