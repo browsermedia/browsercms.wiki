@@ -28,7 +28,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | bcms_netforum			|  Y	|	N	| N | Y | M | Commercially licensed. For netFORUM Enterprise integrations |
 | bcms_netforum_ondemand			|  Y	|	N	| N | Y | M | Commercially licensed. For netFORUM Pro and Team integrations |
 | "bcms_bmedia_feeds":https://github.com/browsermedia/bcms_feeds			|  Y	|	N	| N | N | M | Updated fork of the "original module":https://github.com/jonleighton/bcms_feeds |
-| "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|	N	| N | Y | M |  | Updated fork of the "original module":https://github.com/aunderwo/bcms_s3 | 
+| "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|	N	| N | Y | M |  Updated fork of the "original module":https://github.com/aunderwo/bcms_s3 | 
 
 h3. Table Legend
 
