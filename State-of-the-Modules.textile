@@ -13,7 +13,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	| N | Y | H	|	|
 | "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	| N | Y | M |  |
 | "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	| N | Y | H |  |
-| "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  Y	|   N	| N | N | M ||
+| "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  Y	|   N	| N | Y | M ||
 | "bcms_polling":https://github.com/browsermedia/bcms_polling	|  Y	|   N	| N | Y | M | |
 | "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   N	| N | N | M ||
 | "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	| N | Y | H ||
@@ -27,7 +27,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | N | M ||
 | bcms_netforum			|  Y	|	N	| N | Y | M | Commercially licensed. For netFORUM Enterprise integrations |
 | bcms_netforum_ondemand			|  Y	|	N	| N | Y | M | Commercially licensed. For netFORUM Pro and Team integrations |
-| "bcms_bmedia_feeds":https://github.com/browsermedia/bcms_feeds			|  Y	|	N	| N | N | M | Updated fork of the "original module":https://github.com/jonleighton/bcms_feeds |
+| "bcms_bmedia_feeds":https://github.com/browsermedia/bcms_feeds			|  Y	|	N	| N | Y | M | Updated fork of the "original module":https://github.com/jonleighton/bcms_feeds |
 | "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|	N	| N | Y | M |  Updated fork of the "original module":https://github.com/aunderwo/bcms_s3 | 
 
 h3. Table Legend
