@@ -44,6 +44,7 @@ Based on what version of BrowserCMS you want to upgrade to (and from), see the f
 For projects (i.e. sites) using BrowserCMS:
 
 * [Upgrading to 3.5.x from 3.4.x](Upgrading-to-3.5.x-from-3.4.x)
+* [Upgrading to 3.4.x from 3.3.x](Upgrading-to-3.4.x-from-3.3.x)
 * [Upgrading to 3.3.3 from 3.3.x](Upgrading-to-3.3.3-from-3.3.x)
 * [Upgrading to 3.3.x from 3.1.x (aka Rails 2 to Rails 3)](Upgrading-to-3.3.x-from-3.1.x)
 * [Upgrading to 3.1.5 (from 3.1.x)](Upgrading-to-3.1.5)
