@@ -6,9 +6,10 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing
 * **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
 * **Better Templating through UI** - Improve the experience of developing templates through the UI (i.e. versioning, an editor,etc)
-* **Improved Content API** - This may take the form of either allowing users to define content types via the UI (on the fly) and/or streamlining how content blocks are added to the site (i.e. adding News Articles directly to the Sitemap).
+* **Improved Content UI** - This may take the form of either allowing users to define content types via the UI (on the fly) and/or streamlining how content blocks are added to the site (i.e. adding News Articles directly to the Sitemap).
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
 * **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
+* **[[Improve Content API]]**
 
 ## 1. Custom Authentication
 Spree folks have been doing work here: http://ryanbigg.com/spree-guides/authentication.html
