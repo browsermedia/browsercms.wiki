@@ -1,6 +1,6 @@
 There are a number of features that could be added to portlets/CMS APIs to reduce the amount of custom code required to do interesting things. Here's a few
 
-### Accessing the current page
+### A. Accessing the current page
 
 required current behavior
 ```
@@ -11,7 +11,7 @@ class SomeCustomPortlet < Cms::Portlet
 end
 ```
 
-### Enhancing existing modules or blocks
+### B. Enhancing existing modules or blocks
 
 1. Create a project specific subdirectory i.e. `lib/project_name`
 2. Create a module with a matching name:
@@ -49,7 +49,7 @@ config.to_prepare do
 end
 ```
 
-### Migrating data
+### C. Migrating data
 
 Updating the views that are stored in the database is a bit of duplication. First, you need to update the code view (i.e. app/views/cms/model_name/render.html.erb. Then you need to write some code to update the view, like so:
 
@@ -73,7 +73,7 @@ Updating the views that are stored in the database is a bit of duplication. Firs
   end
 ```
 
-### Filters make customizations harder
+### D. Filters make customizations harder
 
 Modules that add filters to controller are hard to customize. You need to write a bunch of skip_filter then rebuild the entire change to add your own filters. It would probably be good to reevaluate how these work, possibly as middleware to be more reorderable. Here's an example which shows the problem, specifically a custom controller than needs CMS authentication behavior.
 
