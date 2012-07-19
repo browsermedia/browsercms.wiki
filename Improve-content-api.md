@@ -48,3 +48,27 @@ config.to_prepare do
   BcmsPageComments::PageComment.send(:include, ProjectName::PageCommentsExtensions)
 end
 ```
+
+### Migrating data
+
+Updating the views that are stored in the database is a bit of duplication. First, you need to update the code view (i.e. app/views/cms/model_name/render.html.erb. Then you need to write some code to update the view, like so:
+
+```
+# In db/migrate/XYZ_my_update.rb
+  def change
+    update_portlet_template('My Custom Portlet') do |template|
+      template.gsub("<% form_tag", "<%= form_tag") # Rails 3 syntax change
+    end
+  end
+
+  def update_portlet_template(name)
+    portlet = Cms::Portlet.where(:name => name).first
+    if portlet
+      portlet.template = yield(portlet.template)
+      portlet.save!
+      puts "Updated #{portlet} template"
+    else
+      puts "Couldn't find a portlet named #{name}' to update its template. You will need to manually update it."
+    end
+  end
+```
