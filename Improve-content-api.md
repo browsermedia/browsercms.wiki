@@ -6,8 +6,10 @@ There are a number of features that could be added to portlets to reduce the amo
 
 required current behavior
 ```
-def render
-  @page = @controller.instance_variable_get("@page")
+class SomeCustomPortlet < Cms::Portlet
+  def render
+    @page = @controller.instance_variable_get("@page")
+  end
 end
 ```
 
