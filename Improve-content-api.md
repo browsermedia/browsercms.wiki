@@ -72,3 +72,45 @@ Updating the views that are stored in the database is a bit of duplication. Firs
     end
   end
 ```
+
+### Filters make customizations harder
+
+Modules that add filters to controller are hard to customize. You need to write a bunch of skip_filter then rebuild the entire change to add your own filters. It would probably be good to reevaluate how these work, possibly as middleware to be more reorderable. Here's an example which shows the problem, specifically a custom controller than needs CMS authentication behavior.
+
+```
+# Want to return the current user
+class UserController < ApplicationController
+
+  # These add filters, but we want to insert some of our own.
+  include Cms::Acts::ContentPage
+  include Cas::Authentication
+  include NetForum::Enterprise::Authentication
+
+  # So we have to remove ALL filters
+  skip_filter(*_process_action_callbacks.map(&:filter))
+
+  # Then explicitly readd them.
+  before_filter :verify_cas_configured
+  before_filter CASClient::Frameworks::Rails::GatewayFilter, :only => :logout
+  before_filter :login_from_cas_ticket
+  before_filter :check_access_to_page, :only => :logout
+
+  # Return JSON data on the current user.
+  def index
+    ActiveRecord::Base.include_root_in_json = false
+    user = current_user
+    respond_to do |format|
+      format.json { render :json => user }
+    end
+  end
+
+  def logout
+    @final_destination = session[:final_destination]
+    if @final_destination
+      redirect_to @final_destination
+    else
+      redirect_to "/"
+    end
+  end
+end
+```
