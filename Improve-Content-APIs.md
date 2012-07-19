@@ -1,6 +1,4 @@
-## Improve how Portlets API
-
-There are a number of features that could be added to portlets to reduce the amount of custom code required to do interesting things. Here's a few
+There are a number of features that could be added to portlets/CMS APIs to reduce the amount of custom code required to do interesting things. Here's a few
 
 ### Accessing the current page
 
