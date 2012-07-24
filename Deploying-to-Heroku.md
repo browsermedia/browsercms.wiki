@@ -60,12 +60,15 @@ Install Heroku and configure the project to deploy to it. See the [Rails 3 Herok
 
 ```
 $ gem install heroku
-$ heroku create --stack cedar
+$ heroku create
 ```
 
 Modify the Gemfile to match the heroku deployment environment. This [sample Gemfile](https://gist.github.com/2695638) is a reasonable start. Then check in your changes and deploy the site.
 
 ```
+$ git init
+$ git add .
+$ git commit -m "Initial setup"
 $ git push heroku master
 $ heroku run rake db:install
 ```
@@ -77,10 +80,10 @@ Take note of the domain name that was generated when `heroku create` was run abo
 Run the following, substituting your generated domain name above.
 
 ```
-$ heroku domains:add randomname-1234.herokupapp.com
+$ heroku domains:add *your-heroku-domain-1234.herokupapp.com
 ```
 
-You can now access the site at http://www.randomname-1234.herokupapp.com and the admin site at http://www.randomname-1234.herokuapp.com/cms. You may want to set up a redirect from http://falling-light-1159.herokuapp.com to http://www.falling-light-1159.herokuapp.com for consistency.
+You can now access the site at http://www.your-heroku-domain-1234.herokupapp.com and the admin site at http://www.your-heroku-domain-1234.herokuapp.com/cms. You may want to set up a redirect from http://your-heroku-domain-1234.herokuapp.com to http://www.your-heroku-domain-1234.herokuapp.com for consistency.
 
 ## 2. Configuration Options:
 
