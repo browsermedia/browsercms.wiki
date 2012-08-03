@@ -73,7 +73,7 @@ This is a bare bones XHTML template with one editable area (i.e. One Column). It
 
 h3. Files or Content?
 
-Since templates can stored as either files or database content (or a combination of both), site designers will need to decide which path they want to use. Ultimately, the decision is based on the question of *who should be able to modify templates*? On projects where site users have some HTML knowledge and want to be to update templates via the CMS UI, database templates may be appropriate. On other projects, where design is intended to more tightly controlled, file templates might be appropriate.
+Since templates can be stored as either files or database content (or a combination of both), site designers will need to decide which path they want to use. Ultimately, the decision is based on the question of *who should be able to modify templates*? On projects where site users have some HTML knowledge and want to be able to update templates via the CMS UI, database templates may be appropriate. On other projects, where design is intended to more tightly controlled, file templates might be appropriate.
 
 It's also possible to start out using file templates for speed of development, and then migrate the content of the templates into the database before launch.
 
