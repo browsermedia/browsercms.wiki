@@ -43,7 +43,7 @@ h2. Creating a Page Template
 There are two ways to create a template, as a file within the project (much like how Rails layouts work) or as content in the database. Let's start with creating a file based template. Assuming we are starting from a new _blank_ BrowserCMS project, lets create a template that will represent our subpages. Run the following from the command line:
 
 <pre><code>
-$ script/generate template subpage	
+$ rails generate cms:template subpage	
 </code></pre>
 
 This generates a file called +app/views/layouts/templates/subpage.html.erb+. For experience Rails developers, you will note that within the traditional +layouts+ directory we have create a subdirectory called +templates+. All files placed within this directory are available as page templates with the UI. Open up this template file and it should look like this:
@@ -79,7 +79,7 @@ It's also possible to start out using file templates for speed of development, a
 
 h3. Understanding Containers
 
-There are a bits of ruby code (helpers) that our basic template has, but let's focus on the +container+ helper. Open up the CMS UI and go to +/cms/sitemap+ and Add a New Page. Name it 'About Us', and select 'Subpage' from the 'Template' dropdown to use this new template. Click Save. You should see a mostly white page. Click the 'Turn On' button in the upper right to enable the editor, and you should see a single grey box. This box is the +container+ we defined in our template. Users can insert new or existing content into pages, and the containers determine where they go. Add some Text content to the page in this container.
+There are bits of ruby code (helpers) that our basic template has, but let's focus on the +container+ helper. Open up the CMS UI and go to +/cms/sitemap+ and Add a New Page. Name it 'About Us', and select 'Subpage' from the 'Template' dropdown to use this new template. Click Save. You should see a mostly white page. Click the 'Turn On' button in the upper right to enable the editor, and you should see a single grey box. This box is the +container+ we defined in our template. Users can insert new or existing content into pages, and the containers determine where they go. Add some Text content to the page in this container.
 
 NOTE. Container are placeholders for content. When you have two pages that use the same template, they do not share the content. Putting some Text into the +:main+ container of Page A doesn't mean it will also appear on Page B just because that page also has a +:main+ container.
 
@@ -132,7 +132,7 @@ This section covers a reference for all the tags (aka Helper Methods) that can b
 | +render_portlet+ | Renders a specific portlet by name | No |
 | +render_connectable+ | Renders a specific content block | No |
 
-In addition, since Page Templates are Rails layouts, you can make use of any of the Asset Tags":http://guides.rubyonrails.org/layouts_and_rendering.html#structuring-layouts like +stylesheet_link_tag+ or +image_tag+.
+In addition, since Page Templates are Rails layouts, you can make use of any of the "Asset Tags":http://guides.rubyonrails.org/layouts_and_rendering.html#structuring-layouts like +stylesheet_link_tag+ or +image_tag+.
 
 h3. Required Tags
 
@@ -244,7 +244,7 @@ This tag will render a portlet from a template. Normally portlets are placed ind
 <%= render_portlet "Nav Login Form" %>	
 </code></pre>
 
-The only argument to +render_portlet+ is a name. This name will match the name specified in the UI when you add a portlet. You will need to create the portlet and name in appropriately for this tag to work. The portlet will render itself based on its template.
+The only argument to +render_portlet+ is a name. This name will match the name specified in the UI when you add a portlet. You will need to create the portlet and name it appropriately for this tag to work. The portlet will render itself based on its template.
 
 h3. +render_connectable+ Tag
 
@@ -259,7 +259,7 @@ Here we use Active Record to query for a specific HtmlBlock (i.e. Text) with the
 
 h2. Navigation
 
-Most websites typically features some form of navigation via menus and/or breadcrumbs. Some navigation is highly graphical and changes infrequently. Other's might use drop downs (via Javascript), while still users have site maps that drill down to the deepest pages. BrowserCMS is designed to support many different navigation choices, including everything from hand coded horizontal navigation to dynamic left side menus.
+Most websites typically features some form of navigation via menus and/or breadcrumbs. Some navigation is highly graphical and changes infrequently. Other's might use drop downs (via Javascript), while still others have site maps that drill down to the deepest pages. BrowserCMS is designed to support many different navigation choices, including everything from hand coded horizontal navigation to dynamic left side menus.
 
 One of the features that BrowserCMS provides is an menu and breadcrumb generation tags. These tags can automatically generate menus/breadcrumbs based on the current page. For breadcrumbs, they render linkable items for the page and its parents. For menus, it can show a page, all it's siblings as well as highlight the currently selected sections. The primary advantage of this is for rendering menus which can frequently change, like section navigation. As pages are added and published in the sitemap, they will automatically appear in the menus.
 
