@@ -40,7 +40,7 @@ which will generate a model like:
 class Product < ActiveRecord::Base
   acts_as_content_block
   has_attachment :photo_1
-  has_attachment :photo_1
+  has_attachment :photo_2
 end
 ```
 
