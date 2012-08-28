@@ -26,7 +26,7 @@ In most cases, BrowserMedia is maintaining the modules listed below, though some
 | "bcms_kcfinder":https://github.com/browsermedia/bcms_kcfinder			|  N	|	N	| N | Y | M |  |
 | "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|	N	| N | N | M ||
 | bcms_netforum			|  Y	|	N	| N | Y | M | Commercially licensed. For netFORUM Enterprise integrations |
-| bcms_netforum_ondemand			|  Y	|	N	| N | Y | M | Commercially licensed. For netFORUM Pro and Team integrations |
+| bcms_netforum_ondemand			|  Y	|	Y	| N | N | M | Commercially licensed. For netFORUM Pro integrations (Team has no xweb api) |
 | "bcms_bmedia_feeds":https://github.com/browsermedia/bcms_feeds			|  Y	|	N	| N | Y | M | Updated fork of the "original module":https://github.com/jonleighton/bcms_feeds |
 | "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|	N	| N | Y | M |  Updated fork of the "original module":https://github.com/aunderwo/bcms_s3 | 
 
