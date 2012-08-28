@@ -10,6 +10,13 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
 * **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 * **[[Improve Content API]]**
+* Infinite paging (for content library)
+* Improved portlet API - Reduce the need to define as many portlets for simple lists and/or single blocks.
+
+## New/Improved Modules
+
+* News - Member Protected news
+* Sitemap - Show custom content (events, news) in sitemap
 
 ## 1. Custom Authentication
 Spree folks have been doing work here: http://ryanbigg.com/spree-guides/authentication.html
