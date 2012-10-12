@@ -64,7 +64,10 @@ Here is the sample configuration for Apache plus Passenger.
   #RewriteLog /var/sites/mysite/log/rewrite.log
   #RewriteLogLevel 9
 
-  #apache should serve cached pages
+  # Ensure we are not serving pages with trailing slashes
+  RewriteRule ^(.+)/$  $1 [R=301,L]
+
+  # Apache should serve cached pages
   RewriteRule ^/$ /cache/index.html [QSA]
   RewriteRule ^([^.]+)$ /cache/$1.html [QSA]
   
