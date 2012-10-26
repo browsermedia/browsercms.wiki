@@ -19,7 +19,6 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 ** Forms Module - Allow users to dynamically create their own forms through the UI. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
 * **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
-* **[[Improve Content API]]**
 * Infinite paging (for content library)
 * **Better Templating through UI** - Improve the experience of developing templates through the UI (i.e. versioning, an editor,etc). [Lower Priority - We may de-emphasize template management in future releases since it makes it hard to manage content across environments]
 * Project Profiles - Make it easier to set up a standard 'build' profile of the CMS which would preconfigure a set of modules for projects.
