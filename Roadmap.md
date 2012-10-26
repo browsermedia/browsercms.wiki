@@ -5,10 +5,10 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **UI Redesign/Simplification** - Streamline the UI to make it more efficient (for users) and more moddable (for developers). This may involve using a CSS framework like Twitter Bootstrap as the underlying foundation.
 * **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing
 * **Improved Content UI** - This may take the form of either allowing users to define content types via the UI (on the fly) and/or streamlining how content blocks are added to the site (i.e. adding News Articles directly to the Sitemap).
-** Improved portlet API - Reduce the need to define as many portlets for simple lists and/or single blocks.
+** **Improved portlet API** - Reduce the need to define as many portlets for simple lists and/or single blocks.
 ** Add descriptions to portlets so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
-* Better Authentication API - Current architecture is very hard to plugin, make adding CAS, Basic HTTP Auth or other external databases require the use of brittle monkey patching.
-** Add a concept of 'External User' that can represent a user that was authenticated from an external datasource. These users would need some information stored either temporarily (session) or more permanently (database)
+* **Better Authentication API** - Current architecture is very hard to plugin, make adding CAS, Basic HTTP Auth or other external databases require the use of brittle monkey patching.
+** **External User** - Add a concept of 'External User' that can represent a user that was authenticated from an external datasource. These users would need some information stored either temporarily (session) or more permanently (database)
 ** Update to use a solution like Devise that would provide solutions like:
 *** Email password
 *** Better integration into Rails projects.
