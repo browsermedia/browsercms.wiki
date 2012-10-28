@@ -1,15 +1,15 @@
-This guide covers how to set up templates for BrowserCMS. After reading this guide, you should understand how to:
+This guide covers how to set up templates for BrowserCMS. After reading this guide, you should understand:
 
 * How to create page templates
 * How to take advantage of dynamic menus
-* How to reuse common bits of html with page partials
+* How to reuse common bits of HTML using page partials
 * How to use tags to add dynamic content to templates and partials
 
 This guide is for BrowserCMS *3.3*.
 
 h2. Introduction
 
-One of the primary goals of implementing a content management system is to separate Design from Content. This allows designers to provide an attractive design that users can easily apply. A CMS can be thought of as a 'Web Page' factory, where designers can create the template (i.e. the molds) that users without design knowledge can use to stamp out new pages.
+One of the primary goals of implementing a Content Management System is to separate Design from Content. This allows designers to provide an attractive design that users can easily apply. A CMS can be thought of as a 'Web Page' factory, where designers can create the template (i.e. the molds) that users without design knowledge can use to stamp out new pages.
 
 BrowserCMS supports this concept by the use of page templates. Each page within the site has a single page template that governs it's layout. Templates are essentially html pages with the editable areas specified. A template can be anything from a basic two column subpage to homepage design with a half dozen separate editable areas. BrowserCMS supports an 'in-context' page editor, that allows users to see which areas of the page are editable.
 
