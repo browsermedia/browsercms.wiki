@@ -42,13 +42,13 @@ h2. Code Tips / Snippets
 
 h2. Contributing to the Project
 
-* "Want report a bug?":https://github.com/browsermedia/browsercms/issues
-* "Discuss a New Idea/Feature?":http://groups.google.com/group/browsercms
+* "Want to report a bug?":https://github.com/browsermedia/browsercms/issues
+* "Want to discuss a new idea/feature?":http://groups.google.com/group/browsercms
 * [[Roadmap]] - An overview of where the project is going, and what might come next.
 
 h2. Discussion
 
-If you have questions, you can also find us in a few places.
-# Our "google group/mailing list":http://groups.google.com/group/browsercms.
-# On Twitter at @browsercms.
-# In IRC at irc.freenode.net #browsercms
+If you have questions, you can also find us in a few places:
+# Our "google group/mailing list":http://groups.google.com/group/browsercms
+# On Twitter at @browsercms
+# In IRC, at irc.freenode.net, channel #browsercms
