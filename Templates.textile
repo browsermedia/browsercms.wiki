@@ -251,7 +251,7 @@ h3. +render_connectable+ Tag
 This tag can render a specific block in a page. It takes one argument, the block itself. This could be used to automatically include, say a footer, into a page as part of the template. For instance:
 
 <pre><code>
-	<% footer = HtmlBlock.find(12) %>
+	<% footer = Cms::HtmlBlock.find(12) %>
 	<%= render_connectable(footer) %>
 </code></pre>
 
