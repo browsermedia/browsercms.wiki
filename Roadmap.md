@@ -20,6 +20,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
 * **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 * Infinite paging (for content library)
+* **Testing Support** - Provide factories and/or Cucumber DSL for testing with CMS projects. Projects require a lot of set up code to get working, so its hard to test.
 * **Better Templating through UI** - Improve the experience of developing templates through the UI (i.e. versioning, an editor,etc). [Lower Priority - We may de-emphasize template management in future releases since it makes it hard to manage content across environments]
 * Project Profiles - Make it easier to set up a standard 'build' profile of the CMS which would preconfigure a set of modules for projects.
 
