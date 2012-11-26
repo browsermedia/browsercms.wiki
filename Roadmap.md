@@ -37,6 +37,7 @@ Spree folks have been doing work here: http://ryanbigg.com/spree-guides/authenti
 * Integrated Web Analytics
 * Content Importers
 * Postgres -> HStore?
+* Improved Config managements - See http://groups.drupal.org/node/140144 for a good CMS wide overview.
 
 ## 3. Module Improvements
 
