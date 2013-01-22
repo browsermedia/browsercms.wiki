@@ -37,6 +37,17 @@ Note that to work, these require configuration at the Web Server layer (i.e. Apa
 
 Working locally, we recommending a server like Pow (see Setting up Pow below) that can automatically handle subdomains. In production though, you will need to set up a m. subdomain. See [[Configuring a Mobile Subdomain for Apache]] for details on how to do this.
 
+### 2a. Configure the development server with an m. subdomain
+
+If you're working on a development server with multiple subdomains, you need to configure the app to work within this different environment. However, it's pretty simple -- just add the following in your environments/development.rb file:
+
+```
+config.consider_all_requests_local = true
+config.action_dispatch.tld_length = 2
+```
+
+You might need to restart apache (or whatever you are running) to force the changes through.
+
 ### 3. Configuring the Cache Directories
 
 By default, there are two separate cache directories for both full page and mobile versions of the site, with reasonable defaults. To change where BrowserCMS writes out its mobile and/or full page cache, you can specify new locations via:
