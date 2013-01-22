@@ -37,7 +37,7 @@ Note that to work, these require configuration at the Web Server layer (i.e. Apa
 
 Working locally, we recommending a server like Pow (see Setting up Pow below) that can automatically handle subdomains. In production though, you will need to set up a m. subdomain. See [[Configuring a Mobile Subdomain for Apache]] for details on how to do this.
 
-### 2a. Configure the development server with an m. subdomain
+### 2a. Configure the development server with an m.subdomain.your-project.com subdomain
 
 If you're working on a development server with multiple subdomains, you need to configure the app to work within this different environment. However, it's pretty simple -- just add the following in your environments/development.rb file:
 
