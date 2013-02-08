@@ -1,7 +1,7 @@
 ## A. Prerequisites
 
 * This guide is valid for BrowserCMS 3.4.0 or later.
-* You have installed the BrowserCMS gem as detailed in the Getting Started Guide
+* You have installed the BrowserCMS gem as detailed in the [Getting Started](https://github.com/browsermedia/browsercms/wiki/Getting-Started) Guide
 * You have an existing Rails project (3.1.x) that you want to add BrowserCMS to.
 
 ## B. Getting Starting
