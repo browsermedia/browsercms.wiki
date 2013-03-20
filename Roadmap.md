@@ -3,7 +3,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 ## v4.0
 
 * **UI Redesign/Simplification** - Streamline the UI to make it more efficient (for users) and more moddable (for developers). This may involve using a CSS framework like Twitter Bootstrap as the underlying foundation.
-* **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing
+* **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing (Done - #566)
 * **Improved Content UI** - This may take the form of either allowing users to define content types via the UI (on the fly) and/or streamlining how content blocks are added to the site (i.e. adding News Articles directly to the Sitemap).
 ** **Improved portlet API** - Reduce the need to define as many portlets for simple lists and/or single blocks.
 ** Add descriptions to portlets so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
