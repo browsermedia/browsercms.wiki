@@ -1,5 +1,3 @@
-h2. Drupal Practices
-
 Drupal set up is very different from a BrowserCms or any other custom web application. Usually it is just a  standard core code unzipped on the server, many times it doesn't require use of a version system. All development is done through the user interface and saved into the data base. So basically the website IS a database. Any projects that we host are regularly backed up by our genius system administrator. But when we do not host the application we do not have control of what happens.  
 
 To prevent us from loosing drupal sites that are not hosted by us lets do  do the following:
