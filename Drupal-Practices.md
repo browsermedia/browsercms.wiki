@@ -10,7 +10,7 @@ To prevent us from loosing drupal sites that are not hosted by us lets do  do th
 
 * While front end developers work on the project they may need direct access to the server and database. They do NOT need a root access, and have to never use ROOT access for any operations on the server. Only system administrator needs a root access.
 
-h3. Project Managers 
+## Project Managers 
 
 * Needs to ask a client for a server/ db root access.
 * Need to make sure our system admin set up a db back up cron task to run during the development process. 
