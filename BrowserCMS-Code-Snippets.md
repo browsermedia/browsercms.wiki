@@ -2,6 +2,22 @@ This page is meant to just be a collection of issues we've run into whilst devel
 
 ## Using Ckeditor and Updating Styles
 
+### BCSM 3.5.x+ (aka using the asset pipeline)
+First, add in a file into your /app/assets/javascripts folder, and name it whatever you want, something like ckeditor_custom_config.js. Then [add in this code](http://snipt.org/zhSc3) to get started. There are a lot of configurations you can set here, and a lot of [settings you can change in the Toolbar as well](http://docs.cksource.com/CKEditor_3.x/Developers_Guide/Toolbar). The main one configuration you might want to add would be custom CSS: **CKEDITOR.config.contentsCss = '/assets/wysiwyg.css';**. This is referencing another stylesheet you can add to redfine styles in the WYSIWYG editor if you want to. Obviously, /assets/wysiwyg.css is just an example, you would still need to create this file in your project.
+
+Next, open your /config/application.rb file and add this:
+```
+# Determines which ckeditor file will be used to configure all instances.
+# There should be at most ONE of these, so use manifest files which require the below one to augement it.
+config.cms.ckeditor.configuration_file = '/assets/ckeditor_custom_config.js'
+```
+And replace **ckeditor_custom_config** with whatever you named your file. Lastly, exit out of your app, and run **rake tmp:clear** to clear out the asset pipeline. Then when you restart your app, the necessary files will have been recreated to point to the correct config file.
+
+**Adding custom styles and templates are possible**, we just have not gotten around to testing these out yet.
+
+- - -
+
+### Pre-BCMS 3.5 (aka non-asset pipeline)
 For those sites using ckeditor and a client wants the editor to be styled like the output content on the site, here is what you need to do:
 
 * First, create a /bcms folder and a /ckeditor folder inside of it. Then create a config.js file inside this folder and add the following to it:
