@@ -3,7 +3,7 @@ This page is meant to just be a collection of issues we've run into whilst devel
 ## Using Ckeditor and Updating Styles
 
 ### BCSM 3.5.x+ (aka using the asset pipeline)
-First, add in a file into your **/app/assets/javascripts** folder, and name it whatever you want, something like `ckeditor_custom_config.js`. Then [add in this code](http://snipt.org/zhSc3) to get started. There are a lot of configurations you can set here, and a lot of [settings you can change in the Toolbar as well](http://docs.cksource.com/CKEditor_3.x/Developers_Guide/Toolbar). The main one configuration you might want to add would be custom CSS: `CKEDITOR.config.contentsCss = '/assets/wysiwyg.css';`. This is referencing another stylesheet you can add to redfine styles in the WYSIWYG editor if you want to. Obviously, `/assets/wysiwyg.css` is just an example, you would still need to create this file in your project.
+First, add in a file into your `/app/assets/javascripts` folder, and name it whatever you want, something like `ckeditor_custom_config.js`. Then [add in this code](http://snipt.org/zhSc3) to get started. There are a lot of configurations you can set here, and a lot of [settings you can change in the Toolbar as well](http://docs.cksource.com/CKEditor_3.x/Developers_Guide/Toolbar). The main one configuration you might want to add would be custom CSS: `CKEDITOR.config.contentsCss = '/assets/wysiwyg.css';`. This is referencing another stylesheet you can add to redfine styles in the WYSIWYG editor if you want to. Obviously, `/assets/wysiwyg.css` is just an example, you would still need to create this file in your project.
 
 Next, open your `/config/application.rb` file and add this:
 ```
