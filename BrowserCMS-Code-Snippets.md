@@ -40,9 +40,18 @@ config.cms.ckeditor.configuration_file = "/assets/ckeditor_custom_config.js"
 ```
 And replace `ckeditor_custom_config` with whatever you named your file. Lastly, exit out of your app, and run `rake tmp:clear` to clear out the asset pipeline. Then when you restart your app, the necessary files will have been recreated to point to the correct config file.
 
-**Adding custom styles and templates are possible**, we just have not gotten around to testing these out yet.
+### Add-in HTML Templates
+Adding in templates is pretty much the same as before, first just add this button to your editor settings in `ckeditor_custom_config.js` by adding `'Templates'` to whereever you want this to appear. Then add in the following to your `ckeditor_custom_config.js` file:
+
+```
+CKEDITOR.config.templates_files = ["/assets/dropdown_templates.js"];
+```
+
+Then create the `dropdown_templates.js` file (or whatever you want to call it) in your /assets/javascripts folder. You can then use the same content as below, but update path for the images to assets in this case. **You don't need to add in this file**, Ckeditor has built-in templates if you enable the button.
+
 
 - - -
+
 
 ### Pre-BCMS 3.5 (aka non-asset pipeline)
 For those sites using ckeditor and a client wants the editor to be styled like the output content on the site, here is what you need to do:
