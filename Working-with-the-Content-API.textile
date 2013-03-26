@@ -1,6 +1,6 @@
 While the Content API in BrowserCMS builds on top of ActiveRecord, there are some slight behavior differences to be aware of.
 
-This guide is for *BrowserCMS 3.3*. 
+This guide is valid for *BrowserCMS v3.3.x - v3.5.x*. 
 
 h2. Working with the Content API
 
