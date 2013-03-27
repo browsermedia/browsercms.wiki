@@ -3,7 +3,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 ## v4.0
 
 * **UI Redesign/Simplification** - Streamline the UI to make it more efficient (for users) and more moddable (for developers). This may involve using a CSS framework like Twitter Bootstrap as the underlying foundation.
-* **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing (Done - #566)
+* **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing _**(Done - #566)**_
 * **Improved Content UI** - This may take the form of either allowing users to define content types via the UI (on the fly) and/or streamlining how content blocks are added to the site (i.e. adding News Articles directly to the Sitemap).
 * **Improved portlet API** - Reduce the need to define as many portlets for simple lists and/or single blocks.
 * -- **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
@@ -12,7 +12,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * - Update to use a solution like Devise that would provide solutions like:
 * -- Email password
 * -- Better integration into Rails projects.
-* **Configurable Tables **- More flexible table grid for content.
+* **Configurable Tables**- More flexible table grid for content.
 * - Users or developers should be configure which columns are present without needing to redeploy.
 * **Taxonomy** - Evaluate what it would take to build an enhanced Taxonomy feature.
 * **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
