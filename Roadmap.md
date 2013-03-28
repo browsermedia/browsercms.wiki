@@ -24,6 +24,13 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Better Templating through UI** - Improve the experience of developing templates through the UI (i.e. versioning, an editor,etc). [Lower Priority - We may de-emphasize template management in future releases since it makes it hard to manage content across environments]
 * **Project Profiles** - Make it easier to set up a standard 'build' profile of the CMS which would preconfigure a set of modules for projects.
 
+## General UI Observations
+
+* Nobody adds content besides portlets and text (Html) to pages. Images maybe, but even then its minor.
+* End 'Reuse Content'. Sharing content could be done less complexly and consistently (like how portlets reuse content)
+* A single page per block could work. Eliminate single block portlets and page routes.
+* Show where blocks are used (if shared) when eddting them. (i.e. indicate to editors that a block is used on multiple pages)
+
 ## New/Improved Modules
 
 * News - Member Protected news
