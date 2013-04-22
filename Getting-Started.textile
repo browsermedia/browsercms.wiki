@@ -38,7 +38,7 @@ $ rake db:install
 $ rails server
 </code></pre>
 
-If you are running 3.5.x prior to starting the server run:
+If you are running 3.5.x there is a temporary work around for an existing issue, prior to starting the server run:
 <pre><code>
 $ rails g cms:template default
 </code></pre>
