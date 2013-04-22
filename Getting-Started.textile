@@ -66,6 +66,11 @@ $ rake db:install
 $ rails server
 </code></pre>
 
+If you are running 3.5.x there is a temporary work around for an existing issue, prior to starting the server run:
+<pre><code>
+$ rails g cms:template default
+</code></pre>
+
 You need to have the mysql gem installed for this to work. This is going to create the development and testing copies of
 the database, migrate the db, populate it with the bare minimum content it needs, and copy all of the necessary files
 from the gem into the rails project. Open your browser to "http://localhost:3000/cms":http://localhost:3000/cms to log in,
