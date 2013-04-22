@@ -38,6 +38,11 @@ $ rake db:install
 $ rails server
 </code></pre>
 
+If you are running 3.5.x prior to starting the server run:
+<pre><code>
+$ rails g cms:template default
+</code></pre>
+
 This will create a BrowserCMS project which used SQLite as the data storage. You need to have the sqlite3-ruby gem installed for this to work.
 
 h3. Using your Site
