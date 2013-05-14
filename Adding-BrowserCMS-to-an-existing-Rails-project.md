@@ -119,3 +119,28 @@ end
 
 * See [Controllers with CMS Authentication](Controllers-with-Authentication) for some behavior that is added with Acts::As::ContentPage.
 * See [CMS Authentication](BrowserCMS-Authentication) for an overview of how the CMS Authentications system works.
+
+#### 4d. Menus/Breadcrumbs
+
+In order to have menus and breadcrumbs work correctly with your custom controllers, there is a bit of a work around to tell the CMS which section of the site it should logically be a part of. Let's assume we want our custom controller to appear in the root section of the site.
+
+```
+class CustomController < ApplicationController
+  include Cms::Acts::ContentPage
+  layout "templates/default"
+
+  helper_method :current_page
+
+  def index
+    root = Cms::Section.root.first
+    @page = OpenStruct.new(page_title: "Custom", path: "/custom", section: root, ancestors: [root])
+  end
+
+  def current_page
+    @page
+  end
+
+end
+```
+
+The key changes are overriding the current_page and @page values which are used by render_menu and render_breadcrumbs, and providing an ancestor section from which to create the menu.
