@@ -10,6 +10,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Improve Documentation**
 * -- Update everything for 4.0
 * -- Create a single configuration guide (equivalent to http://guides.rubyonrails.org/configuring.html)
+* **Remove need to register Content Types** - It may be possible to have Rails dynamically load these, rather than needing to register them in the database.
 * **Better Authentication API** - Current architecture is very hard to plugin, make adding CAS, Basic HTTP Auth or other external databases require the use of brittle monkey patching.
 * **External User** - Add a concept of 'External User' that can represent a user that was authenticated from an external datasource. These users would need some information stored either temporarily (session) or more permanently (database)
 * - Update to use a solution like Devise that would provide solutions like:
