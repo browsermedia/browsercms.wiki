@@ -237,3 +237,12 @@ require "bundler/capistrano
 # To see other options, run cap --explain bundle:install
 set :bundle_cmd, '/opt/ruby-ee/bin/bundle'
 ```
+
+### Using database editable templates
+
+In production, if you want to use the editable templates feature (Admin -> Templates), you will need to tell Rails not to cache views. Otherwise, changes to templates will not be picked up until you restart Passenger.
+
+```
+# In config/environments/production.rb
+config.action_view.cache_template_loading = false
+``` 
