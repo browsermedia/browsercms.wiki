@@ -7,6 +7,9 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Improved Content UI** - This may take the form of either allowing users to define content types via the UI (on the fly) and/or streamlining how content blocks are added to the site (i.e. adding News Articles directly to the Sitemap).
 * **Improved portlet API** - Reduce the need to define as many portlets for simple lists and/or single blocks.
 * -- **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
+* **Improve Documentation**
+* -- Update everything for 4.0
+* -- Create a single configuration guide (equivalent to http://guides.rubyonrails.org/configuring.html)
 * **Better Authentication API** - Current architecture is very hard to plugin, make adding CAS, Basic HTTP Auth or other external databases require the use of brittle monkey patching.
 * **External User** - Add a concept of 'External User' that can represent a user that was authenticated from an external datasource. These users would need some information stored either temporarily (session) or more permanently (database)
 * - Update to use a solution like Devise that would provide solutions like:
