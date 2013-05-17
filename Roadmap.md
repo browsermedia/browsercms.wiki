@@ -3,8 +3,9 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 ## v4.0
 
 * **UI Redesign/Simplification** - Streamline the UI to make it more efficient (for users) and more moddable (for developers). This may involve using a CSS framework like Twitter Bootstrap as the underlying foundation.
+* &#10003;** Improve Content API** - Make blocks behave more consistently with ActiveRecord. (Principle of Least Surprise).
 * &#10003; **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing _**(Done - #566)**_
-* **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
+* &#10003; **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
 * **Improved portlet API** - Reduce the need to define as many portlets for simple lists and/or single blocks.
 * -- **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
