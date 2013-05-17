@@ -392,3 +392,19 @@ If you want to define new methods (or override the existing methods) you can do 
 h3. Public Controllers
 
 The above controller is intended to handle only admin related actions. If you want to create a controller to use in the front end of your application, create a products controller that is not in the CMS namespace, so as not to conflict the CMS functionality. 
+
+h3. Addressable Blocks [Available in v4.0 and later]
+
+Content blocks can created with as their own pages. This means you can easily create a Product page at specific path (like /products/browsercms) without needing to create a separate portlet. To make a block addressable, a developer must do the following:
+
+1. Add is_addressable to the model. This will automatically generate a :slug form field when creating/editing instances.
+2. Set the Page Template that should be used (defaults to 'default').
+
+#### Example
+
+```
+# New instances of Products will be created in a section called 'Products' with a path of '/products'.
+class Product < ActiveRecord::Base
+  is_addressable path: "/products", template: "product"
+end
+```
