@@ -56,22 +56,23 @@ Follow the [installation instructions](https://github.com/browsermedia/bcms_s3) 
 
 ### 1d. Setup Heroku project
 
+First setup a git project.
+```
+$ git init
+$ git add .
+$ git commit -m "Initial setup"
+```
+
 Install Heroku and configure the project to deploy to it. See the [Rails 3 Heroku](https://devcenter.heroku.com/articles/rails3) guide for more info.
 
 ```
 $ gem install heroku
 $ heroku create
-```
-
-Modify the Gemfile to match the heroku deployment environment. This [sample Gemfile](https://gist.github.com/2695638) is a reasonable start. Then check in your changes and deploy the site.
-
-```
-$ git init
-$ git add .
-$ git commit -m "Initial setup"
 $ git push heroku master
 $ heroku run rake db:install
 ```
+
+Modify the Gemfile to match the heroku deployment environment. This [sample Gemfile](https://gist.github.com/2695638) is a reasonable start. Then check in your changes and deploy the site.
 
 Take note of the domain name that was generated when `heroku create` was run above (something like: randomname-1234.herokuapp.com), as well as the cmsadmin password generated when running `rake db:install`
 
