@@ -400,8 +400,6 @@ Content blocks can created with as their own pages. This means you can easily cr
 1. Add is_addressable to the model. This will automatically generate a :slug form field when creating/editing instances.
 2. Set the Page Template that should be used (defaults to 'default').
 
-#### Example
-
 ```
 # New instances of Products will be created in a section called 'Products' with a path of '/products'.
 class Product < ActiveRecord::Base
