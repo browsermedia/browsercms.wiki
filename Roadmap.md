@@ -3,6 +3,9 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 ## v4.0
 
 * **UI Redesign/Simplification** - Streamline the UI to make it more efficient (for users) and more moddable (for developers). This may involve using a CSS framework like Twitter Bootstrap as the underlying foundation.
+* &#10003 **Stage 1** - Add bootstrap based global and content sensitive buttons
+* **Stage 2** - Rework the rest of the UI to use bootstrap based layout.
+* **Stage 3** - Add better core theme design.
 * &#10003;** Improve Content API** - Make blocks behave more consistently with ActiveRecord. (Principle of Least Surprise).
 * &#10003; **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing _**(Done - #566)**_
 * &#10003; **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
