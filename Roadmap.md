@@ -7,8 +7,9 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * &#10003; **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing _**(Done - #566)**_
 * &#10003; **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
-* **Improved portlet API** - Reduce the need to define as many portlets for simple lists and/or single blocks.
-* -- **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
+* ** Search ** - Make a nav based search to allow users to find relevant content types.
+* ** Notifications ** - Provide editors essential notifications as in the toolbar (Low Priority)
+* **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
 * **Improve Documentation**
 * -- Update everything for 4.0
 * -- Create a single configuration guide (equivalent to http://guides.rubyonrails.org/configuring.html)
