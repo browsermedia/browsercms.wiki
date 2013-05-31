@@ -4,14 +4,14 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 
 * **UI Redesign/Simplification** - Streamline the UI to make it more efficient (for users) and more moddable (for developers). This may involve using a CSS framework like Twitter Bootstrap as the underlying foundation.
 * -- &#10003; **Stage 1** - Add bootstrap based global and content sensitive buttons
-* -- **Stage 2** - Rework the rest of the UI to use bootstrap based layout.
+* -- &#10003; **Stage 2** - Rework the rest of the UI to use bootstrap based layout.
 * -- **Stage 3** - Add better core theme design.
 * &#10003; **Improve Content API** - Make blocks behave more consistently with ActiveRecord. (Principle of Least Surprise).
 * &#10003; **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing _**(Done - #566)**_
 * &#10003; **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
-* ** Search ** - Make a nav based search to allow users to find relevant content types.
-* ** Notifications ** - Provide editors essential notifications as in the toolbar (Low Priority)
+* **Search** - Make a nav based search to allow users to find relevant content types.
+* **Notifications** - Provide editors essential notifications as in the toolbar (Low Priority)
 * **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
 * **Improve Documentation**
 * -- Update everything for 4.0
