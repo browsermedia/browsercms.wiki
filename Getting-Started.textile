@@ -25,7 +25,12 @@ h3. Installing BrowserCMS
 
 BrowserCMS is packaged as a gem which can be included in any Rails project. To install the gem, do the following:
 
-<pre><code>$ gem install browsercms</code></pre>
+<pre><code>
+$ gem install rails -v 3.2.13 # Or latest 3.2.x version
+$ gem install browsercms
+</code></pre>
+
+Note: You must install the compatible 3.2.x version of Rails first. BrowserCMS will not work with Rails 4.0 (yet!)
 
 h4. Creating a Demo Website
 
