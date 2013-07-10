@@ -9,26 +9,26 @@ h2. Module List
 In most cases, BrowserMedia is maintaining the modules listed below, though some notable exceptions are also listed.
 
 |_. Name 			|_. 3.1 |_.3.3 	|_. 3.4 |_. 3.5 |_. Priority|_.	Notes 	|
-| "bcms_news":https://github.com/browsermedia/bcms_news|  Y 	|   Y	|  | Y | High |  |
-| "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  Y	|   Y	|  | Y | High	|	|
-| "bcms_blog":https://github.com/browsermedia/bcms_blog	|  Y	|   Y	|  | Y | Medium |  |
-| "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  Y	|   Y	|  | Y | High |  |
-| "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  Y	|   	|  | Y | Medium ||
-| "bcms_polling":https://github.com/browsermedia/bcms_polling	|  Y	|   	|  | Y | Medium | |
-| "bcms_download":https://github.com/browsermedia/bcms_download			|  Y	|   	|  |  | Medium ||
-| "bcms_settings":https://github.com/browsermedia/bcms_settings			|  Y	|   Y	|  | Y | High ||
-| "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  Y	|   Y	|  | Y | High |  |
-| "bcms_cas":https://github.com/browsermedia/bcms_cas			|  Y	|   Y	|  | Y | High ||
-| "bcms_event":https://github.com/browsermedia/bcms_event			|  Y	|  Y    |  | Y | High |  |
-| "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  Y	|		|  | Y | Medium ||
-| "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  Y	|		|  | Y | Medium ||
-| "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  Y	|  Y    |  | Y | Medium |  |
-| "bcms_kcfinder":https://github.com/browsermedia/bcms_kcfinder			|  	|		|  | Y | Medium |  |
-| "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  Y	|		|  |  | Medium ||
-| bcms_netforum			|  Y	|		|  | Y | Medium | Commercially licensed. For netFORUM Enterprise integrations |
-| bcms_netforum_ondemand			|  Y	|	Y	|  |  | Medium | Commercially licensed. For netFORUM Pro integrations (Team has no xweb api) |
-| "bcms_bmedia_feeds":https://github.com/browsermedia/bcms_feeds			|  Y	|		|  | Y | Medium | Updated fork of the "original module":https://github.com/jonleighton/bcms_feeds |
-| "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  Y	|		|  | Y | Medium |  Updated fork of the "original module":https://github.com/aunderwo/bcms_s3 | 
+| "bcms_news":https://github.com/browsermedia/bcms_news|  ✓ 	|   ✓	|  | ✓ | High |  |
+| "bcms_google_mini_search":https://github.com/browsermedia/bcms_google_mini_search 	|  ✓	|   ✓	|  | ✓ | High	|	|
+| "bcms_blog":https://github.com/browsermedia/bcms_blog	|  ✓	|   ✓	|  | ✓ | Medium |  |
+| "bcms_content_rotator":https://github.com/browsermedia/bcms_content_rotator	|  ✓	|   ✓	|  | ✓ | High |  |
+| "bcms_webdav":https://github.com/browsermedia/bcms_webdav	|  ✓	|   	|  | ✓ | Medium ||
+| "bcms_polling":https://github.com/browsermedia/bcms_polling	|  ✓	|   	|  | ✓ | Medium | |
+| "bcms_download":https://github.com/browsermedia/bcms_download			|  ✓	|   	|  |  | Medium ||
+| "bcms_settings":https://github.com/browsermedia/bcms_settings			|  ✓	|   ✓	|  | ✓ | High ||
+| "bcms_seo_sitemap":https://github.com/browsermedia/bcms_seo_sitemap		|  ✓	|   ✓	|  | ✓ | High |  |
+| "bcms_cas":https://github.com/browsermedia/bcms_cas			|  ✓	|   ✓	|  | ✓ | High ||
+| "bcms_event":https://github.com/browsermedia/bcms_event			|  ✓	|  ✓    |  | ✓ | High |  |
+| "bcms_rankings":https://github.com/browsermedia/bcms_rankings			|  ✓	|		|  | ✓ | Medium ||
+| "bcms_page_comments":https://github.com/browsermedia/bcms_page_comments		|  ✓	|		|  | ✓ | Medium ||
+| "bcms_fckeditor":https://github.com/browsermedia/bcms_fckeditor		|  ✓	|  ✓    |  | ✓ | Medium |  |
+| "bcms_kcfinder":https://github.com/browsermedia/bcms_kcfinder			|  	|		|  | ✓ | Medium |  |
+| "bcms_content_syncing":https://github.com/browsermedia/bcms_content_syncing		|  ✓	|		|  |  | Medium ||
+| bcms_netforum			|  ✓	|		|  | ✓ | Medium | Commercially licensed. For netFORUM Enterprise integrations |
+| bcms_netforum_ondemand			|  ✓	|	✓	|  |  | Medium | Commercially licensed. For netFORUM Pro integrations (Team has no xweb api) |
+| "bcms_bmedia_feeds":https://github.com/browsermedia/bcms_feeds			|  ✓	|		|  | ✓ | Medium | Updated fork of the "original module":https://github.com/jonleighton/bcms_feeds |
+| "bcms_aws_s3":https://github.com/browsermedia/bcms_s3			|  ✓	|		|  | ✓ | Medium |  Updated fork of the "original module":https://github.com/aunderwo/bcms_s3 | 
 
 h3. Table Legend
 
