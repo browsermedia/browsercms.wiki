@@ -7,6 +7,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * -- &#10003; **Stage 2** - Rework the rest of the UI to use bootstrap based layout.
 * -- **Stage 3** - Add better core theme design.
 * &#10003; **Improve Content API** - Make blocks behave more consistently with ActiveRecord. (Principle of Least Surprise).
+* -- @block.save should return false if validation fails so if @block.save logic works.
 * &#10003; **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing _**(Done - #566)**_
 * &#10003; **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
 * **Rails 4 Upgrade** - Ensure the CMS is compatible and works with Rails 4.x
