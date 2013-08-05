@@ -144,3 +144,28 @@ end
 ```
 
 The key changes are overriding the current_page and @page values which are used by render_menu and render_breadcrumbs, and providing an ancestor section from which to create the menu.
+
+#### 4e. Error Pages
+
+You can allow your controllers to make use of the built in error pages found under /system/. Here is an example:
+
+```
+class CustomController < ApplicationController
+  include Cms::Acts::ContentPage
+
+  # Renders /system/access_denied
+  def denied
+    raise Cms::Errors::AccessDenied
+  end
+
+  # Renders /system/not_found
+  def missing
+    raise ActiveRecord::RecordNotFound
+  end
+
+  # Renders /system/server_error
+  def error
+    raise Exception
+  end
+end
+```
