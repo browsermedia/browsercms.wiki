@@ -10,7 +10,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * -- @block.save should return false if validation fails so if @block.save logic works.
 * &#10003; **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing _**(Done - #566)**_
 * &#10003; **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
-* **Rails 4 Upgrade** - Ensure the CMS is compatible and works with Rails 4.x
+* &#10003; **Rails 4 Upgrade** - Ensure the CMS is compatible and works with Rails 4.x
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
 * **Search** - Make a nav based search to allow users to find relevant content types.
 * **Notifications** - Provide editors essential notifications as in the toolbar (Low Priority)
