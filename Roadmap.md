@@ -13,7 +13,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
 * **Search** - Make a nav based search to allow users to find relevant content types.
 * **Notifications** - Provide editors essential notifications as in the toolbar (Low Priority)
-* **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
+* &#10003; [#619] **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
 * **Improve Documentation**
 * -- Update everything for 4.0
 * -- Create a single configuration guide (equivalent to http://guides.rubyonrails.org/configuring.html)
