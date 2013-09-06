@@ -1,4 +1,6 @@
-# New Feature: Allow multisite capabilities
+# Allow multisite capabilities
+
+This page to details the requirements/concepts for making BrowserCMS multisite.
 
 * Should assume a single site by default.
 * Configuration (code level) should enable multisite capabilities (i.e. config.bcms.multisite = true) 
