@@ -23,7 +23,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * -- Create a single configuration guide (equivalent to http://guides.rubyonrails.org/configuring.html)
 * **Light Theming** - Organize theming for specific project (central directory)
 * -- Prove easier hooks for developers to modify CSS via UI (along with partials and assets)
-* **Remove need to register Content Types** - It may be possible to have Rails dynamically load these, rather than needing to register them in the database.
+* &#10003; **Remove need to register Content Types** - Just defining the class is sufficient now.
 * **Better Authentication API** - Current architecture is very hard to plugin, make adding CAS, Basic HTTP Auth or other external databases require the use of brittle monkey patching.
 * **External User** - Add a concept of 'External User' that can represent a user that was authenticated from an external datasource. These users would need some information stored either temporarily (session) or more permanently (database)
 * Content Importing - Allow for easy importing of content as text files (rather than migrations). Make setting up pages needed for a 'feature' easier than manually righting pseudomigrations (i.e. seed data)
