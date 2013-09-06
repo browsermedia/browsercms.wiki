@@ -13,6 +13,10 @@ This page to details the requirements/concepts for making BrowserCMS multisite.
 * Should probably reexamine how cms vs www subdomains work.
 * Admin logins will need to persist across multiple subdomains.
 
+### Decision Point
+
+Main questions to answer is, what is the goal of this module? Is it to make updating a single code base for multiple sites easier? Is its to create distinct sites that can still share content? Drupal's multi-site vs domain access are very different approaches, each with their own benefits.
+
 ## Wordpress
 
 Here are some of the features Wordpress Multisite has:
@@ -24,6 +28,24 @@ Here are some of the features Wordpress Multisite has:
 * Uploaded files are placed /wp-content/uploads/sites/
 * Requires extensive and pretty detailed Apache mod rewrite to function.
 
+## Drupal
+
+"You can simplify management and upgrading of your sites by using the multi-site feature. Multi-site allows you to share a single Drupal installation (including core code, contributed modules, and themes) among several sites.
+
+each upgrade only needs to be done once. Each site will have its own database and its own configuration settings, so each site will have its own content, settings, enabled modules, and enabled theme. However, the sites are sharing a code base and web document root"
+
+* Uses a single install with multiple databases.
+* Each site shares code but has own content and configuration data.
+* Content is not shared across sites.
+* No PHP level restrictions for security (i.e. advanced users have complete access to other data/code if they can execute PHP)
+* PHP code handles configuration of available sites (so no shared database)
+
+## Drupal Multidomain
+
+https://drupal.org/project/domain
+
+Differs from Multisite because content is in a single database and is shared. Can apparently be complex to visualize which content belongs to which site.
+
 ## References
 
 Both Wordpress and Drupal have multisite capabilities, though they do things differently. Here are some reference articles on how they work for general concepts and patterns.
@@ -32,3 +54,4 @@ Both Wordpress and Drupal have multisite capabilities, though they do things dif
 * Wordpress - http://codex.wordpress.org/Create_A_Network
 * Drupal - https://drupal.org/documentation/install/multi-site
 * Drupal - https://www.getpantheon.com/blog/much-ado-about-drupal-multisite
+* Drupal - http://www.ibm.com/developerworks/library/wa-multisitedrupal/
