@@ -17,6 +17,13 @@ This page to details the requirements/concepts for making BrowserCMS multisite.
 
 Main questions to answer is, what is the goal of this module? Is it to make updating a single code base for multiple sites easier? Is its to create distinct sites that can still share content? Drupal's multi-site vs domain access are very different approaches, each with their own benefits.
 
+#### Single CMS, Multiple DBs
+
+* [Pro] Easy to implement
+* [Pro] Add new sites via code (i.e. no network like Wordpress)
+* [Con] Scaling will be hard.
+* [Con] No UI for working across multiple sites.
+
 ## Wordpress
 
 Here are some of the features Wordpress Multisite has:
