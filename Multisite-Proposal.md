@@ -1,5 +1,16 @@
 # Allow multisite capabilities
 
+The proposal solution will (probably) use a single CMS/web server connecting to multiple databases. Each site will have it's own database with separate content. Requests will be routed based on (sub)domain to the proper database, with other requests handled by the main site.
+
+The primary intent is to support a main website, with other sub/microsites that can all be served by a single code base. Other Goals:
+
+* Adding a new site should be relatively quick, but will involve developer effort (add new database/subdomain).
+* Components/code must be shared across sites (i.e. Top 3 articles, etc)
+* Might need to share content.
+* Should probably allow for common pool of users.
+
+## Features
+
 This page to details the requirements/concepts for making BrowserCMS multisite.
 
 * Should assume a single site by default.
