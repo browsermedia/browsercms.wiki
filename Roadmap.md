@@ -12,7 +12,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * &#10003; **Rails 4 Upgrade** - Ensure the CMS is compatible and works with Rails 4.x
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
 * **Sitemap Optimization** - Differ loading pages/sections/etc using AJAX. Avoid slow load time for large sites.
-* **Multisite Capability** - Allow a single CMS to serve content for multiple top level domains.
+* **[Multisite Capability](Multisite-Proposal)** - Allow a single CMS to serve content for multiple top level domains.
 * **Scheduling Content** - Allow content to be scheduled for publishing and removal (archving)
 * **Form Builder** - Allow users to create their own forms to collect information via the website.
 * **Search** - Make a nav based search to allow users to find relevant content types.
