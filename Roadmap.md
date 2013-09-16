@@ -17,10 +17,16 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Form Builder** - Allow users to create their own forms to collect information via the website.
 * **Search** - Make a nav based search to allow users to find relevant content types.
 * **Notifications** - Provide editors essential notifications as in the toolbar (Low Priority)
+* **Content Type Descriptions** - Same as for portlets.
 * &#10003; [#619] **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
 * **Improve Documentation**
 * -- Update everything for 4.0
 * -- Create a single configuration guide (equivalent to http://guides.rubyonrails.org/configuring.html)
+* **Built in CAS server** - CMS should have a built in CAS server, that allows the login page to be styled using the CMS templates. 
+* **Open APIs** - Provide standard JSON APIs for content with minimal configuration.
+* **Global Configuration Store** - Provide UI based key/value store (scoped by module)
+* **Migration Cleanup** - Remove pre-4.0 migrations
+* -- **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 * **Light Theming** - Organize theming for specific project (central directory)
 * -- Prove easier hooks for developers to modify CSS via UI (along with partials and assets)
 * &#10003; [#621] **Remove need to register Content Types** - Just defining the class is sufficient now.
@@ -37,7 +43,6 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
 * **Forms Module **- Allow users to dynamically create their own forms through the UI. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
-* **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 * **Infinite paging** (for content library)
 * **Testing Support** - Provide factories and/or Cucumber DSL for testing with CMS projects. Projects require a lot of set up code to get working, so its hard to test.
 * **Better Templating through UI** - Improve the experience of developing templates through the UI (i.e. versioning, an editor,etc). [Lower Priority - We may de-emphasize template management in future releases since it makes it hard to manage content across environments]
