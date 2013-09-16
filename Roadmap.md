@@ -14,7 +14,8 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Sitemap Optimization** - Differ loading pages/sections/etc using AJAX. Avoid slow load time for large sites.
 * **[Multisite Capability](Multisite-Proposal)** - Allow a single CMS to serve content for multiple top level domains.
 * **Scheduling Content** - Allow content to be scheduled for publishing and removal (archving)
-* **Form Builder** - Allow users to create their own forms to collect information via the website.
+* **Form Builder** - Allow users to create their own forms to collect information via the website. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
+* -- **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
 * **Search** - Make a nav based search to allow users to find relevant content types.
 * **Notifications** - Provide editors essential notifications as in the toolbar (Low Priority)
 * **Content Type Descriptions** - Same as for portlets.
@@ -40,8 +41,6 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Configurable Tables**- More flexible table grid for content.
 * - Users or developers should be configure which columns are present without needing to redeploy.
 * **Taxonomy** - Evaluate what it would take to build an enhanced Taxonomy feature.
-* **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
-* **Forms Module **- Allow users to dynamically create their own forms through the UI. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
 * **Improved Security** - Reduce chance of vulnerability by restricting/removing ERB templates via UI.
 * **Infinite paging** (for content library)
 * **Testing Support** - Provide factories and/or Cucumber DSL for testing with CMS projects. Projects require a lot of set up code to get working, so its hard to test.
