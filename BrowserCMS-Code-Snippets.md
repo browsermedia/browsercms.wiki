@@ -2,7 +2,7 @@ This page is meant to just be a collection of issues we've run into whilst devel
 
 ## Using Ckeditor and Updating Styles
 
-### BCSM 3.5.x+ (aka using the asset pipeline)
+### BCMS 3.5.x+ (aka using the asset pipeline)
 First, add in a file into your `/app/assets/javascripts` folder, and name it whatever you want, something like `ckeditor_custom_config.js`. Then add the code below to get started.
 
 ```
