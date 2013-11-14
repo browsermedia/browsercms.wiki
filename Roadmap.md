@@ -15,7 +15,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **[Multisite Capability](Multisite-Proposal)** - Allow a single CMS to serve content for multiple top level domains.
 * **Scheduling Content** - Allow content to be scheduled for publishing and removal (archving)
 * &#10003; **Form Builder** - Allow users to create their own forms to collect information via the website. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
-* -- **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
+* &#10003; -- **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
 * **Search** - Make a nav based search to allow users to find relevant content types.
 * **Notifications** - Provide editors essential notifications as in the toolbar (Low Priority)
 * **Content Type Descriptions** - Same as for portlets.
