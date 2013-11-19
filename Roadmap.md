@@ -3,15 +3,15 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 ## v4.0
 
 * **UI Redesign/Simplification** - Streamline the UI to make it more efficient (for users) and more moddable (for developers). This may involve using a CSS framework like Twitter Bootstrap as the underlying foundation.
-* -- &#10003; **Stage 1** - Add bootstrap based global and content sensitive buttons
-* -- &#10003; **Stage 2** - Rework the rest of the UI to use bootstrap based layout.
+* &#10003; -- **Stage 1** - Add bootstrap based global and content sensitive buttons
+* &#10003; -- **Stage 2** - Rework the rest of the UI to use bootstrap based layout.
 * -- **Stage 3** - Add better core theme design.
 * &#10003; **Improve Content API** - Make blocks behave more consistently with ActiveRecord. (Principle of Least Surprise).
 * &#10003; [#566] **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing
 * &#10003; **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
 * &#10003; **Rails 4 Upgrade** - Ensure the CMS is compatible and works with Rails 4.x
 * &#10003; **Migration Cleanup** - Remove pre-4.0 migrations
-* -- &#10003; **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
+* &#10003; -- **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 * &#10003; **Form Builder** - Allow users to create their own forms to collect information via the website. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
 * &#10003; -- **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
 * &#10003; [#619] **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
