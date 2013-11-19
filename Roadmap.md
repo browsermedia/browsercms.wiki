@@ -12,13 +12,14 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * &#10003; **Rails 4 Upgrade** - Ensure the CMS is compatible and works with Rails 4.x
 * &#10003; **Migration Cleanup** - Remove pre-4.0 migrations
 * -- &#10003; **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
+* &#10003; **Form Builder** - Allow users to create their own forms to collect information via the website. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
+* &#10003; -- **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
+* &#10003; [#619] **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
+* &#10003; [#621] **Remove need to register Content Types** - Just defining the class is sufficient now.
 * **Sitemap Optimization** - Differ loading pages/sections/etc using AJAX. Avoid slow load time for large sites.
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
 * **Scheduling Content** - Allow content to be scheduled for publishing and removal (archving)
-* &#10003; **Form Builder** - Allow users to create their own forms to collect information via the website. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
-* &#10003; -- **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
 * **Content Type Descriptions** - Same as for portlets.
-* &#10003; [#619] **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
 * **Improve Documentation**
 * -- Update everything for 4.0
 * -- Create a single configuration guide (equivalent to http://guides.rubyonrails.org/configuring.html)
@@ -27,7 +28,6 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Global Configuration Store** - Provide UI based key/value store (scoped by module)
 * **Light Theming** - Organize theming for specific project (central directory)
 * -- Prove easier hooks for developers to modify CSS via UI (along with partials and assets)
-* &#10003; [#621] **Remove need to register Content Types** - Just defining the class is sufficient now.
 * **Better Authentication API** - Current architecture is very hard to plugin, make adding CAS, Basic HTTP Auth or other external databases require the use of brittle monkey patching.
 * **External User** - Add a concept of 'External User' that can represent a user that was authenticated from an external datasource. These users would need some information stored either temporarily (session) or more permanently (database)
 * Content Importing - Allow for easy importing of content as text files (rather than migrations). Make setting up pages needed for a 'feature' easier than manually righting pseudomigrations (i.e. seed data)
