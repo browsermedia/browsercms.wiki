@@ -10,14 +10,13 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * &#10003; [#566] **[Improved In-context editing](In-Context-Editing---Research)** - Improve the efficiency of content editing
 * &#10003; **Addressable Content Blocks** - [#588] Content blocks can be defined so they can be added directly to the sitemap. This should should reduce the custom code required for creating portlets on projects.
 * &#10003; **Rails 4 Upgrade** - Ensure the CMS is compatible and works with Rails 4.x
-* **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
+* &#10003; **Migration Cleanup** - Remove pre-4.0 migrations
+* -- &#10003; **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 * **Sitemap Optimization** - Differ loading pages/sections/etc using AJAX. Avoid slow load time for large sites.
-* **[Multisite Capability](Multisite-Proposal)** - Allow a single CMS to serve content for multiple top level domains.
+* **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules.
 * **Scheduling Content** - Allow content to be scheduled for publishing and removal (archving)
 * &#10003; **Form Builder** - Allow users to create their own forms to collect information via the website. Avoid requiring users needing to place fields, but generate them dynamically. This would allow the UI to be simplified.
 * &#10003; -- **Streamlined Forms** - Replace the existing custom form UI with some like SimpleForm/Formtastic, to allow for more dynamic creation of blocks/UI elements.
-* **Search** - Make a nav based search to allow users to find relevant content types.
-* **Notifications** - Provide editors essential notifications as in the toolbar (Low Priority)
 * **Content Type Descriptions** - Same as for portlets.
 * &#10003; [#619] **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
 * **Improve Documentation**
@@ -26,8 +25,6 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Built in CAS server** - CMS should have a built in CAS server, that allows the login page to be styled using the CMS templates. 
 * **Open APIs** - Provide standard JSON APIs for content with minimal configuration.
 * **Global Configuration Store** - Provide UI based key/value store (scoped by module)
-* **Migration Cleanup** - Remove pre-4.0 migrations
-* -- **Enforce table prefixes** - Ensure all CMS tables use cms_ regardless of whether they are in a rails app or not. Configurability adds complexity and bugs for no value.
 * **Light Theming** - Organize theming for specific project (central directory)
 * -- Prove easier hooks for developers to modify CSS via UI (along with partials and assets)
 * &#10003; [#621] **Remove need to register Content Types** - Just defining the class is sufficient now.
@@ -46,6 +43,12 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Testing Support** - Provide factories and/or Cucumber DSL for testing with CMS projects. Projects require a lot of set up code to get working, so its hard to test.
 * **Better Templating through UI** - Improve the experience of developing templates through the UI (i.e. versioning, an editor,etc). [Lower Priority - We may de-emphasize template management in future releases since it makes it hard to manage content across environments]
 * **Project Profiles** - Make it easier to set up a standard 'build' profile of the CMS which would preconfigure a set of modules for projects.
+
+## Backlog
+
+* **[Multisite Capability](Multisite-Proposal)** - Allow a single CMS to serve content for multiple top level domains.
+* **Search** - Make a nav based search to allow users to find relevant content types.
+* **Notifications** - Provide editors essential notifications as in the toolbar (Low Priority)
 
 ## General UI Observations
 
