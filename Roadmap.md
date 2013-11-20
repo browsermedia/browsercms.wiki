@@ -24,6 +24,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * -- Update everything for 4.0
 * -- Create a single configuration guide (equivalent to http://guides.rubyonrails.org/configuring.html)
 * **Built in CAS server** - CMS should have a built in CAS server, that allows the login page to be styled using the CMS templates. 
+* -- **Other Protocols** - Review other protocols (oAuth,etc) to determine if we should support them for authentication as well. 
 * **Open APIs** - Provide standard JSON APIs for content with minimal configuration.
 * **Global Configuration Store** - Provide UI based key/value store (scoped by module)
 * **Light Theming** - Organize theming for specific project (central directory)
