@@ -17,6 +17,7 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * &#10003; [#619] **Descriptions for portlets** so user can tell why/when they should be using them. (Problem comes up with site with lot of portlets)
 * &#10003; [#621] **Remove need to register Content Types** - Just defining the class is sufficient now.
 * **Sitemap Optimization** - Differ loading pages/sections/etc using AJAX. Avoid slow load time for large sites.
+* **Asset Precompilation** - Improve the speed of precompilation of assets for BrowserCMS projects (i.e. interim files, ensure assets compile, etc)
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules. Can be done with very crude (could be tighter) routing code like:
 ```
 get "/events/:event_id" => "cms/content#show",
