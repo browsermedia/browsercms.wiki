@@ -37,7 +37,7 @@ get "/events/:event_id" => "cms/content#show",
 * -- Prove easier hooks for developers to modify CSS via UI (along with partials and assets)
 * **Better Authentication API** - Current architecture is very hard to plugin, make adding CAS, Basic HTTP Auth or other external databases require the use of brittle monkey patching.
 * **External User** - Add a concept of 'External User' that can represent a user that was authenticated from an external datasource. These users would need some information stored either temporarily (session) or more permanently (database)
-* [Content Importing] - Allow for easy importing of content as text files (rather than migrations). Make setting up pages needed for a 'feature' easier than manually righting pseudomigrations (i.e. seed data)
+* [Content Importing](Content Importing) - Allow for easy importing of content as text files (rather than migrations). Make setting up pages needed for a 'feature' easier than manually righting pseudomigrations (i.e. seed data)
 * -- Could use markdown format.
 * - Update to use a solution like Devise that would provide solutions like:
 * -- Email password
