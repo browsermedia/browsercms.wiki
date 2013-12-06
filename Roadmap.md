@@ -21,6 +21,8 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules. Can be done with very crude (could be tighter) routing code like:
 ```
 # events/detail is page path
+# Portlet on that page looks up by :event_id param.
+# Clients can call events_path(event) to RESTfully link to this route.
 get "/events/:event_id" => "cms/content#show", defaults: { path: 'events/detail' }, as: :events
 ```
 * **Scheduling Content** - Allow content to be scheduled for publishing and removal (archving)
