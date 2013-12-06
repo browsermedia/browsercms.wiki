@@ -20,8 +20,8 @@ Here is a look at what is being planned for the future releases of BrowserCMS.
 * **Asset Precompilation** - Improve the speed of precompilation of assets for BrowserCMS projects (i.e. interim files, ensure assets compile, etc)
 * **Custom Content Routes** - Enable/Document how to easily create custom routes for content types (i.e. /news/:year/:month/:day/:slug). Both for creating modules (like BcmsNews) as well as extending existing modules. Can be done with very crude (could be tighter) routing code like:
 ```
-get "/events/:event_id" => "cms/content#show",
-      defaults: { path: Cms::Page.where(name: 'Event Details').first.path[1..-1] }, as: :events
+# events/detail is page path
+get "/events/:event_id" => "cms/content#show", defaults: { path: 'events/detail' }, as: :events
 ```
 * **Scheduling Content** - Allow content to be scheduled for publishing and removal (archving)
 * **Content Type Descriptions** - Same as for portlets.
