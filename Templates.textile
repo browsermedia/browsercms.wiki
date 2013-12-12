@@ -160,7 +160,7 @@ h3. +container_has_block?+ Tag
 This tag can be used to hide or show containers based on whether a user has placed content in them. While an empty +container+ tag won't show anything, very frequently template builders will create 'wrapper' markup around containers that shouldn't appear when nothing is placed there. For example, suppose we have a sidebar container that we want to have a styled border on, but we only want it to appear when something is in that container. Here's how you would do that:
 
 ``` erb
-	<% unless container_has_block? :sidebar %>
+	<% if container_has_block? :sidebar %>
 	<div id="sidebar"><%= container :sidebar %></div>
 	<% end %>
 ```
