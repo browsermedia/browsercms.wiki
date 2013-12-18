@@ -254,6 +254,27 @@ config.assets.compile = false
 
 The list of files to be precompiled is overly long for CMS v3.5.x and should be corrected in later versions.
 
+#### Turbo Sprockets
+
+If assets compilation is slow, considering using the [Turbo Sprockets](https://github.com/ndbroadbent/turbo-sprockets-rails3) gem which avoid recompiling assets that didn't change. Follow the installation instructions for the gem.
+
+If you run into permission errors during deploy, it may be related to file permissions that requires ownership of files to retimestamp them. Try adding the following to capistrano gem to take ownership of the assets directory.
+
+```
+namespace :deploy do
+  namespace :assets do
+    task :take_ownership do
+      run "ME=`whoami` && sudo chown -R $ME /path/to/assets/directory"
+    end
+    task :return_ownership do
+     run "sudo chown -R rightful_owner /path/to/assets/directory"
+    end
+  end
+end
+before "deploy:assets:precompile", "deploy:assets:take_ownership"
+after "deploy:assets:precompile", "deploy:assets:return_ownership"
+```
+
 ### Configuring bundler
 
 For Rails 3/bundler, you need to tell capistrano to run bundle install after deployment. See "Bundler's Docs":http://gembundler.com/rationale.html and "this post":http://blog.josephholsten.com/2010/09/deploying-with-bundler-and-capistrano/ for some ideas into how to do that. The most common setup will be something like this though:
