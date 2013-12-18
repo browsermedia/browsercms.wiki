@@ -501,7 +501,7 @@ Let's extract our common header code from our +subpage+ template. Here's how the
 </html>
 ```
 
-Create a new file called +app/views/application/_header.html.erb+. By placing partials in this directory, they will match where the content repository based templates are written out to. This will allow templates to include partials regardless of where its data is stored. Copy/Paste code from +subpage.html.erb+ so that +_header.html.erb+ looks like this:
+Create a new file called +app/views/application/partials/_header.html.erb+. By placing partials in this directory, they will match where the content repository based templates are written out to. This will allow templates to include partials regardless of where its data is stored. Copy/Paste code from +subpage.html.erb+ so that +_header.html.erb+ looks like this:
 
 ``` erb
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" 
