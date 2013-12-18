@@ -208,7 +208,16 @@ You will then need to configure your web server to handle X-Sendfile requests. S
 
 ### Configuring the Asset Pipeline
 
-The Rails asset pipeline will need to be configured correctly so that assets can be compiled in production. See http://guides.rubyonrails.org/asset_pipeline.html#in-production for some options. The easiest way to handle this (especially for testing) is to let assets be compiled on the server. Edit the following files:
+The Rails asset pipeline will need to be configured correctly so that assets can be compiled in production. There are two ways to handle assets:
+
+1. On the fly asset compilation
+2. Precompile assets
+
+See http://guides.rubyonrails.org/asset_pipeline.html#in-production for some more details.
+
+#### Option 1: On the fly 
+
+The easiest way to handle this (especially for testing) is to let assets be compiled on the server. Edit the following files:
 
 ```
 # In config/environments/production.rb
@@ -225,6 +234,26 @@ group :production do
   gem 'therubyracer'
 end
 ```
+
+#### Option B: Precompiling
+
+This option assumes you are using capistrano for deployment. Add the following to your config/deploy.rb:
+
+```
+set :rake, '/absolute/path/to/rake/on/server' # Figure this out by doing `which rake` on server
+load 'deploy/assets'
+```
+
+Modify config/environments/production.rb to reflect the following (specifically these notes are for 3.5.x):
+
+```
+config.assets.precompile += %w( cms/core_library.js cms/taglist.css cms/date_picker.css cms/sitemap.css cms/page_toolbar.css cms/selectbox.css cms/content_library.js cms/dashboard.css cms/toolbar.js bcms/ckeditor_load.js cms/administration.css cms/login.css cms/form_layout.css cms/content_library.css ckeditor-jquery.js ckeditor_standard_config.js cms/block.css)
+config.assets.initialize_on_precompile = false
+config.assets.compile = false
+```
+
+The list of files to be precompiled is overly long for CMS v3.5.x and should be corrected in later versions.
+
 ### Configuring bundler
 
 For Rails 3/bundler, you need to tell capistrano to run bundle install after deployment. See "Bundler's Docs":http://gembundler.com/rationale.html and "this post":http://blog.josephholsten.com/2010/09/deploying-with-bundler-and-capistrano/ for some ideas into how to do that. The most common setup will be something like this though:
