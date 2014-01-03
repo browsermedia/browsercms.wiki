@@ -11,7 +11,7 @@ h2. This Guide Assumes
 Before you can create a project using BrowserCMS, you will need to have the following installed.
 
 # The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.2 or later)
-# The "Rails":http://rubyonrails.org/download framework (For gem versions of browsercms use 3.0.x. Rails 3.1 works in the master branch) 
+# The "Rails":http://rubyonrails.org/download framework (use "gem install" instruction below) 
 # A working installation of "SQLite":http://www.sqlite.org/ or "MySQL":http://www.mysql.com/ as well as the gems for your database of choice.
 # (As of v3.5.0) A working copy of ImageMagick (for processing file uploads). See "ImageMagick":http://www.imagemagick.org/script/install-source.php for general install instructions. We recommend using "Homebrew":http://sethvargo.com/post/8088911198/install-imagemagick-on-osx-lion for Mac users to install it.
 
