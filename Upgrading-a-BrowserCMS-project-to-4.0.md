@@ -57,3 +57,9 @@ namespace :petstore do
   content_blocks :people
 end
 ```
+
+Comment out any module engines that are not yet upgraded:
+
+```
+# mount BcmsNews::Engine => '/bcms_news'
+```
