@@ -40,3 +40,20 @@ Running `rake db:migrate` is likely to expose a number of errors related to Rail
 1. Issue: An initializer throws an error. Resolution: Move that file to config/broken_initializers. Carry on.
 2. Issue: Application.rb throws an error. Resolution: Comment out that block off code with an @upgrade tag so you can find it later. Carry on.
 3. Issue: Error: `attr_accessible` is extracted out of Rails into a gem. Resolution: Remove attr_accessible calls in models.
+4. Issue: uninitialized constant Cms::SomeModelName from routes.rb Resolution: See 'Namespacing Application Models below'
+
+### 4. Namespacing Application Models
+
+Edit your config/routes.rb to put all custom blocks under the application namespace. For example, for a project named 'Petstore' here's how it should look:
+
+```
+# Old
+namespace :cms do content_blocks :events end
+namespace :cms do content_blocks :people end
+
+# New
+namespace :petstore do 
+  content_blocks :events
+  content_blocks :people
+end
+```
