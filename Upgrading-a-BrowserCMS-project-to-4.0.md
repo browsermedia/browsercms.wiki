@@ -2,6 +2,8 @@
 
 Projects must first be upgrade to 3.5.4 or later. Owing to how migrations are handled, its isn't possible to upgrade directly to 4.0.
 
+(Note: Work in progress)
+
 ## Steps
 
 ### 1. Update the Gemfile
@@ -10,11 +12,12 @@ Use the correct version of BrowserCMS, remove any version # references to Rails 
 
 ```
 gem "browsercms", "4.0.0.alpha"
-# gem "rails", "3.2.5"
-gem 'sass-rails'
-gem 'uglifier'
+# gem "rails", "3.2.5" # Use BrowserCMS dependency.
+gem 'sass-rails' #, '~> 3.2.3' 
+gem 'uglifier', #, '~> 3.2.2'
 ```
 
+You may want to comment out all existing BrowserCMS modules initially, since they may not have CMS 4.0 versions availalble yet
 Then run `bundle update`.
 
 ### 2. Add migrations
