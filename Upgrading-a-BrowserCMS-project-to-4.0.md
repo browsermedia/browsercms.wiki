@@ -4,6 +4,10 @@ Projects must first be upgrade to 3.5.4 or later. Owing to how migrations are ha
 
 (Note: Work in progress)
 
+## Preparation
+
+1. Create a directory called `config/broken_initializers`. During the upgrade, move any initializers that throw errors from `config/initializers` to this directory temporarily.
+
 ## Steps
 
 ### 1. Update the Gemfile
