@@ -41,6 +41,7 @@ Running `rake db:migrate` is likely to expose a number of errors related to Rail
 2. Issue: Application.rb throws an error. Resolution: Comment out that block off code with an @upgrade tag so you can find it later. Carry on.
 3. Issue: Error: `attr_accessible` is extracted out of Rails into a gem. Resolution: Remove attr_accessible calls in models.
 4. Issue: uninitialized constant Cms::SomeModelName from routes.rb Resolution: See 'Namespacing Application Models below'
+5. Issue: Rails 4 error for using 'match' without a constraint: Resolution: See 'Rails 4 Routing' below
 
 ### 4. Namespacing Application Models
 
@@ -62,4 +63,20 @@ Comment out any module engines that are not yet upgraded:
 
 ```
 # mount BcmsNews::Engine => '/bcms_news'
+```
+
+## 5. Rails 4 Routing
+
+### 5a. Using 'get' and 'post' rather than 'match'.
+
+Do a find and replace for 'match' with 'get' in routes.rb. Change actions like:
+
+```
+match 'search' => 'search#new', :via => :post
+```
+
+to 
+
+```
+post 'search' => 'search#new'
 ```
