@@ -31,4 +31,12 @@ Then run `bundle update`.
 3. Add the migrations by running `rake cms:install:migrations`
 4. Rename the newly generated browsercms300.cms.rb so so it matches the old timestamp of browsercms3_0_0. This will prevent the new migration from running.
 
-Then run `rake db:migrate`
+Then run `rake db:migrate`, then start debugging:
+
+### 3. Debugging
+
+Running `rake db:migrate` is likely to expose a number of errors related to Rails 4, BrowserCMS 4 or issues with modules. The steps to be taken for each project are different, but here are some possible resoluations:
+
+1. Issue: An initializer throws an error. Resolution: Move that file to config/broken_initializers. Carry on.
+2. Issue: Application.rb throws an error. Resolution: Comment out that block off code with an @upgrade tag so you can find it later. Carry on.
+3. Issue: Error: `attr_accessible` is extracted out of Rails into a gem. Resolution: Remove attr_accessible calls in models.
