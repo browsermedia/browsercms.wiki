@@ -94,3 +94,21 @@ end
 ```
 
 Devise will generate an error with a new secret_key. Add that the above file.
+
+## 7. Modules/Content Types
+
+Remove all references that look like these in existing migrations. They are no longer necessary.
+
+```
+Cms::ContentType.create!(:name => "Event", :group_name => "Events")
+```
+
+Add the following to each custom content type (based on the name of your Application):
+
+```
+module Petstore
+  class Event < ActiveRecord::Base
+    content_module :events
+  end
+end
+```
