@@ -22,4 +22,9 @@ Then run `bundle update`.
 
 ### 2. Add migrations
 
-Run `rake cms:install:migrations`
+1. Record the timestamp for the existing 3_0_0 migration (i.e. 20080815014337).
+2. Delete all the BrowserCMS migrations (3_0_0, 314, etc) from the project.
+3. Add the migrations by running `rake cms:install:migrations`
+4. Rename the newly generated browsercms300.cms.rb so so it matches the old timestamp of browsercms3_0_0. This will prevent the new migration from running.
+
+Then run `rake db:migrate`
