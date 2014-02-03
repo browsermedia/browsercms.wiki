@@ -80,3 +80,17 @@ to
 ```
 post 'search' => 'search#new'
 ```
+
+## 6. Devise
+
+Create a file named `config/initializers/devise.rb` with the following in it:
+
+```
+Devise.setup do |config|
+
+  # config.secret_key = ''
+
+end
+```
+
+Devise will generate an error with a new secret_key. Add that the above file.
