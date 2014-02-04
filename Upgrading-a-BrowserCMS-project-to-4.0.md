@@ -108,12 +108,19 @@ Remove all references that look like these in existing migrations. They are no l
 Cms::ContentType.create!(:name => "Event", :group_name => "Events")
 ```
 
-Add the following to each custom content type (based on the name of your Application):
+Create directories under app/models with the name of your application. (i.e. `app/models/petstore`). Then update all content block models to the following (based on the name of your Application):
 
 ```
 module Petstore
   class Event < ActiveRecord::Base
     content_module :events
   end
+end
+```
+
+Rename the app/controllers/cms directory to match the name of the application (i.e. `app/controllers/petstore`). Then update each content block controller like so:
+
+```
+class Petstore::EventsController < Cms::ContentBlockController
 end
 ```
