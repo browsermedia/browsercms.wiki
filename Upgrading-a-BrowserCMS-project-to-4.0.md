@@ -7,6 +7,11 @@ Projects must first be upgrade to 3.5.4 or later. Owing to how migrations are ha
 ## Preparation
 
 1. Create a directory called `config/broken_initializers`. During the upgrade, move any initializers that throw errors from `config/initializers` to this directory temporarily.
+2. Remove or change emails for users with duplicate emails. 400 will enforce uniqueness so this must be done prior to upgrading.
+
+```
+select count(*) as emailcount, email from users group by email order by emailcount desc;
+```
 
 ## Steps
 
