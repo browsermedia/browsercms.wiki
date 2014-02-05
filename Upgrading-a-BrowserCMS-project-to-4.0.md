@@ -138,16 +138,18 @@ Old:
 <%= f.cms_date_picker :comment_end_date, :label=> "Comment End Date", :instructions=>"(Optional) Use past date to prevent commenting, will default to one month in the future."%>
 <%= f.cms_file_field :file, :label => "A PDF file" %>
 <%= f.cms_drop_down :event_type, ["Webinar", "Meetup", "Continuing Education"], :label=>"Type" %>
+<%= f.cms_template_editor :template %>
 ```
 
 New:
 
 ```
-<%= f.cms_text_field :name %>
-<%= f.cms_check_box :is_online, :instructions=>"If the event is online." %>
-<%= f.cms_text_field :url, :instructions=>"URL for the event registration." %>
-<%= f.cms_text_editor :content %>
-<%= f.cms_date_picker :comment_end_date, :label=> "Comment End Date", :instructions=>"(Optional) Use past date to prevent commenting, will default to one month in the future."%>
-<%= f.cms_file_field :file, :label => "A PDF file" %>
-<%= f.cms_drop_down :event_type, ["Webinar", "Meetup", "Continuing Education"], :label=>"Type" %>
+<%= f.input :name, as: :name %>
+<%= f.input :is_online, hint: "If the event is online.", as: :boolean %>
+<%= f.input :url, hint: "URL for the event registration.", as: :string %>
+<%= f.input :content, as: :text_editor %>
+<%= f.input :comment_end_date, label: "Comment End Date", hint: "(Optional) Use past date to prevent commenting, will default to one month in the future."%>
+<%= f.input :file, label: "A PDF file" %>
+<%= f.input :event_type, collection: ["Webinar", "Meetup", "Continuing Education"], label: "Type", as: :select %>
+<%= f.input :template, :as => :template_editor %>
 ```
