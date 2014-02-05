@@ -125,4 +125,29 @@ class Petstore::EventsController < Cms::ContentBlockController
 end
 ```
 
-Rename the app/views/cms directory to match the name of the application (i.e. `app/views/petstore`)
+### Views
+
+Rename the app/views/cms directory to match the name of the application (i.e. `app/views/petstore`). Update the all the _form.html.erbs for both portlets/content types to use the new SimpleForm syntax.
+
+Old:
+```
+<%= f.cms_text_field :name %>
+<%= f.cms_check_box :is_online, :instructions=>"If the event is online." %>
+<%= f.cms_text_field :url, :instructions=>"URL for the event registration." %>
+<%= f.cms_text_editor :content %>
+<%= f.cms_date_picker :comment_end_date, :label=> "Comment End Date", :instructions=>"(Optional) Use past date to prevent commenting, will default to one month in the future."%>
+<%= f.cms_file_field :file, :label => "A PDF file" %>
+<%= f.cms_drop_down :event_type, ["Webinar", "Meetup", "Continuing Education"], :label=>"Type" %>
+```
+
+New:
+
+```
+<%= f.cms_text_field :name %>
+<%= f.cms_check_box :is_online, :instructions=>"If the event is online." %>
+<%= f.cms_text_field :url, :instructions=>"URL for the event registration." %>
+<%= f.cms_text_editor :content %>
+<%= f.cms_date_picker :comment_end_date, :label=> "Comment End Date", :instructions=>"(Optional) Use past date to prevent commenting, will default to one month in the future."%>
+<%= f.cms_file_field :file, :label => "A PDF file" %>
+<%= f.cms_drop_down :event_type, ["Webinar", "Meetup", "Continuing Education"], :label=>"Type" %>
+```
