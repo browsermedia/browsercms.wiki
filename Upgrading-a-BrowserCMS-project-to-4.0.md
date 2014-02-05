@@ -124,3 +124,5 @@ Rename the app/controllers/cms directory to match the name of the application (i
 class Petstore::EventsController < Cms::ContentBlockController
 end
 ```
+
+Rename the app/views/cms directory to match the name of the application (i.e. `app/views/petstore`)
