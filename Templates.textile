@@ -274,7 +274,7 @@ Understanding dynamic menus can be tricky things, so you will likely need to exp
 
 Here's an example of a site map representing part of the "National Football League's":http://en.wikipedia.org/wiki/National_Football_Conference conference system. While not all readesr may be familiar with 'American' football, it does provide a nice example of a tree structure that has multiple levels (Conferences > Divisions > Teams). We will use this sitemap in the following examples to highlight how to build menus.
 
-!http://guides.browsercms.org/images/nfl_sitemap.png!
+!http://guides.browsercms.org/3.1/images/nfl_sitemap.png!
 
 h3. Using Menus
 
