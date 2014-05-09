@@ -285,7 +285,7 @@ end
 
 Now run the migration to add the Shipping Method block. Open your browser to +/cms/products+ and your Content Types menu should look like this:
 
-!http://guides.browsercms.org/images/content_blocks/add_second_block.png!
+!http://guides.browsercms.org/3.1/images/content_blocks/add_second_block.png!
 
 h2. Associations between Blocks
 
