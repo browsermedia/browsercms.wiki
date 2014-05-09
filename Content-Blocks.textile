@@ -214,7 +214,7 @@ We want to add a selectbox to the form which will allow our user to choose from 
 
 This will render a styled select box which will present the four choices and store the value as a string. Open +/cms/products/new+ and you should see the following:
 
-!http://guides.browsercms.org/images/content_blocks/add_field_to_form.png!
+!http://guides.browsercms.org/3.1/images/content_blocks/add_field_to_form.png!
 
 h2. Renaming Content Types
 
