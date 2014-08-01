@@ -1,4 +1,4 @@
-_For version 4.0 (currently in beta), see [[V4.0 Home]]_
+_For version 4.0 (currently in beta), see [[[V4.0] Home]]_
 
 BrowserCMS is a general purpose, open source Web Content Management System (CMS), written in Ruby on Rails. It is designed to support three distinct groups of people:
 
