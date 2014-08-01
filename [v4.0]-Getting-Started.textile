@@ -4,7 +4,7 @@ The purpose of this guide is help new developers get up and running with Browser
 * Create a demo project to explore BrowserCMS
 * Create a blank project for building a website from scratch    
 
-This guide is valid as of BrowserCMS *v3.3.x*.
+This guide is valid as of BrowserCMS *v4.0.x*.  (Currently in beta)
 
 h2. This Guide Assumes
 
@@ -13,7 +13,7 @@ Before you can create a project using BrowserCMS, you will need to have the foll
 # The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.2 or later)
 # The "Rails":http://rubyonrails.org/download framework (use "gem install" instruction below) 
 # A working installation of "SQLite":http://www.sqlite.org/ or "MySQL":http://www.mysql.com/ as well as the gems for your database of choice.
-# (As of v3.5.0) A working copy of ImageMagick (for processing file uploads). See "ImageMagick":http://www.imagemagick.org/script/install-source.php for general install instructions. We recommend using "Homebrew":http://sethvargo.com/post/8088911198/install-imagemagick-on-osx-lion for Mac users to install it.
+# A working copy of ImageMagick (for processing file uploads). See "ImageMagick":http://www.imagemagick.org/script/install-source.php for general install instructions. We recommend using "Homebrew":http://sethvargo.com/post/8088911198/install-imagemagick-on-osx-lion for Mac users to install it.
 
 h2. Starting a demo project
 
@@ -26,11 +26,10 @@ h3. Installing BrowserCMS
 BrowserCMS is packaged as a gem which can be included in any Rails project. To install the gem, do the following:
 
 <pre><code>
-$ gem install rails -v 3.2.13 # Or latest 3.2.x version
 $ gem install browsercms
 </code></pre>
 
-Note: You must install the compatible 3.2.x version of Rails first. BrowserCMS will not work with Rails 4.0 (yet!)
+Note: Installing BrowserCMS in this manner automatically installs Rails 4.0.
 
 h4. Creating a Demo Website
 
