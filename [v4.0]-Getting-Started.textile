@@ -10,16 +10,14 @@ h2. This Guide Assumes
 
 Before you can create a project using BrowserCMS, you will need to have the following installed.
 
-# The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.2 or later)
+# The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.3+ or later required, as per Rails requirements.  Ruby Version 2.0 preferred.)
 # The "Rails":http://rubyonrails.org/download framework (use "gem install" instruction below) 
 # A working installation of "SQLite":http://www.sqlite.org/ or "MySQL":http://www.mysql.com/ as well as the gems for your database of choice.
 # A working copy of ImageMagick (for processing file uploads). See "ImageMagick":http://www.imagemagick.org/script/install-source.php for general install instructions. We recommend using "Homebrew":http://sethvargo.com/post/8088911198/install-imagemagick-on-osx-lion for Mac users to install it.
 
 h2. Starting a demo project
 
-This section of the guide will cover creating a sample website with BrowserCMS, using a demo website layout and content.
- The goal is to give you some content and templates to play with to explore the CMS. Later sections of this guide will
- cover the more common cases where you are creating a new website from scratch and want only the bare minimums.
+This section of the guide will cover creating a sample website with BrowserCMS, using a demo website layout and content. The goal is to give you some content and templates to play with to explore the CMS. Later sections of this guide will cover the more common cases where you are creating a new website from scratch and want only the bare minimums.
 
 h3. Installing BrowserCMS
 
