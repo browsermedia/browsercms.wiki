@@ -7,14 +7,14 @@ BrowserCMS is a general purpose, open source Web Content Management System (CMS)
 h2. Documentation / Guides
 
 # [[[V4.0] Getting Started]] - Installing BrowserCMS and creating your first project.
-# [[User's Manual]] - How site builders can use the user interface to create sites.
-# [[Upgrading a BrowserCMS Project]] - How to upgrade a project or module to a newer version.
-# [[Deployment Guide]] - How to configure your production server (using Apache/Passenger)
+# [[User's Manual]] - Using the user interface to create sites - for site builders.
+# [[Upgrading a BrowserCMS Project]] - Upgrading a project or module to a newer version.
+# [[Deployment Guide]] - Configuring your production server (using Apache/Passenger)
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
 # "API Docs":http://rubydoc.info/gems/browsercms/ - YARD API documents for the latest version of the project.
 # [[Proposals]] - A landing page for proposals that would be significant changes or improvements to either the Core CMS or modules.
 # [[Adding BrowserCMS to an Existing Rails project]] - A guide to 'CMSifying' your existing Rails appliciation
-# [[Setting up Mobile Sites]] - A guide to configuring BrowserCMS to serve mobile content. (Coming in v3.5, see "bcms_mobile":https://github.com/browsermedia/bcms_mobile until then.)
+# [[Setting up Mobile Sites]] - Configuring BrowserCMS to serve mobile content. (Coming in v3.5, see "bcms_mobile":https://github.com/browsermedia/bcms_mobile until then.)
 
 h3. Extending BrowserCMS
 
