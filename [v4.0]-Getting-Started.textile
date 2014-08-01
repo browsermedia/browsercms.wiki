@@ -39,7 +39,7 @@ h4. Creating a Demo Website
 _Currently, in 4.0.0 beta, sites created with the demo module throw errors.  This is documented in "Issue #717":https://github.com/browsermedia/browsercms/issues/717_
 
 Run the following from your terminal window.
-<pre><code>$ bcms demo project_name</pre></code>
+<pre><code>$ bcms demo project_name</code></pre>
 
 Then edit the config/database.yml file as above, if your database requires it, then:
 <pre><code>
