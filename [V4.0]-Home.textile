@@ -1,16 +1,14 @@
-BrowserCMS is a general purpose, open source Web Content Management System (CMS), written in Ruby on Rails. It is designed to support three distinct groups of people:
+BrowserCMS is a general purpose, open source Web Content Management System (CMS), written in Ruby on Rails. It is designed to support three groups of people:
 
-# Non-technical web editors who want a humane system to manage their site, without needing to understand what HTML or even Rails is. 
-# Designers who want to create large and elegantly designed websites with no artificial constraints by the CMS.
-# Developers who want create CMS driven websites for their clients, or add a CMS to their Rails applications.
-
-* _There is another sequence of reading these documents, as given by the numbers in parenthesis_.
+# Non-technical web editors who want a humane system to manage their site, without needing to understand what HTML or Rails 
+# Designers who want to create large and elegant websites with no artificial constraints by the CMS
+# Developers who want create CMS-driven websites for their clients, or add a CMS to a Rails application
 
 h2. Documentation / Guides
 
-# [[[V4.0] Getting Started]] - (1) Installing BrowserCMS and creating your first project.
-# [[User's Manual]] - (5) How site builders can use the user interface to create sites.
-# [[Upgrading a BrowserCMS Project]] - (2) How to upgrade a project or module to a newer version.
+# [[[V4.0] Getting Started]] - Installing BrowserCMS and creating your first project.
+# [[User's Manual]] - How site builders can use the user interface to create sites.
+# [[Upgrading a BrowserCMS Project]] - How to upgrade a project or module to a newer version.
 # [[Deployment Guide]] - How to configure your production server (using Apache/Passenger)
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
 # "API Docs":http://rubydoc.info/gems/browsercms/ - YARD API documents for the latest version of the project.
@@ -20,25 +18,24 @@ h2. Documentation / Guides
 
 h3. Extending BrowserCMS
 
-# [[[V4.0] Content Blocks]] - (6) How to defining new content types for your site.
-# [[Portlets]] - (7) How to fetch and dynamically display content
-# [[Templates]] - (3) How to create a theme/design for a site.
-# [[Building BrowserCMS from Edge]] - How to work with the very latest version of BrowserCMS from github
-# [[Controllers with Authentication]] - How to create ActionControllers which use CMS authentication
+# [[[V4.0] Content Blocks]] - Defining new content types for your site.
+# [[Portlets]] - Fetching and dynamically display content
+# [[Templates]] - Creating a theme/design for a site.
+# [[Building BrowserCMS from Edge]] - Working with the very latest version of BrowserCMS from github
+# [[Controllers with Authentication]] - Creating ActionControllers which use CMS authentication
 # [[Working with the Content API]] - Understanding a few of the 'gotchas' between ActiveRecord and Content Blocks.
 
 h3. Modules
 
-# "Module List":wiki/State-of-the-Modules - Find other modules to add to your BrowserCMS project.
-# [[Installing a Module]] - (4) How to add new functionality (modules) to your project
+# "Module List":wiki/State-of-the-Modules - Finding other modules to add to your BrowserCMS project.
+# [[Installing a Module]] - Adding new functionality (modules) to your project
 # [[Building Modules]] - Creating your own modules to share with the community.
-
 
 Reference guides for older versions ("BrowserCMS 3.1":http://guides.browsercms.org/3.1/) are still available.
 
 h2. Code Tips / Snippets
 
-"Check out our page with some handy tips and snippets (work in progress)":/browsermedia/browsercms/wiki/BrowserCMS-Code-Snippets
+"Check out our page with some handy tips and snippets (work in  progress)":/browsermedia/browsercms/wiki/BrowserCMS-Code-Snippets
 
 h2. Contributing to the Project
 
