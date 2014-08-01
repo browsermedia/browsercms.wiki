@@ -1,0 +1,115 @@
+The purpose of this guide is help new developers get up and running with BrowserCMS. It covers how to:
+
+* Install the BrowserCMS gem
+* Create a demo project to explore BrowserCMS
+* Create a blank project for building a website from scratch    
+
+This guide is valid as of BrowserCMS *v3.3.x*.
+
+h2. This Guide Assumes
+
+Before you can create a project using BrowserCMS, you will need to have the following installed.
+
+# The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.2 or later)
+# The "Rails":http://rubyonrails.org/download framework (use "gem install" instruction below) 
+# A working installation of "SQLite":http://www.sqlite.org/ or "MySQL":http://www.mysql.com/ as well as the gems for your database of choice.
+# (As of v3.5.0) A working copy of ImageMagick (for processing file uploads). See "ImageMagick":http://www.imagemagick.org/script/install-source.php for general install instructions. We recommend using "Homebrew":http://sethvargo.com/post/8088911198/install-imagemagick-on-osx-lion for Mac users to install it.
+
+h2. Starting a demo project
+
+This section of the guide will cover creating a sample website with BrowserCMS, using a demo website layout and content.
+ The goal is to give you some content and templates to play with to explore the CMS. Later sections of this guide will
+ cover the more common cases where you are creating a new website from scratch and want only the bare minimums.
+
+h3. Installing BrowserCMS
+
+BrowserCMS is packaged as a gem which can be included in any Rails project. To install the gem, do the following:
+
+<pre><code>
+$ gem install rails -v 3.2.13 # Or latest 3.2.x version
+$ gem install browsercms
+</code></pre>
+
+Note: You must install the compatible 3.2.x version of Rails first. BrowserCMS will not work with Rails 4.0 (yet!)
+
+h4. Creating a Demo Website
+
+Run the following from your terminal window.
+
+<pre><code>
+$ bcms demo project_name
+$ cd project_name
+$ rake db:install
+$ rails server
+</code></pre>
+
+If you are seeing an error containing "Could not find table 'users'", run <pre><code>rake cms:install:migrations</code></pre> before rake db:install.
+
+If you are running 3.5.x there is a temporary work around for an existing issue, AFTER running rake db:install, prior to starting the server run:
+<pre><code>
+$ rails g cms:template default
+</code></pre>
+
+This will create a BrowserCMS project which used SQLite as the data storage. You need to have the sqlite3-ruby gem installed for this to work.
+
+h3. Using your Site
+
+Open your browser to "http://localhost:3000/cms":http://localhost:3000/cms to log into the admin for the CMS. Enter the default username/password (in development mode) is username=cmsadmin, password=cmsadmin. You should be now be logged in, viewing the home page of the site. You can now edit or add new content via the admin interface.
+
+To learn more about the types of things you can do with BrowserCMS, see the [[User's Manual]].
+
+h2. Starting a 'Real' project
+
+Demo sites are fine for learning the ropes, but when its time to start working on a 'real' project, you don't want a lot
+of dummy data that needs to be cleaned out. To start a typical, 'blank' project, you can run the following command. Here
+we will specify the -d flag, which will use MySQL as the database.
+
+Run the following:
+
+<pre><code>
+$ bcms new project_name -d mysql
+$ cd project_name
+$ rake db:install
+$ rails server
+</code></pre>
+
+If you are seeing an error containing "Could not find table 'users'", run <pre><code>rake cms:install:migrations</code></pre> before rake db:install.
+
+If you are running 3.5.x there is a temporary work around for an existing issue, prior to starting the server run:
+<pre><code>
+$ rails g cms:template default
+</code></pre>
+
+You need to have the mysql gem installed for this to work. This is going to create the development and testing copies of
+the database, migrate the db, populate it with the bare minimum content it needs, and copy all of the necessary files
+from the gem into the rails project. Open your browser to "http://localhost:3000/cms":http://localhost:3000/cms to log in,
+using cmsadmin/cmsadmin as the username/password.
+
+h3. Alternative command
+
+There is a longer version of the command line script, which works identically to the shorter form detailed above.
+
+<pre><code>$ browsercms new project_name -d mysql</code></pre>
+
+No difference in functionality, just slightly more to type.
+
+h3. Getting Command line Help
+
+You can get assistance from the commandline tool by running the @bcms@ command with no arguments, like so:
+
+@$ bcms@
+
+This will show common usages, as well as all the help options available. The +browsercms+ command piggybacks on top of the
+@rails@ command, so many of the options available are the same as +rails+, including +-f+ or +--force+.
+
+h2. Trouble Shooting
+
+This section covers some potential problems you might run into when trying to create a BrowserCMS project.
+
+h3. Creation fails to create MySQL Database
+
+BrowserCMS will attempt to create and populate the database when you invoke @rake db:install@. When running against mysql, Rails will assume you have a username called @root@ with an empty password. The database create/migrations will fail if you don't have that username/password set. If this occurs, you can update the config/database.yml with correct username/password before your run @rake db:install@
+
+h2. Deploying to Production
+
+Once you get ready to start deploying your application into production environments, be sure to review the [[Deployment Guide]]. There are several 'gotchas' to be aware of that may differ from deploying other Rails applications. 
