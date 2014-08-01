@@ -36,7 +36,7 @@ To do so, update the config/database.yml with correct username/password before y
 
 h4. Creating a Demo Website
 
-_Currently, in 4.0.0 beta, sites created with the demo module throw errors.  This is documented in #717._
+_Currently, in 4.0.0 beta, sites created with the demo module throw errors.  This is documented in Github issue #717._
 
 Run the following from your terminal window.
 <pre><code>$ bcms demo project_name</code></pre>
