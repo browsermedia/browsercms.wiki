@@ -70,6 +70,7 @@ Demo sites are fine for learning the ropes, but when its time to start working o
 Run the following:
 <pre><code>
 $ bcms new project_name -d mysql
+</code></pre>
 
 Then edit the config/database.yml file as above, if your database requires it, then:
 <pre><code>
