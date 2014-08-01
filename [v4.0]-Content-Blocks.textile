@@ -1,21 +1,20 @@
 This guide covers how developers can create content blocks. It covers the following concepts:
 
 * Generating a New Content Block
+* Customize Forms views
 * Attributes
+* Adding Relationships
 * Migrations
 * Grouping related Content Blocks 
+* Making Content Blocks viewable Public
 
 h2. Generating a New Content Block
 
-New blocks can be creating using their own generator. For this guide, we will start by creating a Product block. This
-will represent a single product that users can browse and purchase for. CMS users will be able create new products via a
-generated user interface. Products can be place on pages as content, or fetched by Portlets based on specific criteria.
+New blocks can be created using their own generator. For this guide, we will start by creating a Product block. This will represent a single product that users can browse and purchase for. CMS users will be able create new products via a generated user interface. Products can be place on pages as content, or fetched by Portlets based on specific criteria.
 
 Run the following command:
 
 <pre><code>
-Rails 2
-$ script/generate content_block Product name:string price:integer description:html
 
 Rails 3
 $ rails g cms:content_block Product name:string price:integer description:html
@@ -45,18 +44,17 @@ After generating the content block, you will need to run the migration to add th
 $ rake db:migrate
 </code></pre>
 
-This will create several tables and registers the new Product in the UI. You should not need to restart your server if
-its already running to use the admin interface.
+This will create several tables and registers the new Product in the UI. You should not need to restart your server if its already running to use the admin interface.
+
 
 h3. Viewing the User Interface
 
-After creating the model, you can review the basic user interface that has been generated to add and edit products. In
-the CMS UI, you can go directly to +/cms/products+. This is the index page for products, which will list all instances of
-your Product models in the database. As we have just created this block, there should be none in the database.
+After creating the model, you can review the basic user interface that has been generated to add and edit products. In the CMS UI, you can go directly to +/cms/products+. This is the index page for products, which will list all instances of your Product models in the database. As we have just created this block, there should be none in the database.
 
 Click on the _Add New Content_ button, which will bring up the form to add a new instance of a Product. This form will have three form fields for the three attributes we specified in our generator, name, price and description. The form fields available on this page are determined by what is in the +app/views/cms/products/_form.html.erb, which will cover later.
 
 Fill in some data for each of these three fields and click the _Save and Publish_ button. You will now be looking at a view of the product you just added. Each product has a default way of showing it's data to the world, which is defined in the +app/views/cms/products/render.html.erb+ file. When a block is first generated, it will just list it's attributes. However, as you will see later, you can edit that file to change how it's displayed. On this page (+/cms/products/1+) you are seeing a product by itself, but since any block can be added to a page, the +render.html.erb+ determines how it will look.
+
 
 h2. Available Attributes
 
@@ -122,27 +120,21 @@ Then open up +/cms/products+ in your browser and click _Add New Content_. Leave 
 
 See the "ActiveRecord Validation":http://guides.rubyonrails.org/activerecord_validations_callbacks.html#validations-overview Guide for a more detailed list of supported validations.
 
-h2. Customizing the Form
+h2. Customizing the Form using SimpleForm
 
 The form created for us is good enough, but suppose we want change it up a bit. For example, I would like to add some instructions to our price field to indicated that it's a required integer (whole dollars only) and put it last in the order. We can do this by editing the +app/views/cms/_form.html.erb+ partial.
 
-Here's what our Form looks like:
+In BCMS 4.0,  all internal forms have been converted to use SimpleForm rather than our own custom form builder. This provides better consistency with bootstrap forms, as well as well tested API for defining new form inputs. This will primarily affect developers when they create content blocks. New content will be generated using simple_form syntax like so:
 
-<pre><code>
-<%= f.cms_text_field :name %>
-<%= f.cms_text_field :price %>
-<%= f.cms_text_editor :description %>
-</code></pre>
+```
+<%= f.input :photo, as: :file_picker %>
+```
 
-Switching the order is easy. Just move the :price line after the :description line. There is also an easy way to add instructions to any given field by adding a :instructions option to it. Change the +_form.html.erb+ to the following:
+rather than the older syntax that looks like this:
 
-<pre><code>
-<%= f.cms_text_field :name %>
-<%= f.cms_text_editor :description %>
-<%= f.cms_text_field :price, :instructions=>"Required. Must be an integer (i.e. 1, not 1.0)" %>
-</code></pre>
-
-Refresh the +/cms/products/new+ page to see the changes to the form. The price field show now appear last and will have helpful instructions written out below the text field. All form fields should support an +:instructions+ option.
+```
+<%= f.cms_file_field :photo %>
+```
 
 h2. Changing the View
 
@@ -289,13 +281,17 @@ h2. Associations between Blocks
 
 Since Content Blocks are Active Record objects, they can be associated with each other like any models can. This includes the commonly used +belongs_to+ and +has_many+ associations. You can see the "Active Record Associations Guide":http://guides.rubyonrails.org/association_basics.html for details on how associations work.
 
-When you associate Content Blocks, you will need to determine how you allow users to edit content. For instance, if our +Product+ had a +belongs_to+ relationship with a +Category+ object you can use a +cms_drop_down+ Field that allows users to select a single category.
+<<<<<<<<When you associate Content Blocks, you will need to determine how you allow users to edit content. For instance, if our +Product+ had a +belongs_to+ relationship with a +Category+ object you can use a +cms_drop_down+ Field that allows users to select a single category.>>>>>
 
-In some cases, you may need to build your own form fields for more complex relationships (Like javascript based controls). You can use the basic Rails +FormBuilder+ methods to construct new Fields. To get things to look right (with labels and alignments), you should start with the html used to generate other fields and work backwards from there.
+<<<<<<<<<In some cases, you may need to build your own form fields for more complex relationships (Like javascript based controls). You can use the basic Rails +FormBuilder+ methods to construct new Fields. To get things to look right (with labels and alignments), you should start with the html used to generate other fields and work backwards from there.>>>>>>>>
 
 NOTE. *Understanding Versioning:* It's important to recognize how versioning works with respect to related blocks. Versioning will keep track of the state of each block everytime the row is saved, but does not keep track of the relationships between blocks. So if I update our +Product+ block, then renamed the +Category+ block it's related to, reverting that +Product+ will not undo the Category name change.
 
-h2. Field Types
+h2. Associations between Content Blocks & Categories
+
+
+
+h2. Field Types <<<Link to Simple_Form?>>>>
 
 This section servers as a quick reference of the field types that Content Blocks can have. Fields are the html widgets you use to edit properties on blocks. The complete list of available fields is:
 
@@ -309,23 +305,34 @@ This section servers as a quick reference of the field types that Content Blocks
 * Date Picker (+cms_date_picker+)
 * Date Time Select (+cms_datetime_select+)
 
-h3. Select / +cms_drop_down+
 
-This is similar to the traditional 'select' helper, it renders a stylized select control which allows users to choose one item from a list.
 
-In _form.html.erb:
+h2. Adding Associations <<<<<Select / +cms_drop_down+?>>>>>
+
+To deal with associations, Simple Form can generate select inputs, a series of radios buttons or checkboxes. Lets see how it works: imagine you have a user model that belongs to a company and has_and_belongs_to_many roles. The structure would be something like:
+
 <pre><code>
-<%= f.cms_drop_down :category_id, Category.all(:order => "name").map{|c| [c.name, c.id]},
-                    :prompt => "Select a Category", :label => "Category",
-                    :instructions=>"Determines which category is used on the homepage." %>
-</code></pre>
-
-In product.rb:
-<pre><code>
-class Product < ActiveRecord::Base
-    belongs_to :category
+module MyProjectName
+  class Product < ActiveRecord::Base
+  has_and_belongs_to_many :vendors
 end
 </code></pre>
+<pre><code>
+class Author < ActiveRecord::Base
+  has_and belongs_to_many :vendors
+end
+</code></pre>
+
+Now we have the user form: _form.html.erb
+
+<pre><code>
+<%= f.input :name, as: :name %>
+<%= f.input :price %>
+<%= f.input :description, as: :text_editor %>
+<%= f.association :vendors %>
+</code></pre>
+
+Simple enough, right? This is going to render a :select input for choosing the :vendor, and another :select input with :multiple option for the :vendors. 
 
 h3. Attachments / +cms_file_field+
 
@@ -391,16 +398,34 @@ h3. Public Controllers
 
 The above controller is intended to handle only admin related actions. If you want to create a controller to use in the front end of your application, create a products controller that is not in the CMS namespace, so as not to conflict the CMS functionality. 
 
-h3. Addressable Blocks [Available in v4.0 and later]
+h3. Viewable Content blocks by Public [Addressable Blocks]
 
-Content blocks can created with as their own pages. This means you can easily create a Product page at specific path (like /products/browsercms) without needing to create a separate portlet. To make a block addressable, a developer must do the following:
+Content blocks can created with as their own pages that are viewable by the public. This means you can easily create a Product page at specific path (like /products/browsercms) without needing to create a separate portlet. To make a block addressable, a developer must do the following:
 
 1. Add is_addressable to the model. This will automatically generate a :slug form field when creating/editing instances.
 2. Set the Page Template that should be used (defaults to 'default').
 
 ```
-# New instances of Products will be created in a section called 'Products' with a path of '/products'.
+Content blocks can created with as their own pages. To make a block addressable, a developer must do the following:
+
+1. Add is_addressable to the model. This will automatically generate a :slug form field when creating/editing instances.
+2. Set the Page Template that should be used (defaults to 'default').
+
+<pre><code>
 class Product < ActiveRecord::Base
   is_addressable path: "/products", template: "product"
 end
-```
+</code></pre>
+3. New instances of Products will be created in a section called 'Products' with a path of '/products'.
+
+<pre><code>
+class Product < ActiveRecord::Base
+  is_addressable path: "/products", template: "product"
+end
+</code></pre>
+
+4. Add the following field to the _form.html.erb.
+
+<pre><code>
+<%= f.input :slug, as: :path %>
+</code></pre>
