@@ -20,7 +20,7 @@ h2. Documentation / Guides
 
 h3. Extending BrowserCMS
 
-# [[Content Blocks]] - (6) How to defining new content types for your site.
+# [[[V4.0] Content Blocks]] - (6) How to defining new content types for your site.
 # [[Portlets]] - (7) How to fetch and dynamically display content
 # [[Templates]] - (3) How to create a theme/design for a site.
 # [[Building BrowserCMS from Edge]] - How to work with the very latest version of BrowserCMS from github
