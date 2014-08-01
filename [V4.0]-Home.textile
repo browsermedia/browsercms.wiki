@@ -7,7 +7,7 @@ BrowserCMS is a general purpose, open source Web Content Management System (CMS)
 h2. Documentation / Guides
 
 # [[[V4.0] Getting Started]] - Installing BrowserCMS and creating your first project.
-# [[User's Manual]] - Using the user interface to create sites - for site builders.
+# [[[V4.0] User's Manual]] - Using the user interface to create sites - for site builders.
 # [[Upgrading a BrowserCMS Project]] - Upgrading a project or module to a newer version.
 # [[Deployment Guide]] - Configuring your production server (using Apache/Passenger)
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
