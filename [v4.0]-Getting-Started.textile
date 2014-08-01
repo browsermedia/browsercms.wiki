@@ -83,16 +83,6 @@ If you are running 3.5.x there is a temporary work around for an existing issue,
 
 You need to have the mysql gem installed for this to work. This is going to create the development and testing copies of the database, migrate the db, populate it with the bare minimum content it needs, and copy all of the necessary files from the gem into the rails project. Open your browser to "http://localhost:3000/cms":http://localhost:3000/cms to log in, using cmsadmin/cmsadmin as the username/password.
 
-h3. Alternative command
-
-_This section is probably not needed._
-
-There is a longer version of the command line script, which works identically to the shorter form detailed above.
-
-<pre><code>$ browsercms new project_name -d mysql</code></pre>
-
-No difference in functionality, just slightly more to type.
-
 h3. Getting Command line Help
 
 You can get assistance from the commandline tool by running the @bcms@ command with no arguments, like so:
@@ -101,7 +91,7 @@ You can get assistance from the commandline tool by running the @bcms@ command w
 
 This will show common usages, as well as all the help options available. The +browsercms+ command piggybacks on top of the @rails@ command, so many of the options available are the same as +rails+, including +-f+ or +--force+.
 
-h2. Trouble Shooting
+h2. Troubleshooting
 
 This section covers some potential problems you might run into when trying to create a BrowserCMS project.
 
