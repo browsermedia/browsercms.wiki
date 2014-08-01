@@ -29,7 +29,7 @@ BrowserCMS is packaged as a gem which can be included in any Rails project. To i
 $ gem install browsercms
 </code></pre>
 
-Note: Installing BrowserCMS in this manner automatically installs Rails 4.0.
+Note: Installing BrowserCMS in this manner automatically installs Rails 4.0.x.
 
 h4. Creating a Demo Website
 
