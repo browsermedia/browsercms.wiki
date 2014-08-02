@@ -4,10 +4,15 @@ BrowserCMS is a general purpose, open source Web Content Management System (CMS)
 # Designers who want to create large and elegant websites with no artificial constraints by the CMS
 # Developers who want create CMS-driven websites for their clients, or add a CMS to a Rails application
 
+h2. User Manual
+
+_will flesh this out into sections_
+
+# [[[V4.0] User's Manual]] - Using the user interface to create sites - for content authors and editors
+
 h2. Documentation / Guides
 
 # [[[V4.0] Getting Started]] - Installing BrowserCMS and creating your first project.
-# [[[V4.0] User's Manual]] - Using the user interface to create sites - for site builders.
 # [[Upgrading a BrowserCMS Project]] - Upgrading a project or module to a newer version.
 # [[Deployment Guide]] - Configuring your production server (using Apache/Passenger)
 # [[Articles]] - A list of articles contributed by the Community on how to use, customize and extend BrowserCMS.
