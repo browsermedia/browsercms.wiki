@@ -402,10 +402,6 @@ h3. Viewable Content blocks by Public [Addressable Blocks]
 
 Content blocks can created with as their own pages that are viewable by the public. This means you can easily create a Product page at specific path (like /products/browsercms) without needing to create a separate portlet. To make a block addressable, a developer must do the following:
 
-1. Add is_addressable to the model. This will automatically generate a :slug form field when creating/editing instances.
-2. Set the Page Template that should be used (defaults to 'default').
-
-```
 Content blocks can created with as their own pages. To make a block addressable, a developer must do the following:
 
 1. Add is_addressable to the model. This will automatically generate a :slug form field when creating/editing instances.
