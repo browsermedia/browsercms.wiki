@@ -27,6 +27,7 @@ h3. Extending BrowserCMS
 
 
 h3. New Features
+
 Check out the "new features":https://github.com/browsermedia/browsercms/wiki/%5Bv4.0%5D-New-Features included in v4.0.
 
 h3. Modules
