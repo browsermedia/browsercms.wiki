@@ -1,4 +1,4 @@
-This guide covers how to use the Portlets extend the functionality of your BrowserCMS site.  The target audience for this guide is developers who are familiar with Rails. You should also read the [[User's Manual]] as well, so you know how to create pages and put content on pages.  This guide will cover:
+This guide covers how to use the Portlets extend the functionality of your BrowserCMS site.  The target audience for this guide is developers who are familiar with Rails. You should also read the "User Manual":https://github.com/browsermedia/browsercms/wiki/%5BV4.0%5D-User-Manual as well, so you know how to create pages and put content on pages.  This guide will cover:
 
 * How to create custom portlets
 * Allowing portlets views to be editable via the UI.
