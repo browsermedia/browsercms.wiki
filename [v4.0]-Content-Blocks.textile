@@ -292,15 +292,15 @@ h2. Adding Associations between Content Blocks & Categories
 The following will outline how to add categories to your content block. Category is an attribute included with BrowserCMS, therefore you must specify the namespace "class_name: 'Cms::Category' in your model when adding this relationship. Depending on the your model's relationship, you may also need to create a join table. 
 
 The following is an example for a content block called Book, with a has_many_belongs_to relationship to categories. 
-# Create category type through GUI under "category type"
-# Add categories to category type under "categories"
-# Run migration to create joins table for adding categories to books:
+1. Create category type through GUI under "Category Type"
+2. Add categories to category type under "Category"
+3. Run migration to create joins table for adding categories to books:
 <pre><code>
 rails g migration create_books_cms_catergories_jointable
 
 </pre></code>
 
-# Once created add the following and run rake db:migrate:
+4. Once created add the following and run rake db:migrate:
 <pre><code>
 class CreateBooksCmsCategoriesJoinTable < ActiveRecord::Migration
   def change
@@ -311,7 +311,7 @@ class CreateBooksCmsCategoriesJoinTable < ActiveRecord::Migration
   end
 end
 </pre></code>
-# Add relationships to your content block (in the model):
+5. Add relationships to your content block (in the model):
 <pre><code>
 module MyProjectName
   class Book < ActiveRecord::Base
@@ -319,13 +319,17 @@ module MyProjectName
   end
 end
 </pre></code>
-# Update your _form.html.erb to add:
+6. Update your _form.html.erb to add:
 
 <pre><code>
 
 <%= f.association :categories, collection: Cms::Category.of_type("Genre") %>
 
 </pre></code>
+
+6. Now if you go to your content block in the GUI, you should see the categories listed in your category type where you can assign it a category as needed.
+
+
 h2. Field Types <<<<UPDATE?<<<Link to Simple_Form?>>>>
 
 This section servers as a quick reference of the field types that Content Blocks can have. Fields are the html widgets you use to edit properties on blocks. The complete list of available fields is:
