@@ -289,8 +289,43 @@ NOTE. *Understanding Versioning:* It's important to recognize how versioning wor
 
 h2. Adding Associations between Content Blocks & Categories
 
+The following will outline how to add categories to your content block. Category is an attribute included with BrowserCMS, therefore you must specify the namespace "class_name: 'Cms::Category' in your model when adding this relationship. Depending on the your model's relationship, you may also need to create a join table. 
 
+The following is an example for a content block called Book, with a has_many_belongs_to relationship to categories. 
+# Create category type through GUI under "category type"
+# Add categories to category type under "categories"
+# Run migration to create joins table for adding categories to books:
+<pre><code>
+rails g migration create_books_cms_catergories_jointable
 
+</pre></code>
+
+# Once created add the following and run rake db:migrate:
+<pre><code>
+class CreateBooksCmsCategoriesJoinTable < ActiveRecord::Migration
+  def change
+  	  create_table :books_cms_categories, id: false do |t|
+      t.belongs_to :book
+      t.belongs_to :category
+  	end
+  end
+end
+</pre></code>
+# Add relationships to your content block (in the model):
+<pre><code>
+module MyProjectName
+  class Book < ActiveRecord::Base
+     has_and_belongs_to_many :categories, class_name: 'Cms::Category'
+  end
+end
+</pre></code>
+# Update your _form.html.erb to add:
+
+<pre><code>
+
+<%= f.association :categories, collection: Cms::Category.of_type("Genre") %>
+
+</pre></code>
 h2. Field Types <<<<UPDATE?<<<Link to Simple_Form?>>>>
 
 This section servers as a quick reference of the field types that Content Blocks can have. Fields are the html widgets you use to edit properties on blocks. The complete list of available fields is:
