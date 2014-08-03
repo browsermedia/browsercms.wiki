@@ -8,7 +8,7 @@ h2. User Manual
 
 _will flesh this out into sections_
 
-# [[[V4.0] User's Manual]] - Using the user interface to create sites - for content authors and editors
+# [[[V4.0] User Manual]] - Using the user interface to create sites - for content authors and editors
 
 h2. Documentation / Guides
 
