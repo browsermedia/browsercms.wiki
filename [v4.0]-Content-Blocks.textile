@@ -6,7 +6,7 @@ This guide covers how developers can create content blocks. It covers the follow
 * Adding Relationships
 * Migrations
 * Grouping related Content Blocks 
-* Making Content Blocks viewable Public
+* Viewable Content Blocks by Public [Addressable Blocks] 
 
 h2. Generating a New Content Block
 
@@ -281,17 +281,17 @@ h2. Associations between Blocks
 
 Since Content Blocks are Active Record objects, they can be associated with each other like any models can. This includes the commonly used +belongs_to+ and +has_many+ associations. You can see the "Active Record Associations Guide":http://guides.rubyonrails.org/association_basics.html for details on how associations work.
 
-<<<<<<<<When you associate Content Blocks, you will need to determine how you allow users to edit content. For instance, if our +Product+ had a +belongs_to+ relationship with a +Category+ object you can use a +cms_drop_down+ Field that allows users to select a single category.>>>>>
+<<<REMOVE?<<<<<When you associate Content Blocks, you will need to determine how you allow users to edit content. For instance, if our +Product+ had a +belongs_to+ relationship with a +Category+ object you can use a +cms_drop_down+ Field that allows users to select a single category.>>>>>
 
-<<<<<<<<<In some cases, you may need to build your own form fields for more complex relationships (Like javascript based controls). You can use the basic Rails +FormBuilder+ methods to construct new Fields. To get things to look right (with labels and alignments), you should start with the html used to generate other fields and work backwards from there.>>>>>>>>
+<<<<REMOVE?<<<<<In some cases, you may need to build your own form fields for more complex relationships (Like javascript based controls). You can use the basic Rails +FormBuilder+ methods to construct new Fields. To get things to look right (with labels and alignments), you should start with the html used to generate other fields and work backwards from there.>>>>>>>>
 
 NOTE. *Understanding Versioning:* It's important to recognize how versioning works with respect to related blocks. Versioning will keep track of the state of each block everytime the row is saved, but does not keep track of the relationships between blocks. So if I update our +Product+ block, then renamed the +Category+ block it's related to, reverting that +Product+ will not undo the Category name change.
 
-h2. Associations between Content Blocks & Categories
+h2. Adding Associations between Content Blocks & Categories
 
 
 
-h2. Field Types <<<Link to Simple_Form?>>>>
+h2. Field Types <<<<UPDATE?<<<Link to Simple_Form?>>>>
 
 This section servers as a quick reference of the field types that Content Blocks can have. Fields are the html widgets you use to edit properties on blocks. The complete list of available fields is:
 
