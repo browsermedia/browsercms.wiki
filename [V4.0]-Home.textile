@@ -25,6 +25,10 @@ h3. Extending BrowserCMS
 # [[Controllers with Authentication]] - Creating ActionControllers which use CMS authentication
 # [[Working with the Content API]] - Understanding a few of the 'gotchas' between ActiveRecord and Content Blocks.
 
+
+h3. New Features
+Check out the "new features":https://github.com/browsermedia/browsercms/wiki/%5Bv4.0%5D-New-Features included in v4.0.
+
 h3. Modules
 
 # "Module List":wiki/State-of-the-Modules - Finding other modules to add to your BrowserCMS project.
