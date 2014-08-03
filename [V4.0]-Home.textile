@@ -25,7 +25,7 @@ h3. Extending BrowserCMS
 
 # [[[V4.0] Content Blocks]] - Defining new content types for your site.
 # [[Portlets]] - Fetching and dynamically display content
-# [[Templates]] - Creating a theme/design for a site.
+# [[[V4.0] Templates]] - Creating a theme/design for a site.
 # [[Building BrowserCMS from Edge]] - Working with the very latest version of BrowserCMS from github
 # [[Controllers with Authentication]] - Creating ActionControllers which use CMS authentication
 # [[Working with the Content API]] - Understanding a few of the 'gotchas' between ActiveRecord and Content Blocks.
