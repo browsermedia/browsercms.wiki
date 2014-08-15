@@ -18,7 +18,7 @@ class CustomController < Cms::ContentBlockController
   private
 
   def get_home_page
-   @page = Page.find_live_by_path("/") 
+   @page = Cms::Page.find_live_by_path("/") 
   end
 
 end
