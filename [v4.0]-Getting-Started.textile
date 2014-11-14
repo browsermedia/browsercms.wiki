@@ -10,7 +10,7 @@ h2. This Guide Assumes
 
 Before you can create a project using BrowserCMS, you will need to have the following installed.
 
-# The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.3+ or later required, as per Rails requirements.  Ruby Version 2.0 preferred.)
+# The "Ruby":http://www.ruby-lang.org/en/downloads Language (Version 1.9.3+ or later required, as per Rails requirements.  Ruby Version 2.1.x preferred.)
 # The "Rails":http://rubyonrails.org/download framework (use "gem install" instruction below) 
 # A working installation of "SQLite":http://www.sqlite.org/ or "MySQL":http://www.mysql.com/ as well as the gems for your database of choice.
 # A working copy of ImageMagick (for processing file uploads). See "ImageMagick":http://www.imagemagick.org/script/install-source.php for general install instructions. We recommend using "Homebrew":http://sethvargo.com/post/8088911198/install-imagemagick-on-osx-lion for Mac users to install it.
@@ -63,7 +63,7 @@ To learn more about the types of things you can do with BrowserCMS, see the [[Us
 
 h2. Starting a 'Real' project
 
-Demo sites are fine for learning the ropes, but when its time to start working on a 'real' project, you don't want a lot of dummy data that needs to be cleaned out. To start a typical, 'blank' project, you can run the following command. Here we will specify the -d flag, which will use MySQL as the database.
+Demo sites are fine for learning the ropes, but when its time to start working on a 'real' project, you don't want a lot of dummy data that needs to be cleaned out. To start a typical, 'blank' project, you can run the following command. Here we will specify the -d flag, which will use MySQL as the database, but other well known databases like postgresql, sqlite3 and oracle are supported as well.
 
 Run the following:
 <pre><code>$ bcms new project_name -d mysql
