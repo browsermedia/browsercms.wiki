@@ -10,12 +10,12 @@ BrowserCMS is designed as a mountable engine, which means it can be added to exi
 
 ```
 $ bcms install
-$ rake db:install 
 ```
 
 The `db:install` command will run both `db:migrate` and run `db:seed`, so depending on whether your projects has existing data in db/seeds.rb already, you may need to manually run the following tasks instead of `db:install`:
 
 ```
+$ rake cms:install:migrations
 $ rake db:migrate
 $ rake db:seed:browsercms # This will seed ONLY the browsercms data (not db/seeds.rb)
 ```
