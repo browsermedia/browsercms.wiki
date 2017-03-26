@@ -60,7 +60,7 @@ By setting :edit_path and :edit_section to true, the CMS will display widgets fo
 To define a model with multiple attachments, use the following generator:
 
 ```
-$ rail g cms:content_block Catalog photos:attachments
+$ rails g cms:content_block Catalog photos:attachments
 ```
 
 This will create a model that looks like this:
